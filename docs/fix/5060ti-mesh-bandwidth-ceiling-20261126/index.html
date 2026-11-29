@@ -96,14 +96,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>本次未实测项已单独标注：显存带宽 448 GiB/s 是公开规格不是实测（四台全无 torch，装一台超 15 分钟未完成、下载 2.3 GB）；FP16 算力、1→2→4 机扩展曲线均未做。机间 117.3 MB/s 为 HTTP 单流实测，未做多流聚合验证。</p>
 <div class="caveat"><strong>失效边界</strong><br>4 台 / 64 GiB 显存 / 0.94 Gbps 机间</div>
-<div class="pager"><a href="/fix/llamacpp-thread-peak-collapse-20261122/">← llama.cpp 线程数：峰值远小于核数，全开反而崩</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/llamacpp-thread-peak-collapse-20261122/">← llama.cpp 线程数：峰值远小于核数，全开反而崩</a><a href="/fix/cpu-thread-scan-not-nproc-20261130/" style="text-align:right">别按 nproc 填 -t：两台 ARM 机的线程扫描，峰值的 1/5 到 1/2 就够 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-28 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-29 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

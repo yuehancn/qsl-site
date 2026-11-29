@@ -96,14 +96,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>命中率与 tok/s 均为<strong></strong>：未下载 125.73 GiB 权重、未跑推理。盘速为实测原始值，但 Mac mini 那台不在本机 16 台清单内，只作跨架构对照。体积来自 2026-11-26 HuggingFace 逐文件 API 取值，未从 safetensors header 逐个取 shape 自证。</p>
 <div class="caveat"><strong>失效边界</strong><br>125.73 GiB / 99.1% 命中率</div>
-<div class="pager"><a href="/fix/5060ti-cluster-buy-or-not-20261126/">← 买多机集群之前，先算一个比值：机间带宽 ÷ 单卡显存带宽</a><a href="/fix/kv-const-vs-linear-concurrency-20261102/" style="text-align:right">4B 模型显存别只算权重：权重决定装不装得下，KV 决定能挂几路 →</a></div>
+<div class="pager"><a href="/fix/5060ti-cluster-buy-or-not-20261126/">← 买多机集群之前，先算一个比值：机间带宽 ÷ 单卡显存带宽</a><a href="/fix/thread-count-batch-cost-20261130/" style="text-align:right">-t 填错的代价：单条 0.38 秒，批量两千条就是 13 分钟 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-28 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-29 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
