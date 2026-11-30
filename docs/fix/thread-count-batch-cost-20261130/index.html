@@ -96,14 +96,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>单条差与批量外推都是<strong></strong>（由 tok/s 除输出长度得出，假设速率全程恒定）；1200 token 对应 800 字是按 1.5 token/汉字估算，中文实际比例随内容浮动；批量 2000 条是线性外推，真实批处理会受调度与显存/内存回收影响；所有数字基于 270M 单一模型，模型变大后瓶颈从单核效率转向内存带宽，<code></code> 到顶的结论不再成立；功耗/发热一节是定性描述，本批未做功耗实测。</p>
 <div class="caveat"><strong>失效边界</strong><br>2 档线程 / 0.38 秒 / 12.7 分钟 / 交叉点 350 token</div>
-<div class="pager"><a href="/fix/macmini-224b-hitrate-cost-20261127/">← Mac mini 跑 224B 模型：要 99.1% 命中率，比 DGX Spark 高 2.4 个百分点</a><a href="/fix/kv-const-vs-linear-concurrency-20261102/" style="text-align:right">4B 模型显存别只算权重：权重决定装不装得下，KV 决定能挂几路 →</a></div>
+<div class="pager"><a href="/fix/macmini-224b-hitrate-cost-20261127/">← Mac mini 跑 224B 模型：要 99.1% 命中率，比 DGX Spark 高 2.4 个百分点</a><a href="/fix/vendor-matrix-ok-not-runnable-20261201/" style="text-align:right">兼容性矩阵写 ok 不等于全路径在卡上：先查 offload 层数再买卡 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-29 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-30 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

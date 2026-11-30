@@ -96,14 +96,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>多流聚合在 11-28 这批<strong></strong>（两次尝试服务端起不来，客户端超时），RDMA 上限<strong></strong>（四台都没装 perftest，装要 sudo）；<code></code> 同桥只是<strong></strong>。「单流 39 是单流墙」的判断依据是 11-19 直连批次的 8 流 96.6 Gbps，<strong></strong>。千兆 70 秒为按实测速率折算，非直接计时。</p>
 <div class="caveat"><strong>失效边界</strong><br>14 次 / 39.11 Gbps / 19.6% / 5.1×</div>
-<div class="pager"><a href="/fix/edge-available-memory-subtraction-20261124/">← 端侧能不能跑：用 available 做减法，别用 MemTotal</a><a href="/fix/numpy-torch-version-conflict-20261006/" style="text-align:right">升级一个包整个环境就崩：numpy 1.x/2.x 断代是最经典的那种 →</a></div>
+<div class="pager"><a href="/fix/edge-available-memory-subtraction-20261124/">← 端侧能不能跑：用 available 做减法，别用 MemTotal</a><a href="/fix/nvme-vs-sata-cold-hot-load-20261201/" style="text-align:right">换盘只救冷加载：先分清冷加载和热加载，再决定买不买 NVMe →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-29 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-30 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
