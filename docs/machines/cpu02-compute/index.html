@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CPU02 计算 实测数据 · 110 条</title>
-<meta name="description" content="CPU02 计算 的真机实测记录：16 条跑分与显存数据。">
+<title>CPU02 计算 实测数据 · 112 条</title>
+<meta name="description" content="CPU02 计算 的真机实测记录：18 条跑分与显存数据。">
 <link rel="canonical" href="https://88918888.xyz/machines/cpu02-compute/">
 
 <style>
@@ -87,12 +87,12 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>CPU02 计算</h1>
-<div class="meta"><span>存储与调度</span><span>110 条实测</span></div>
+<div class="meta"><span>存储与调度</span><span>112 条实测</span></div>
 <div class="tw"><div class="tw"><table><tr><th>GPU</th><td>—（无独立显卡）</td></tr><tr><th>显存</th><td>无独显</td></tr><tr><th>CPU</th><td>Intel Xeon E5-2673 v4 @ 2.30GHz（2×20C / 80 线程，双 NUMA）</td></tr><tr><th>内存</th><td>125 GB（实测 125 GiB，可用 109 GiB）</td></tr><tr><th>磁盘</th><td>系统盘 937 GB（余 885 GB）</td></tr><tr><th>系统</th><td>Ubuntu 26.04.1 LTS</td></tr><tr><th>驱动</th><td>—</td></tr><tr><th>CUDA</th><td>—</td></tr><tr><th>架构</th><td>x86_64</td></tr></table></div></div>
 <div class="caveat"><strong>这台机器的坑</strong><br>2026-11-06 实测：2×20C/80T 双 NUMA / 125 GiB / Ubuntu 26.04.1。无独立显卡（nvidia-smi 不可用，正常）。🔴 这是纯 CPU 推理的主力测试机：2026-11-06 在它上面测出 llama.cpp 跑 PLaMo 0.8B Q4_K_M 的 decode 曲线（1/2/4/8/16/20 线程 = 14.68/24.42/36.56/40.64/42.04/41.72 tok/s，8 线程饱和），prefill 同期从 49.43 涨到 701.39 t/s —— decode 吃内存带宽、prefill 吃算力，同一台机器两个最优线程数。⚠️ 双路机器必须先用 taskset 或 numactl 绑单 NUMA 再测线程，否则线程跨节点访问远程内存，测出来的数每次都不一样。⚠️ 纯 CPU 机，不参与显存类跑分对照。</div>
 纯 CPU 计算节点（原 xcz）：NAS + 大内存批处理 + 取材任务宿主
-<h2>与选型相关的实测（16 条）</h2>
-<div class="tw"><div class="tw"><table><tr><th>任务</th><th>数值</th><th>等级</th></tr><tr><td>1.76GiB Q8_0 冷加载第 2 轮（Netac SATA 2TB）</td><td class="num">7058 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载第 2 轮（ZHITAI Ti600 1TB NVMe）</td><td class="num">3789 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载第 2 轮（无 DRAM 入门 NVMe 1TB）</td><td class="num">4209 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载（Netac SATA 2TB）</td><td class="num">7275 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载（ZHITAI Ti600 1TB NVMe）</td><td class="num">3618 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载（无 DRAM 入门 NVMe 1TB）</td><td class="num">4001 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 热加载（Netac SATA 2TB）</td><td class="num">3056 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 热加载（ZHITAI Ti600 1TB NVMe）</td><td class="num">2698 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 热加载（无 DRAM 入门 NVMe 1TB）</td><td class="num">3008 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>mmap 全量扫 1GiB 的耗时</td><td class="num">110.48 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>mmap+MADV_WILLNEED 的耗时</td><td class="num">302.27 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>pnpm install 安装耗时</td><td class="num">25.6 秒</td><td><span class="lv lv-L0">L0</span></td></tr><tr><td>三块盘热加载的极差</td><td class="num">358 ms</td><td><span class="lv lv-L0">L0</span></td></tr><tr><td>智能体单工单端到端耗时（1 字符改动）</td><td class="num">50 秒</td><td><span class="lv lv-L0">L0</span></td></tr><tr><td>裸设备顺序读 1800MiB（带 DRAM NVMe）</td><td class="num">1068 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>裸设备顺序读 1800MiB（无 DRAM 入门 NVMe）</td><td class="num">930 ms</td><td><span class="lv lv-L1">L1</span></td></tr></table></div></div>
+<h2>与选型相关的实测（18 条）</h2>
+<div class="tw"><div class="tw"><table><tr><th>任务</th><th>数值</th><th>等级</th></tr><tr><td>1.76GiB Q8_0 冷加载第 2 轮（Netac SATA 2TB）</td><td class="num">7058 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载第 2 轮（ZHITAI Ti600 1TB NVMe）</td><td class="num">3789 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载第 2 轮（无 DRAM 入门 NVMe 1TB）</td><td class="num">4209 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载（Netac SATA 2TB）</td><td class="num">7275 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载（ZHITAI Ti600 1TB NVMe）</td><td class="num">3618 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 冷加载（无 DRAM 入门 NVMe 1TB）</td><td class="num">4001 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 热加载（Netac SATA 2TB）</td><td class="num">3056 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 热加载（ZHITAI Ti600 1TB NVMe）</td><td class="num">2698 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>1.76GiB Q8_0 热加载（无 DRAM 入门 NVMe 1TB）</td><td class="num">3008 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>270M Q8_0 纯 CPU 2 线程 出字速度</td><td class="num">434.04 tok/s</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>270M Q8_0 纯 CPU 20 线程 出字速度</td><td class="num">12.02 tok/s</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>mmap 全量扫 1GiB 的耗时</td><td class="num">110.48 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>mmap+MADV_WILLNEED 的耗时</td><td class="num">302.27 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>pnpm install 安装耗时</td><td class="num">25.6 秒</td><td><span class="lv lv-L0">L0</span></td></tr><tr><td>三块盘热加载的极差</td><td class="num">358 ms</td><td><span class="lv lv-L0">L0</span></td></tr><tr><td>智能体单工单端到端耗时（1 字符改动）</td><td class="num">50 秒</td><td><span class="lv lv-L0">L0</span></td></tr><tr><td>裸设备顺序读 1800MiB（带 DRAM NVMe）</td><td class="num">1068 ms</td><td><span class="lv lv-L1">L1</span></td></tr><tr><td>裸设备顺序读 1800MiB（无 DRAM 入门 NVMe）</td><td class="num">930 ms</td><td><span class="lv lv-L1">L1</span></td></tr></table></div></div>
 <h2>部署与运维相关（94 条）</h2>
 <p class="count">磁盘、缓存、网络层面的数据，决定「能不能装下、传得快不快」，
 不代表算力强弱。</p>
@@ -103,7 +103,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-30 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-01 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

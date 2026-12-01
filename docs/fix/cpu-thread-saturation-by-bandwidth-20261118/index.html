@@ -113,14 +113,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <pre><code>【小模型对大模型的速度比（同带宽应等于权重反比 4.21）】
   @8 线程 decode 4.14 倍｜@20 线程 decode 4.15 倍 → 与 4.21 基本吻合</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>内存带宽是从 tok/s 反算的隐含值，不是用 STREAM 之类工具独立测出来的。标称带宽没有在这台机器上取得官方确认，「26% 达成率」是按 120 GB/s 推算，不是实测。Python 多线程微基准在本机被 GIL 卡死（单线程 1.16 GB/s，8/20 线程反降到 0.54/0.50 GB/s），该组作废，不能引用。测试期间机器有背景负载：loadavg 起始 32.01、结束 13.69，绝对值偏保守，同机横向对比仍成立。只测了 x86 这一台，另一台 ARM 机器（DGX Spark）20 线程档抖动过大（三次采样 29.42/23.33/24.32）未采信。未测并发、未测 KV 增长对速度的影响。</div>
-<div class="pager"><a href="/fix/model-download-route-split-20261109/">← 下模型慢不是源的问题：同一天同一个源，五条路径差 180 倍</a><a href="/fix/llama-cpp-shard-layout-20261110/" style="text-align:right">本地部署 Qwen3.8-Flash-Next：131 个分片怎么放盘，别急着合并 →</a></div>
+<div class="pager"><a href="/fix/model-download-route-split-20261109/">← 下模型慢不是源的问题：同一天同一个源，五条路径差 180 倍</a><a href="/fix/local-deploy-env-blockers-not-compute-20261202/" style="text-align:right">本地部署装不起来，卡的是解释器版本和下载通道，不是算力 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-11-30 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-01 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
