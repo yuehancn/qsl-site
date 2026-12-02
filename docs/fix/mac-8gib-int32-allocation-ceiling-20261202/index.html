@@ -116,14 +116,14 @@ max_buffer_length                 9,534,832,640 B =  8.880 GiB</code></pre>
 · 会不会突然崩：不会因为越过 11.84 崩。会崩在两处 —— 单次申请超 8 GiB（分块可解），
   或模型+上下文吃穿物理内存开始换页（那时速度掉到个位数 tok/s，你能感觉到）。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>适用边界与三条不能引用的缺口：<br>① <strong></strong> 只确认了 <code></code> 这条调用路径与报错数值（int32 上界），没读 MLX 源码 —— 别把「int32 边界」当成根因结论引用，它只是现象描述。<br>② <strong></strong> 本机 sudo 要密码，未动系统设置。所以结论是「不改 sysctl 也能超到 15 GiB」，而「改了会怎样」是空白。<br>③ <strong></strong> 池化到 16.625 GiB 就主动停了（怕触发系统级 OOM 把机器搞成假死），真实不可分配点未知。<br>另外两条口径提醒：本机五档常驻用的是 1.5B Q8_0 且只测 <code></code>，长上下文下 KV cache 增长对工作集的压力完全没覆盖；同机双后端的 tg 方差过大（Metal std 40.36 是 CPU 侧 22 倍，3 轮未收敛），<strong></strong>，能引用的只有 prefill 8.81 倍。</div>
-<div class="pager"><a href="/fix/cpu-thread-scan-not-nproc-20261130/">← 别按 nproc 填 -t：两台 ARM 机的线程扫描，峰值的 1/5 到 1/2 就够</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/cpu-thread-scan-not-nproc-20261130/">← 别按 nproc 填 -t：两台 ARM 机的线程扫描，峰值的 1/5 到 1/2 就够</a><a href="/fix/cpu-thread-count-cliff-20261203/" style="text-align:right">80 线程跑 1.5B 只剩 1.15 tok/s：线程数不是越多越好，得自己扫出来 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-01 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-02 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

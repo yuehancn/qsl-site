@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>200 行报销：模型五秒半挑出缺发票行，但加总错了 5,578.60 元 · 丘山录实测库</title>
+<meta name="description" content="一张 200 行、6 列的报销表，三件事分开问同一个本地模型（deepseek-v4.1-flash，temperature 0.0）：挑发票为无的行 5.58 秒，二十二条全中、误报 0；挑住宿超 1500 的 2.57 秒，五条全中；">
+<link rel="canonical" href="https://88918888.xyz/fix/reimburse-ledger-detail-vs-sum-20261203/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"200 行报销：模型五秒半挑出缺发票行，但加总错了 5,578.60 元","datePublished":"2026-12-03","description":"一张 200 行、6 列的报销表，三件事分开问同一个本地模型（deepseek-v4.1-flash，temperature 0.0）：挑发票为无的行 5.58 秒，二十二条全中、误报 0；挑住宿超 1500 的 2.57 秒，五条全中；问加起来多少钱 1.88 秒，答 177214.55，真值 182793.15，差 5,578.60 元，而且只吐五个 token，一个数字，没有一句解释。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>200 行报销：模型五秒半挑出缺发票行，但加总错了 5,578.60 元</h1>
+<div class="meta"><span>工程习惯 · 明细 22/22 全中 ／ 加总差 5,578.60 元</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-03</span>
+<span>有效期 30d</span></div>
+<p class="lede">一张 200 行、6 列的报销表，三件事分开问同一个本地模型（deepseek-v4.1-flash，temperature 0.0）：挑发票为无的行 5.58 秒，二十二条全中、误报 0；挑住宿超 1500 的 2.57 秒，五条全中；问加起来多少钱 1.88 秒，答 177214.55，真值 182793.15，差 5,578.60 元，而且只吐五个 token，一个数字，没有一句解释。同一张表、同一个模型：明细类判断全对，纯算术全错。这就是哪一步可以交给模型、哪一步不能的最干净的一条分界线。</p>
+<span class="tag">AI办公</span><span class="tag">报销核对</span><span class="tag">本地部署</span><span class="tag">AI干不了的部分</span><span class="tag">提示词</span>
+<h2>这条适用于</h2><ul><li>一张能导出 CSV 的表格</li><li>一个能贴长文本的模型入口（本地或在线）</li><li>会用 VLOOKUP 或 COUNTIF 对一遍</li></ul>
+<h2>版本指纹</h2><p><code>deepseek-v4.1-flash / temperature 0.0 / 200 行确定性合成表 / 逻辑日 2026-12-03</code></p>
+<h2>具体做法</h2>
+<h3>三个问题，三种结果</h3>
+<p>挑发票为无的行：5.58 秒，输入 3,965 token，输出 229 token，二十二条全中。<br>挑住宿超 1500 的行：2.57 秒，输入 3,967 token，输出 55 token，五条全中。<br>只问加起来多少钱：1.88 秒，输入 3,955 token，输出 5 token，答 177214.55。</p>
+<p>真值是 182793.15。</p>
+<p>它答错了一大截，差了 5,578.60 元，而且答得极其自信，只有五个 token，一个数字，没有一句解释。</p>
+<p>这是最值得看的一行：同一张表、同一个模型，挑明细全中，加总全错。</p>
+<h3>为什么明细能对、加总不行</h3>
+<p>因为它不是不会算加法，是它不像计算器那样必须给出正确结果。它能一边算出 177214.55，一边语气笃定地把它当成真值交给你。</p>
+<p>所以合计这件事我改成脚本：SQL 的 SUM 一行搞定，本机 0.00125 秒出结果。<br>明细类任务可以交给模型，求和类任务不能。<br>模型的价值在看文字判断，发票那列是无还是有、类别是不是住宿；纯算术的部分它看着像个行家，实际是个不会验算的行家。</p>
+<h3>半张表比不给表更危险</h3>
+<p>只给要求、不给表：模型直接拒绝，回「无法执行」。<br>给前二十条：它给出三问，其中第三问自己算了差额并说前二十条中无单条金额等于该差额，它会非常努力地用错的样本给出一个看起来严谨的结论。这比直接拒绝更费你的核对时间。</p>
+<h3>AI 干不了的那部分</h3>
+<p>住宿超标那五条后面要干什么：谁该补说明、哪一条其实是误录、这笔钱批不批。<br>它给不出判断，因为表里没有这些信息。它只能告诉你哪几行有问题，然后停在那一行。</p>
+<h3>整趟的时间账</h3>
+<p>从打开表格到归档，23 分钟左右。其中模型占 5.58 秒，剩下二十多分钟是人干的：整理 CSV、粘贴、核对（约 3 分钟）、处理五条住宿超标的后续。<br>省掉的只是筛选加逐个抄单号这个动作，省不掉核对。</p>
+<div class="caveat"><strong>失效边界</strong><br>适用边界与三条不能引用的缺口：<br>① 以前人工要一小时这个数字不是掐表得来的。那是去年做过一次同规模表的印象值，本轮没有重做人工对照组，所以省了多少时间只能给模型侧（5.58 秒）与整趟（约 23 分钟），不能给快 N 倍。<br>② 表是确定性合成表，不含真实个人信息（住宿类 35 条，其中五条超 1500）。真表里如果有合并单元格、多行合并项、金额带货币符号或千分位，效果未验证。<br>③ 单次调用结果，没有重复测。5.58 / 2.57 / 1.88 秒都是 perf_counter 单次实测值，不是多次均值；换模型、换温度、换表长都会变。<br>另外：deepseek-v4.1-flash 跑在局域网内，绝对延迟含内网往返，家用网络下会更慢；明细全中在本例成立，不代表换成别的表（比如发票列有部分、待补三种状态）还能全中。</div>
+<div class="pager"><a href="/fix/benchmark-direction-semantics-20261029/">← 跑分表怎么不标反快慢：先按单位定方向，再排序</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-02 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
