@@ -109,14 +109,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h3>整趟的时间账</h3>
 <p>从打开表格到归档，23 分钟左右。其中模型占 5.58 秒，剩下二十多分钟是人干的：整理 CSV、粘贴、核对（约 3 分钟）、处理五条住宿超标的后续。<br>省掉的只是筛选加逐个抄单号这个动作，省不掉核对。</p>
 <div class="caveat"><strong>失效边界</strong><br>适用边界与三条不能引用的缺口：<br>① 以前人工要一小时这个数字不是掐表得来的。那是去年做过一次同规模表的印象值，本轮没有重做人工对照组，所以省了多少时间只能给模型侧（5.58 秒）与整趟（约 23 分钟），不能给快 N 倍。<br>② 表是确定性合成表，不含真实个人信息（住宿类 35 条，其中五条超 1500）。真表里如果有合并单元格、多行合并项、金额带货币符号或千分位，效果未验证。<br>③ 单次调用结果，没有重复测。5.58 / 2.57 / 1.88 秒都是 perf_counter 单次实测值，不是多次均值；换模型、换温度、换表长都会变。<br>另外：deepseek-v4.1-flash 跑在局域网内，绝对延迟含内网往返，家用网络下会更慢；明细全中在本例成立，不代表换成别的表（比如发票列有部分、待补三种状态）还能全中。</div>
-<div class="pager"><a href="/fix/benchmark-direction-semantics-20261029/">← 跑分表怎么不标反快慢：先按单位定方向，再排序</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/benchmark-direction-semantics-20261029/">← 跑分表怎么不标反快慢：先按单位定方向，再排序</a><a href="/fix/ledger-detail-ok-sum-fail-20261204/" style="text-align:right">报销表让 AI 挑明细，加法交给脚本：一次只问一件事 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-02 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-04 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

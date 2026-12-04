@@ -108,14 +108,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h3>换成一句人话</h3>
 <p>做流式对话时，这台机八线程每秒约十三个字，八十线程只剩一个字出头。<br>你盯着屏幕等它一个字一个字往外蹦的感受，就是这 11.3 倍。<br>前面那台 1.5B 是 1.9 GB 的权重，一个 8G 显存的卡都装得下，真正拦住你的不是显存，是你自己填的那个 -t。</p>
 <div class="caveat"><strong>失效边界</strong><br>适用边界与三条不能引用的缺口：<br>① 内存带宽是瓶颈这个说法是推断，不是实测。本机三次带宽测试里两次读到伪值（clock_gettime 返回 0），至今没有可信的 GB/s 数字。规格差 2.81 倍与实测倍数大致对得上只能说明方向，不能当因果引用。<br>② 采集时该机负载 5.7~26，不是空载。所有 tok/s 的绝对值可能偏低，同机相对趋势不受影响，但跨天的绝对值不能直接比。<br>③ 桌面机那台 39.66 是 powersave 策略下测的，24 核分三档频率（5.5 / 5.4 / 4.7 GHz），没把调速器拉满。所以服务器输给桌面机 3.04 倍这个结论只会更难看，不会反过来。<br>另外三条口径提醒：单一机器、单次会话采集，没有跨机重复；-p 512 -n 64 是短上下文，长上下文下 KV cache 增长对线程数的敏感性完全没覆盖；GB10 上 -t 20 崩的机理未知，只知道现象，第三次复现前不当结论。</div>
-<div class="pager"><a href="/fix/mac-8gib-int32-allocation-ceiling-20261202/">← Mac 统一内存先撞的不是显存上限，是单块分配 8 GiB 的整型边界</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/mac-8gib-int32-allocation-ceiling-20261202/">← Mac 统一内存先撞的不是显存上限，是单块分配 8 GiB 的整型边界</a><a href="/fix/thread-sweep-before-nproc-20261204/" style="text-align:right">线程数别按 nproc 填：从 1 开始扫，生成和预填是两个峰值 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-02 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-04 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
