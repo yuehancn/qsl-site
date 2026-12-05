@@ -96,14 +96,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>「只差 9% 是引擎差异」是<strong></strong>，不是实测 —— 要拆干净得在同一台机上把 PQ2_0（6.76 GiB）也用 llama.cpp 跑一遍，本轮没做。prefill 的 9.1 倍是<strong></strong>（pp512 vs pp67），只能当量级。官方 M5 Pro 那一格是 PQ2_0 + pp512，与我们 PTQ1_0 权重不同，<strong></strong>。KV cache 增长与长时降频本轮均未采集。</p>
 <div class="caveat"><strong>失效边界</strong><br>5.58 GiB / 20.00 vs 12.72 tok/s</div>
-<div class="pager"><a href="/fix/dgxspark-move-time-payback-20261125/">← DGX Spark 靠省搬运时间回本要 8.7 年：一次只省 145 秒</a><a href="/fix/three-kinds-of-slow-20260930/" style="text-align:right">集群慢不一定是卡不够：三种慢，只有一种值得花钱 →</a></div>
+<div class="pager"><a href="/fix/dgxspark-move-time-payback-20261125/">← DGX Spark 靠省搬运时间回本要 8.7 年：一次只省 145 秒</a><a href="/fix/edit-skeleton-not-film-20261205/" style="text-align:right">接单剪片：AI 交的是骨架不是片子，能省的只有排顺序那半小时 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-04 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-05 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

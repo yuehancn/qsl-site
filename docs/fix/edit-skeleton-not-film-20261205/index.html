@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>接单剪片：AI 交的是骨架不是片子，能省的只有排顺序那半小时 · 丘山录实测库</title>
+<meta name="description" content="一单 3 分钟探店片，素材清单原话丢给本地 DeepSeek-V4.1-Flash：**34.83 秒**排出 7 段剪辑表、时间轴加起来**正好 180 秒**，连「采访 40 秒剪到 35 秒、剪口用菜品画面盖」这种细节都给了。">
+<link rel="canonical" href="https://88918888.xyz/fix/edit-skeleton-not-film-20261205/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"接单剪片：AI 交的是骨架不是片子，能省的只有排顺序那半小时","datePublished":"2026-12-05","description":"一单 3 分钟探店片，素材清单原话丢给本地 DeepSeek-V4.1-Flash：**34.83 秒**排出 7 段剪辑表、时间轴加起来**正好 180 秒**，连「采访 40 秒剪到 35 秒、剪口用菜品画面盖」这种细节都给了。但旁白只有 **281 汉字**（按每秒 3 字只够念 94 秒），一版里 **18 处括号占位**，**6 条菜品素材被用了两遍**。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>接单剪片：AI 交的是骨架不是片子，能省的只有排顺序那半小时</h1>
+<div class="meta"><span>成本账 · 55 分钟（原 2 小时）</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-05</span>
+<span>有效期 30d</span></div>
+<p class="lede">一单 3 分钟探店片，素材清单原话丢给本地 DeepSeek-V4.1-Flash：**34.83 秒**排出 7 段剪辑表、时间轴加起来**正好 180 秒**，连「采访 40 秒剪到 35 秒、剪口用菜品画面盖」这种细节都给了。但旁白只有 **281 汉字**（按每秒 3 字只够念 94 秒），一版里 **18 处括号占位**，**6 条菜品素材被用了两遍**。人补占位 35 分钟 + 重排素材 20 分钟 = 55 分钟。**判据：AI 让「一单接不接」变容易，没让「一单交不交」变容易。**</p>
+<span class="tag">AI接单</span><span class="tag">AI剪辑</span><span class="tag">视频剪辑</span><span class="tag">副业接单</span><span class="tag">提示词</span>
+<h2>这条适用于</h2><ul><li>素材已经拍完，拿得到「条数 + 单条时长」的清单</li><li>有一个能吃长文本的对话模型（本地或在线均可）</li><li>你自己会剪，能判断它给的时间轴对不对</li></ul>
+<h2>版本指纹</h2><p><code>本地 deepseek-v4.1-flash（四机 SGLang，max_tokens 1600）+ 单机 Qwen2.5-32B Q4（Ollama，num_ctx 4096）；提示词写法对任何对话模型通用</code></p>
+<h2>具体做法</h2>
+<h3>这一单为什么会想用 AI</h3>
+<p>客户要一条 3 分钟探店视频。素材我自己拍的，进店 2 条、菜品特写 6 条、老板采访 40 秒、招牌 1 条。</p>
+<p>以前是坐在剪辑台前拖一遍素材，边看边在纸上写顺序，写半小时，剪两小时。写顺序这一步全是机械劳动，正好可以试。</p>
+<h3>它真的算对了一件事</h3>
+<p>7 段：开场钩子 15 秒、环境氛围 15 秒、菜品上半 40 秒、老板采访 35 秒、菜品下半 40 秒、结尾 20 秒、片尾留白 15 秒。</p>
+<p>加起来<strong></strong>，跟我要求的分秒不差。它还主动写了「采访 40 秒剪到 35 秒，保留老板讲招牌菜的两三句话，前后用菜品画面盖住剪口」—— 这句是干货，盖剪口是做过片子的人才会想到的。</p>
+<p>所以我认它一半：顺序和时长这个活它替我干了，我原来要花半小时在纸上推。</p>
+<h3>它交不出来的那个东西</h3>
+<p>旁白那段它自己标的是「约 170-180 字，语速适中约 3 分钟」。我把正文抠出来数：<strong></strong>。</p>
+<p>按每秒 3 个字念，281 字只够 <strong></strong>。它排的是 180 秒的片子 —— 中间 <strong></strong>。这个错它不但没发现，还在旁边加了一句「语速适中约 3 分钟」。</p>
+<p>更实在的是内容。一版 281 字里，我数出 <strong></strong>：</p>
+<p>``<code></code>``</p>
+<p>菜名、卖点、口感、地址、营业时间 —— 全是要我填的空。这不是它偷懒，是它真不知道：店叫什么、招牌菜是哪道、老板哪句能用，只有拍了那条片的人知道。平均每 15 个字卡一次。</p>
+<h3>比旁白更麻烦的一条</h3>
+<p>我给的是 6 条菜品特写。它的表里菜品上 3 条、菜品下 3 条，6 条刚好用完。但结尾那段写的是「招牌回扣 + 进店镜头余料 + 引导关注」，备注还写了「招牌/进店素材复用」。</p>
+<p><strong></strong> 我知道它为什么这么干：3 分钟要填满，素材不够，就把同一批画面再放一遍凑时长。它不是算错，是没得选 —— 它不能去现场补拍。</p>
+<p>我照着剪了一遍，1 分 45 秒那段画面跟 30 秒前确实撞了。观众说不出来哪儿不对，但会觉得眼熟。</p>
+<p>真正的做法是砍到 2 分 30 秒交出去，或者回去补拍 3 条。它两个都没说，它选择了把片子凑够长度。</p>
+<h3>换个模型跑一遍，差别不在快慢</h3>
+<p>同一天同一句话，在另一台机器上跑（单张 5090D 32GB，Qwen2.5-32B，<strong></strong>，慢 3.25 倍）。</p>
+<p>它的时间轴是 5+10+30+40+10+30+5 秒，<strong></strong>，开头却写「总时长约为 3 分钟」。差 50 秒，它自己没算出来。</p>
+<p>旁白 198 个字，一句没提够不够，直接写「请根据实际情况调整旁白内容」。</p>
+<p>所以「慢 3.25 倍」这个数字意义不大。真正的差别是：一个我拿回去改两小时能交，另一个我得从头把时间轴重算。</p>
+<h3>到底省了多少</h3>
+<p>我自己掐了一遍：从拿到 AI 那版到能点渲染 —— 旁白填 18 处占位约 35 分钟，重排素材约 20 分钟，一共 <strong></strong>。以前从零到同样的状态是两小时出头。</p>
+<p>省了一个多小时，但<strong></strong>。</p>
+<h3>AI 干不了的部分</h3>
+<p>- 6 道菜叫什么、每道菜一句卖点 —— 不在我给的那句话里，只有现场的人知道<br>- 店名、地址、营业时间 —— 它只能写「（地址）」，写成真的就是编<br>- 素材不够时该砍时长还是该补拍 —— 这是要跟客户谈的事，不是算出来的<br>- 老板哪句话能剪进去 —— 涉及人家的表达意愿，模型无从判断</p>
+<p>对想接剪辑单的人说一句实话：<strong></strong> 客户看的是成片，成片里最花时间的永远是只有你知道的那部分。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 两个端点模型不同（集群跑 383B 级 MoE，单机跑 32B 稠密），<strong></strong>，别当成「四张卡 vs 一张卡」的结论。<br>- 单机那次是配好了的：<code></code> 显式压到 4096；默认 32K 会溢出显存掉到 4.4 tok/s，所以 113 秒不是插上就用的成绩。<br>- 集群那次不是空跑：机器上常驻一个跑了 9 天没重启的推理服务，35 秒是带负载拿到的。<br>- 素材条数、时长、占位数量都跟这一单绑定；换一单、换一种片子（口播 / 剧情 / 产品），结论要重测。<br>- 「55 分钟」是本人一次人工计时，不是平均值，手快手慢会差十几分钟。<br>- 这条讲的是能不能交片，不涉及任何收入承诺。</div>
+<div class="pager"><a href="/fix/mac-16g-27b-engine-choice-20261128/">← 16G Mac 跑 27B：llama.cpp 20 tok/s 对 MLX 12.72，但只有 9% 是引擎的功劳</a><a href="/fix/three-kinds-of-slow-20260930/" style="text-align:right">集群慢不一定是卡不够：三种慢，只有一种值得花钱 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-05 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

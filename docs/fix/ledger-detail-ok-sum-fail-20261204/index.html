@@ -112,14 +112,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p>住宿超标那 5 行<strong></strong>：谁该补说明、哪一行其实是误录、这笔钱批不批 —— 它给不出判断，因为表里没有这些信息。它只能告诉你哪几行有问题，然后停在那一行。</p>
 <p>这也是为什么整趟人工还是花了 23 分钟：模型 5.58 秒，核对 3 分钟，剩下都是整理 CSV、粘贴、处理这 5 行的后续。<strong></strong></p>
 <div class="caveat"><strong>失效边界</strong><br>- 所有耗时均为单次调用的 perf_counter 实测值，非估算、非多次均值，换台机器数字会变。<br>- 表是 200 行确定性合成表（不含真实个人信息），行数、列数、缺失比例都会影响结果，别把 22 行当成通用值。<br>- 「模型只会挑不会算」这条结论，在这一个模型、这一张表上验证；换模型可能算术更准，但<strong></strong>，交给脚本是零成本的。<br>- 涉密/含真实姓名的表，走本地推理，别往公网上贴。</div>
-<div class="pager"><a href="/fix/reimburse-ledger-detail-vs-sum-20261203/">← 200 行报销：模型五秒半挑出缺发票行，但加总错了 5,578.60 元</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/reimburse-ledger-detail-vs-sum-20261203/">← 200 行报销：模型五秒半挑出缺发票行，但加总错了 5,578.60 元</a><a href="/fix/meeting-minutes-todo-blanks-20261205/" style="text-align:right">会议记录变待办：它不编，只把「要人补」缩进一对括号里 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-04 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-05 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
