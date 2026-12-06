@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 批改孩子英语作文：它挑错准，但三处要人来收尾 · 丘山录实测库</title>
+<meta name="description" content="四十个词的英语作文丢给本地 DeepSeek-V4.1-Flash：**13.45 秒**出 **1351 字符**（其中中文 236 字），very like / There have 这类错挑得准，还讲清了为什么。">
+<link rel="canonical" href="https://88918888.xyz/fix/essay-review-pick-not-decide-20261206/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI 批改孩子英语作文：它挑错准，但三处要人来收尾","datePublished":"2026-12-06","description":"四十个词的英语作文丢给本地 DeepSeek-V4.1-Flash：**13.45 秒**出 **1351 字符**（其中中文 236 字），very like / There have 这类错挑得准，还讲清了为什么。但它有一处「建议：原句」一字未改、两处给候选让你自己选、总结被 500 token 上限切断却不吭声。**判据：它给的是「错在哪」的清单，不是「照这个改」的成品。**","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>AI 批改孩子英语作文：它挑错准，但三处要人来收尾</h1>
+<div class="meta"><span>工程习惯 · 13.45 秒出稿 + 6 分钟收尾</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-06</span>
+<span>有效期 30d</span></div>
+<p class="lede">四十个词的英语作文丢给本地 DeepSeek-V4.1-Flash：**13.45 秒**出 **1351 字符**（其中中文 236 字），very like / There have 这类错挑得准，还讲清了为什么。但它有一处「建议：原句」一字未改、两处给候选让你自己选、总结被 500 token 上限切断却不吭声。**判据：它给的是「错在哪」的清单，不是「照这个改」的成品。**</p>
+<span class="tag">AI辅导作业</span><span class="tag">英语作文</span><span class="tag">家长辅导</span><span class="tag">学习效率</span><span class="tag">提示词</span>
+<h2>这条适用于</h2><ul><li>有一段孩子写的英文短作文（几十词即可）</li><li>本地或在线任一大模型，能按要求「指出问题 + 给改法」</li><li>你自己英语够判断它挑的错对不对</li></ul>
+<h2>版本指纹</h2><p><code>本地 deepseek-v4.1-flash（四机集群）；单次输出上限 500 token；提示词写法对任何对话模型通用</code></p>
+<h2>具体做法</h2>
+<h3>四十个词就到头的作文</h3>
+<p>孩子四年级，英语作文写不长，四十个词就到头了。老师让家长先看一眼，我能看出别扭，说不出为什么。</p>
+<p>那篇写家乡：</p>
+<p>&gt; I very like my hometown. It is a small city, but I think it is very beautiful. There have many trees and a long river. I often go there with my friends.</p>
+<p>我读了两遍，改不出来。于是把原文丢给本地跑的 DeepSeek-V4.1-Flash，只加一句「帮我改一下这篇英语作文，指出问题」。</p>
+<p><strong></strong> 跑了 3 次，11.99 / 13.45 / 15.65 秒，取中位。</p>
+<h3>以前我怎么改</h3>
+<p>拿手机查三个词，来回翻，二十分钟。改出来的东西我自己也不敢保证对 —— 「very like」我知道不对，但「There have」这种我一度觉得能接受。</p>
+<p>那晚上真正费时间的不是找错，是<strong></strong>。</p>
+<h3>它交对的部分</h3>
+<p>逐句分析，每句标出问题、给改法。第一条：</p>
+<pre><code>```
+&quot;I very like my hometown.&quot;
+  - 问题：very 不能直接修饰动词 like。英语中要用 very much 来修饰动词。
+  - 修改：I like my hometown very much.
+```</code></pre>
+<p>对的，而且把「为什么」讲清了 —— 不是「这样写更好」，是「very 不能修饰动词」。孩子下次再犯，我能拿这句让他自己想起来。「There have many trees」那条也对，直接点出是中式英语，该用 There be 句型。</p>
+<h3>三处它交不了差</h3>
+<p><strong></strong></p>
+<p><code></code> 它的建议是「可保留，但逻辑上稍欠自然」，原句原样搬回去。孩子照着改，这段不会有任何变化。</p>
+<p><strong></strong></p>
+<p>第四句原句 37 个字符，它给两个方案，各 40 多字符，让孩子自己选。一份批改做到这一步，等于把最需要判断的那一下推回给你了。</p>
+<p><strong></strong></p>
+<p>最后一行停在「代词 there」就没有了。不是模型讲到一半停了，是我调用时给的<strong></strong>，它还没说完就被切掉。但交到孩子手里的那份批改上，<strong></strong>。</p>
+<p>还有一处容易忽略：<strong></strong>。剩下全是英文原文、星号、反引号，信息密度低得离谱。</p>
+<h3>AI 干不了的部分</h3>
+<p>- <strong></strong>：把「我同意原句」也当成建议排出来，和真改动的那几条并排放，看不出区别。<br>- <strong></strong>：四年级刚学 very much 还是早学过了，它只会把错全挑出来，不知道该重点讲哪条。<br>- <strong></strong>：两个候选摆着不选，得看完原句、看孩子水平、看老师这次批的是什么，才能定。<br>- <strong></strong>：输出少一半它不报警，要点齐不齐得你自己数。</p>
+<h3>这笔账</h3>
+<p>以前二十分钟，现在 13.45 秒出稿，我再花五六分钟挑哪条给孩子看、把两个候选定成一个、把被切掉的总结补回来。<strong></strong></p>
+<p>顺序建议反过来：<strong></strong> —— 他会以为「建议：原句」那条也是要他改的，改完发现一个字没变。</p>
+<p>全程跑在自己家里那台机器上，没联网、没订阅费。一个学期几十篇作文，按月付费是最不划算的一笔。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 只有一篇四十个词的短作文；长作文、字数更多的情况下，截断与漏条会更严重，本次没测。<br>- 耗时是从点发送到最后一个字出现，连跑 3 次取中位（11.99 / 13.45 / 15.65 秒）；换机器、换版本数字会变。<br>- 「1351 字符 / 236 中文字 / 500 token 上限」是本轮这一组调用的实际数字，不是模型规格。<br>- 作文原文为孩子本人所写，本地推理，不外传。<br>- 本文只谈「批改能不能直接用」，不涉及任何收入承诺。</div>
+<div class="pager"><a href="/fix/meeting-minutes-todo-blanks-20261205/">← 会议记录变待办：它不编，只把「要人补」缩进一对括号里</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

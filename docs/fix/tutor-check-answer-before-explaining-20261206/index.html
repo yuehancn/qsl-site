@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 给孩子讲题：先看它算得对不对，再看它讲得清不清 · 丘山录实测库</title>
+<meta name="description" content="一道四年级鸡兔同笼，同一段提示词、温度 0.3，三个模型各跑 3 遍：本地部署的 DeepSeek-V4.1-Flash **15.62 秒**、708 字、**3/3 全对**，自家 Ollama 的 qwen2.5:32b **75.23 秒**、438 字、3/3 对但只给方程，qwen2.">
+<link rel="canonical" href="https://88918888.xyz/fix/tutor-check-answer-before-explaining-20261206/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI 给孩子讲题：先看它算得对不对，再看它讲得清不清","datePublished":"2026-12-06","description":"一道四年级鸡兔同笼，同一段提示词、温度 0.3，三个模型各跑 3 遍：本地部署的 DeepSeek-V4.1-Flash **15.62 秒**、708 字、**3/3 全对**，自家 Ollama 的 qwen2.5:32b **75.23 秒**、438 字、3/3 对但只给方程，qwen2.5:0.5b **0.57 秒**、625 字、**0/3**，三遍三个答案。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>AI 给孩子讲题：先看它算得对不对，再看它讲得清不清</h1>
+<div class="meta"><span>工程习惯 · 15.62 秒出讲法 + 2 分钟验答案</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-06</span>
+<span>有效期 30d</span></div>
+<p class="lede">一道四年级鸡兔同笼，同一段提示词、温度 0.3，三个模型各跑 3 遍：本地部署的 DeepSeek-V4.1-Flash **15.62 秒**、708 字、**3/3 全对**，自家 Ollama 的 qwen2.5:32b **75.23 秒**、438 字、3/3 对但只给方程，qwen2.5:0.5b **0.57 秒**、625 字、**0/3**，三遍三个答案。**判据：讲得清楚不等于讲得对 —— 先让模型把答案算出来验一遍，再听它怎么讲。**</p>
+<span class="tag">AI辅导作业</span><span class="tag">家长辅导</span><span class="tag">小学数学</span><span class="tag">提示词</span><span class="tag">本地部署</span>
+<h2>这条适用于</h2><ul><li>有一台能跑 32B 档模型的机器（单卡 24GB 以上），或本地/在线任一大模型</li><li>你自己会算这道题，能判断它给的答案对不对</li><li>孩子就在旁边，能当场复述或摆一遍</li></ul>
+<h2>版本指纹</h2><p><code>本地 deepseek-v4.1-flash（四机集群，SGLang）+ Ollama qwen2.5:32b / qwen2.5:0.5b（Q4_K_M）；温度 0.3，提示词写法对任何对话模型通用</code></p>
+<h2>具体做法</h2>
+<h3>那天晚上的事</h3>
+<p>晚上九点，孩子拿作业本过来，指着一道应用题说不会。我讲了二十分钟，他点头；让他复述，又说不清。</p>
+<p>题是四年级的鸡兔同笼：一共 12 只，腿 34 条，鸡兔各几只。答案鸡 7 只、兔 5 只。</p>
+<p>我不是不会算，是<strong></strong>。孩子点头不代表听懂，只代表「我不想让你再讲一遍」。</p>
+<h3>换了三种模型各跑三遍</h3>
+<p>同一段提示词、同一道题、温度 0.3，每个模型跑三遍，答案抄进脚本核只数和腿数。</p>
+<p>- <strong></strong>：三次 13.39 / 15.62 / 16.25 秒，中位 <strong></strong>；输出 700-732 字，取 708；<strong></strong>。<br>- <strong></strong>：三次 67.47 / 75.23 / 77.36 秒，中位 <strong></strong>；438 字；3/3 对。<br>- <strong></strong>：三次 0.51 / 0.57 / 3.50 秒，中位 <strong></strong>；625 字；<strong></strong>。</p>
+<p>说清楚一件事：这张表里<strong></strong>。DeepSeek 跑在四机集群、qwen 跑在一张卡上，既换模型也换机器，两个变量搅在一起。但「答案对不对」可以横着比，因为它跟跑在哪台机器上无关。</p>
+<h3>最吓人的是最下面那行</h3>
+<p>0.5B 0.57 秒就答完，比 75 秒快 132 倍。三遍三个答案，全错：17+8 / 11+3 / 4+8。</p>
+<pre><code>最危险的是 11 + 3 = 14 只那遍。题目白纸黑字写着 12 只，它数出 14 只，可腿数算出来 34，正好对。一个没耐心的家长扫一眼「腿数对上了」，就过了。</code></pre>
+<pre><code>而它说这话的口吻是：「如果 y = 3，则 x = 11，这符合题目条件」。</code></pre>
+<p><strong></strong></p>
+<p>第三遍更难看：它一边写「4 只鸡 8 只兔」，一边让它们有 48 条腿，跟题目的 34 条腿打架，然后宣布做完了。</p>
+<p>三遍答案互不相同，也没有一次收敛。不是偶尔算错，是根本没有解题能力。</p>
+<h3>讲对的那两个，差在哪</h3>
+<p>DeepSeek 和 qwen32b 三遍全对，步骤也稳定。</p>
+<p>区别在<strong></strong>：DeepSeek 三次都给了「拿 12 个纸片摆一摆」的动手建议；qwen32b 三次都没有，给的是干净的方程 —— 步骤没错，但那是一份「答案」，不是一份「教法」。</p>
+<p>我问的是「我不会讲」。方程他能看懂一半，摆纸片两分钟就懂。</p>
+<p>还有一个反直觉的观察：<strong></strong>（625 字 vs 438 字）。它用字数撑起了「我正在认真思考」的外观，编号一到六、算式都摆着，只是每一步都不成立。</p>
+<h3>AI 干不了的部分</h3>
+<p>- <strong></strong>：错的那份读起来同样自信，没有任何一处提示「我可能算错了」。<br>- <strong></strong>：刚学假设法还是一年前学过，它只会把整套讲法铺一遍。<br>- <strong></strong>：孩子到底是懂了，还是又点头了，只有坐在旁边的人看得出来。<br>- 我只测了<strong></strong>。0.5B 三遍全错只说明这道题它不会，不能推广成「所有小模型都不行」—— 要下那个结论至少得跑二十道题。</p>
+<h3>落地怎么做</h3>
+<pre><code>1. 问「这孩子不会，我该怎么讲」，别问「答案是多少」。
+2. 先把答案抠出来自己验一遍（本题 7 + 5 = 12、7x2 + 5x4 = 34）。
+3. 看它有没有给可动手的动作；只给方程的，当参考不当教法。
+4. 让孩子复述或摆一遍，摆得出来才算过。</code></pre>
+<p><strong></strong></p>
+<p>全程跑在自己家里那几台机器上，没联网、没按次付费。天天要问的题，一年到头最不该付的是订阅费。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 只测了一道题（四年级鸡兔同笼），样本量为 1；「0.5B 不行」只对这道题成立，不外推到所有小模型。<br>- 三个模型<strong></strong>（四机集群 vs 单张 5090D），耗时不能横着比，只能比答案对错。<br>- 耗时是从点发送到最后一个字出现，手机秒表掐，每档 3 次取中位；换机器、换版本，数字会变。<br>- 温度固定 0.3，同一提示词；换提示词写法，讲法与篇幅都会变。<br>- 本文只谈「能不能讲对」，不涉及任何收入承诺。</div>
+<div class="pager"><a href="/fix/benchmark-direction-semantics-20261029/">← 跑分表怎么不标反快慢：先按单位定方向，再排序</a><a href="/fix/reimburse-ledger-detail-vs-sum-20261203/" style="text-align:right">200 行报销：模型五秒半挑出缺发票行，但加总错了 5,578.60 元 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
