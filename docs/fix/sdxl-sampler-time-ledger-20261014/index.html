@@ -6,7 +6,7 @@
 <title>SDXL 采样器耗时差 64%、画面差与耗时无关：euler 与 ddim 同 seed 出图逐像素一致 · 丘山录实测库</title>
 <meta name="description" content="同 seed / 同 20 步 / 同 1024² 下，11 个采样器耗时从 lms 2.186 秒到 dpmpp_2s_ancestral 4.137 秒（差 64%），但画面变化与耗时无关：慢的 heun（3.950s）RMS只有 17.51，快的 dpmpp_2m_sde（2.">
 <link rel="canonical" href="https://88918888.xyz/fix/sdxl-sampler-time-ledger-20261014/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SDXL 采样器耗时差 64%、画面差与耗时无关：euler 与 ddim 同 seed 出图逐像素一致","datePublished":"2026-10-14","description":"同 seed / 同 20 步 / 同 1024² 下，11 个采样器耗时从 lms 2.186 秒到 dpmpp_2s_ancestral 4.137 秒（差 64%），但画面变化与耗时无关：慢的 heun（3.950s）RMS只有 17.51，快的 dpmpp_2m_sde（2.770s）RMS 反有 39.79。","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SDXL 采样器耗时差 64%、画面差与耗时无关：euler 与 ddim 同 seed 出图逐像素一致","datePublished":"2026-12-07","description":"同 seed / 同 20 步 / 同 1024² 下，11 个采样器耗时从 lms 2.186 秒到 dpmpp_2s_ancestral 4.137 秒（差 64%），但画面变化与耗时无关：慢的 heun（3.950s）RMS只有 17.51，快的 dpmpp_2m_sde（2.770s）RMS 反有 39.79。","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>SDXL 采样器耗时差 64%、画面差与耗时无关：euler 与 ddim 同 seed 出图逐像素一致</h1>
-<div class="meta"><span>性能 · 5 步 / 20 分钟</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-10-14</span>
+<div class="meta"><span>性能 · 5 步 / 20 分钟</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">同 seed / 同 20 步 / 同 1024² 下，11 个采样器耗时从 lms 2.186 秒到 dpmpp_2s_ancestral 4.137 秒（差 64%），但画面变化与耗时无关：慢的 heun（3.950s）RMS只有 17.51，快的 dpmpp_2m_sde（2.770s）RMS 反有 39.79。另外 euler 与 ddim 在同 seed 下输出逐像素一致（最大差值 0），ddim 还快 7%。调度器则相反：7 个耗时极差仅 0.23 秒（11%），画面 RMS 最大到 16.24。</p>
 <span class="tag">SDXL</span><span class="tag">采样器</span><span class="tag">调度器</span><span class="tag">ComfyUI</span><span class="tag">出图时间</span><span class="tag">本地部署</span><span class="tag">成本账</span><span class="tag">显卡选型</span>
@@ -106,7 +106,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

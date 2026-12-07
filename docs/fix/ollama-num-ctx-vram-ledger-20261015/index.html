@@ -6,7 +6,7 @@
 <title>Ollama 默认吃 14.3G 显存，改一个参数降到 9.7G（16GB 卡装不下 14B 的真原因） · 丘山录实测库</title>
 <meta name="description" content="同一台 5090D、同一个 qwen2.5:14b（Q4_K_M，9.0GB），只改上下文长度 num_ctx：2048/4096/8192/16384/32768 → 实际显存 8.45/8.83/9.71/11.23/14.26 GiB。">
 <link rel="canonical" href="https://88918888.xyz/fix/ollama-num-ctx-vram-ledger-20261015/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Ollama 默认吃 14.3G 显存，改一个参数降到 9.7G（16GB 卡装不下 14B 的真原因）","datePublished":"2026-10-15","description":"同一台 5090D、同一个 qwen2.5:14b（Q4_K_M，9.0GB），只改上下文长度 num_ctx：2048/4096/8192/16384/32768 → 实际显存 8.45/8.83/9.71/11.23/14.26 GiB。模型本体一直 9.0GB 没变，多出来全是 KV 缓存 —— 2048 拉到 32768 多占 5.80 GiB（约 198 KB/token）。","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Ollama 默认吃 14.3G 显存，改一个参数降到 9.7G（16GB 卡装不下 14B 的真原因）","datePublished":"2026-12-07","description":"同一台 5090D、同一个 qwen2.5:14b（Q4_K_M，9.0GB），只改上下文长度 num_ctx：2048/4096/8192/16384/32768 → 实际显存 8.45/8.83/9.71/11.23/14.26 GiB。模型本体一直 9.0GB 没变，多出来全是 KV 缓存 —— 2048 拉到 32768 多占 5.80 GiB（约 198 KB/token）。","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>Ollama 默认吃 14.3G 显存，改一个参数降到 9.7G（16GB 卡装不下 14B 的真原因）</h1>
-<div class="meta"><span>性能 · 5 档扫描 / 10 分钟</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-10-15</span>
+<div class="meta"><span>性能 · 5 档扫描 / 10 分钟</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">同一台 5090D、同一个 qwen2.5:14b（Q4_K_M，9.0GB），只改上下文长度 num_ctx：2048/4096/8192/16384/32768 → 实际显存 8.45/8.83/9.71/11.23/14.26 GiB。模型本体一直 9.0GB 没变，多出来全是 KV 缓存 —— 2048 拉到 32768 多占 5.80 GiB（约 198 KB/token）。关键陷阱：不指定时 Ollama 0.40.4 默认就是 32768，而 decode 吞吐五档全在 136.4–137.4 tok/s（极差仅 0.7%）。上下文大小不影响速度，只影响你装不装得下。</p>
 <span class="tag">Ollama</span><span class="tag">num_ctx</span><span class="tag">KV缓存</span><span class="tag">显存</span><span class="tag">本地部署</span><span class="tag">qwen2.5</span><span class="tag">显卡选型</span><span class="tag">16GB显卡</span>
@@ -104,6 +104,9 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 → 上下文从 32768 砍到 8192，prefill 耗时完全不变（都是 1.05 秒），白付 4.5 GiB。</code></pre>
 <p>decode 吞吐（5 档 × 3 次取中位）：136.4–137.4 tok/s，极差 0.7%。</p>
 <p>参考：qwen2.5:14b 在 16GB 卡（16311 MiB）上，32768 档的 14.26 GiB 加上系统常驻就装不下；同一模型 8192 档只需 9.71 GiB。</p>
+<pre><code>🔴 2026-12-07 复核补充（默认值已变，实测值不变）：Ollama 自 0.40.16 起（官方 Context length 文档，2026-11-19 报道确认）把「默认上下文=固定 4096」改成按显存分档：&lt; 24 GiB → 4K；24~48 GiB → 32K；≥ 48 GiB → 256K。而本机 32GB 卡的 0.40.4 当时默认生效是 32768 —— 这两个事实都对，只是版本不同。
+⇒ 照做时的判据改成：先看 `ollama ps` 里那一列实际的 context，别假设默认值。在 &lt; 24 GiB 的卡上，新版默认只有 4K（几十页文档会被静默截断），必须显式 `num_ctx`；在 32GB 卡上默认 32K 反而白占 5.8 GiB（本文实测），同样要显式降到 8192。
+本轮未重跑实测：上面五档数字仍是 2026-10-15 / Ollama 0.40.4 的本机测量值。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>本结论为本机实测（RTX 5090D 32GB / Ollama 0.40.4 / qwen2.5:14b Q4_K_M；驱动 591.86）。显存占用为 Ollama 接口自报的 size_vram（模型 + 上下文缓存），非 nvidia-smi 整卡读数；吞吐为 3 次重复的中位数。每 token 缓存占用为由两端实测值线性折算的估算，非逐档独立测量。KV 缓存实际占用与模型架构（层数 / KV 头数）相关，换模型数值会不同。测量前已停止占卡进程。因驱动与框架版本差异，你的数值可能与本文不同。</div>
 <div class="pager"><a href="/fix/sdxl-step-fixed-overhead-20261012/">← SDXL 出图时间不过原点：每张先花 0.378 秒固定开销</a><a href="/fix/nvenc-vs-x264-encoder-choice-20261016/" style="text-align:right">显卡编码反而更慢更大：nvenc 体积 2.44 倍只换回第五位小数的画质 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
@@ -112,7 +115,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

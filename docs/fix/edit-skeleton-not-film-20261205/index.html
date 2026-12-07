@@ -124,14 +124,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p>- 6 道菜叫什么、每道菜一句卖点 —— 不在我给的那句话里，只有现场的人知道<br>- 店名、地址、营业时间 —— 它只能写「（地址）」，写成真的就是编<br>- 素材不够时该砍时长还是该补拍 —— 这是要跟客户谈的事，不是算出来的<br>- 老板哪句话能剪进去 —— 涉及人家的表达意愿，模型无从判断</p>
 <p>对想接剪辑单的人说一句实话：<strong></strong> 客户看的是成片，成片里最花时间的永远是只有你知道的那部分。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 两个端点模型不同（集群跑 383B 级 MoE，单机跑 32B 稠密），<strong></strong>，别当成「四张卡 vs 一张卡」的结论。<br>- 单机那次是配好了的：<code></code> 显式压到 4096；默认 32K 会溢出显存掉到 4.4 tok/s，所以 113 秒不是插上就用的成绩。<br>- 集群那次不是空跑：机器上常驻一个跑了 9 天没重启的推理服务，35 秒是带负载拿到的。<br>- 素材条数、时长、占位数量都跟这一单绑定；换一单、换一种片子（口播 / 剧情 / 产品），结论要重测。<br>- 「55 分钟」是本人一次人工计时，不是平均值，手快手慢会差十几分钟。<br>- 这条讲的是能不能交片，不涉及任何收入承诺。</div>
-<div class="pager"><a href="/fix/mac-16g-27b-engine-choice-20261128/">← 16G Mac 跑 27B：llama.cpp 20 tok/s 对 MLX 12.72，但只有 9% 是引擎的功劳</a><a href="/fix/three-kinds-of-slow-20260930/" style="text-align:right">集群慢不一定是卡不够：三种慢，只有一种值得花钱 →</a></div>
+<div class="pager"><a href="/fix/mac-16g-27b-engine-choice-20261128/">← 16G Mac 跑 27B：llama.cpp 20 tok/s 对 MLX 12.72，但只有 9% 是引擎的功劳</a><a href="/fix/shootlist-time-sum-check-20261207/" style="text-align:right">接单剪辑：分镜表先按一遍总时长和素材账，再开剪 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

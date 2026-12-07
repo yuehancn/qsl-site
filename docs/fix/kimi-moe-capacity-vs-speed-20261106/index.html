@@ -6,7 +6,7 @@
 <title>MoE 大模型能不能跑：容量和速度是两笔账，别混成一句「太大了」 · 丘山录实测库</title>
 <meta name="description" content="Kimi K3.1 Pro 权重 1561GB，按单卡 141GB 算要 12 张卡；同一天网上两批说法——「2.8T 没戏」和「MoE 只激活 104B 没那么吓人」——都对但都没说到点上。">
 <link rel="canonical" href="https://88918888.xyz/fix/kimi-moe-capacity-vs-speed-20261106/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"MoE 大模型能不能跑：容量和速度是两笔账，别混成一句「太大了」","datePublished":"2026-11-06","description":"Kimi K3.1 Pro 权重 1561GB，按单卡 141GB 算要 12 张卡；同一天网上两批说法——「2.8T 没戏」和「MoE 只激活 104B 没那么吓人」——都对但都没说到点上。容量是加法题、速度才是带宽题：总参是 65B 稠密模型的 43 倍，每 token 读取量只多 60%，但那 12 张卡一张都不能少。附两步判断顺序。","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"MoE 大模型能不能跑：容量和速度是两笔账，别混成一句「太大了」","datePublished":"2026-12-07","description":"Kimi K3.1 Pro 权重 1561GB，按单卡 141GB 算要 12 张卡；同一天网上两批说法——「2.8T 没戏」和「MoE 只激活 104B 没那么吓人」——都对但都没说到点上。容量是加法题、速度才是带宽题：总参是 65B 稠密模型的 43 倍，每 token 读取量只多 60%，但那 12 张卡一张都不能少。附两步判断顺序。","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>MoE 大模型能不能跑：容量和速度是两笔账，别混成一句「太大了」</h1>
-<div class="meta"><span>成本账 · 约 2 步 / 10 分钟估算</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-11-06</span>
+<div class="meta"><span>成本账 · 约 2 步 / 10 分钟估算</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">Kimi K3.1 Pro 权重 1561GB，按单卡 141GB 算要 12 张卡；同一天网上两批说法——「2.8T 没戏」和「MoE 只激活 104B 没那么吓人」——都对但都没说到点上。容量是加法题、速度才是带宽题：总参是 65B 稠密模型的 43 倍，每 token 读取量只多 60%，但那 12 张卡一张都不能少。附两步判断顺序。</p>
 <span class="tag">MoE</span><span class="tag">激活率</span><span class="tag">容量</span><span class="tag">显存</span><span class="tag">内存</span><span class="tag">Kimi</span><span class="tag">B200</span><span class="tag">稠密模型</span><span class="tag">本地部署</span><span class="tag">选型</span><span class="tag">大模型</span><span class="tag">参数量</span>
@@ -111,7 +111,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

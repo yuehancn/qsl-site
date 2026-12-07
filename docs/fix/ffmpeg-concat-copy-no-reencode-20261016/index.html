@@ -6,7 +6,7 @@
 <title>ffmpeg 拼片头不该重编：加 7 秒，全片被重走一遍编码器 · 丘山录实测库</title>
 <meta name="description" content="成片加 3 秒片头 + 4 秒片尾，两段合计只占发布版体积 1.6%，但产线的 concat 步骤把 116.4 秒正片整段用 libx264 重编了一遍，多出 725,385 字节 = +10.05%。">
 <link rel="canonical" href="https://88918888.xyz/fix/ffmpeg-concat-copy-no-reencode-20261016/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ffmpeg 拼片头不该重编：加 7 秒，全片被重走一遍编码器","datePublished":"2026-10-16","description":"成片加 3 秒片头 + 4 秒片尾，两段合计只占发布版体积 1.6%，但产线的 concat 步骤把 116.4 秒正片整段用 libx264 重编了一遍，多出 725,385 字节 = +10.05%。","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ffmpeg 拼片头不该重编：加 7 秒，全片被重走一遍编码器","datePublished":"2026-12-07","description":"成片加 3 秒片头 + 4 秒片尾，两段合计只占发布版体积 1.6%，但产线的 concat 步骤把 116.4 秒正片整段用 libx264 重编了一遍，多出 725,385 字节 = +10.05%。","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>ffmpeg 拼片头不该重编：加 7 秒，全片被重走一遍编码器</h1>
-<div class="meta"><span>排障 · 两路线对照 / 116 秒正片</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-10-16</span>
+<div class="meta"><span>排障 · 两路线对照 / 116 秒正片</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">成片加 3 秒片头 + 4 秒片尾，两段合计只占发布版体积 1.6%，但产线的 concat 步骤把 116.4 秒正片整段用 libx264 重编了一遍，多出 725,385 字节 = +10.05%。同一份输入实测两条路线：重编 7,945,595 B / 2.55 秒 / 正片段落 SSIM 0.996955；-c copy 7,220,210 B / 0.08 秒 / SSIM 1.000000 —— 体积省 10%、耗时省 32 倍，画质反而更好。前提是三段流编码参数完全一致（本机实测九个字段全同）。</p>
 <span class="tag">ffmpeg</span><span class="tag">concat</span><span class="tag">重编</span><span class="tag">体积</span><span class="tag">编码参数</span><span class="tag">本地部署</span><span class="tag">AI音视频</span><span class="tag">成片产线</span>
@@ -116,7 +116,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

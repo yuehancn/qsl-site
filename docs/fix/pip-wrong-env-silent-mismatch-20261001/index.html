@@ -6,7 +6,7 @@
 <title>pip 装成功了程序还是缺包：多 Python 环境的静默错配 · 丘山录实测库</title>
 <meta name="description" content="pip 返回 Successfully installed、import 也真的通，程序还是报 ModuleNotFoundError —— 因为机器上同时活着三套 Python。">
 <link rel="canonical" href="https://88918888.xyz/fix/pip-wrong-env-silent-mismatch-20261001/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"pip 装成功了程序还是缺包：多 Python 环境的静默错配","datePublished":"2026-10-01","description":"pip 返回 Successfully installed、import 也真的通，程序还是报 ModuleNotFoundError —— 因为机器上同时活着三套 Python。pip 与 python 命中的解释器由 PATH + Windows App Execution Aliases 决定，与你想装到哪无关；","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"pip 装成功了程序还是缺包：多 Python 环境的静默错配","datePublished":"2026-12-07","description":"pip 返回 Successfully installed、import 也真的通，程序还是报 ModuleNotFoundError —— 因为机器上同时活着三套 Python。pip 与 python 命中的解释器由 PATH + Windows App Execution Aliases 决定，与你想装到哪无关；","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>pip 装成功了程序还是缺包：多 Python 环境的静默错配</h1>
-<div class="meta"><span>环境与安装 · 1 条命令判据 / 5 张对照表</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-10-01</span>
+<div class="meta"><span>环境与安装 · 1 条命令判据 / 5 张对照表</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">pip 返回 Successfully installed、import 也真的通，程序还是报 ModuleNotFoundError —— 因为机器上同时活着三套 Python。pip 与 python 命中的解释器由 PATH + Windows App Execution Aliases 决定，与你想装到哪无关；venv 又设了 include-system-site-packages = false，base 装了也读不到。两层失败方式完全相同：成功、无报错、程序看不见。唯一判据：跑 pip -V，看末尾括号里的解释器路径。</p>
 <span class="tag">ComfyUI</span><span class="tag">Python环境</span><span class="tag">依赖管理</span><span class="tag">排错</span><span class="tag">Windows</span>
@@ -118,7 +118,7 @@ $ cat C://AI//ComfyUI//venv//pyvenv.cfg
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

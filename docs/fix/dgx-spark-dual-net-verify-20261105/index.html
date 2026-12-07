@@ -6,7 +6,7 @@
 <title>DGX Spark 双网怎么测：千兆口 118.7 MB/s，200G 环网 16 流 13.8 GB/s · 丘山录实测库</title>
 <meta name="description" content="同一批文件，千兆管理网实测 118.7 MB/s，200G 环网 16 流 13796.5 MB/s，差 116 倍。但单流只跑出 4.9% —— 所以别用 iperf3 单流跑一把就下结论：服务端还得一线程一连接，否则多流其实在排队，会把 200G 的网误判成 10G。四步顺序做完再信数字。">
 <link rel="canonical" href="https://88918888.xyz/fix/dgx-spark-dual-net-verify-20261105/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"DGX Spark 双网怎么测：千兆口 118.7 MB/s，200G 环网 16 流 13.8 GB/s","datePublished":"2026-11-05","description":"同一批文件，千兆管理网实测 118.7 MB/s，200G 环网 16 流 13796.5 MB/s，差 116 倍。但单流只跑出 4.9% —— 所以别用 iperf3 单流跑一把就下结论：服务端还得一线程一连接，否则多流其实在排队，会把 200G 的网误判成 10G。四步顺序做完再信数字。","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"DGX Spark 双网怎么测：千兆口 118.7 MB/s，200G 环网 16 流 13.8 GB/s","datePublished":"2026-12-07","description":"同一批文件，千兆管理网实测 118.7 MB/s，200G 环网 16 流 13796.5 MB/s，差 116 倍。但单流只跑出 4.9% —— 所以别用 iperf3 单流跑一把就下结论：服务端还得一线程一连接，否则多流其实在排队，会把 200G 的网误判成 10G。四步顺序做完再信数字。","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>DGX Spark 双网怎么测：千兆口 118.7 MB/s，200G 环网 16 流 13.8 GB/s</h1>
-<div class="meta"><span>环境与安装 · 约 5 步 / 30 分钟实测</span><span><span class="lv lv-L0">L0</span></span><span>整理于 2026-11-05</span>
+<div class="meta"><span>环境与安装 · 约 5 步 / 30 分钟实测</span><span><span class="lv lv-L0">L0</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">同一批文件，千兆管理网实测 118.7 MB/s，200G 环网 16 流 13796.5 MB/s，差 116 倍。但单流只跑出 4.9% —— 所以别用 iperf3 单流跑一把就下结论：服务端还得一线程一连接，否则多流其实在排队，会把 200G 的网误判成 10G。四步顺序做完再信数字。</p>
 <span class="tag">DGX Spark</span><span class="tag">内网</span><span class="tag">带宽</span><span class="tag">TCP</span><span class="tag">多流</span><span class="tag">200G</span><span class="tag">千兆</span><span class="tag">打流</span><span class="tag">部署</span><span class="tag">网络</span><span class="tag">测速</span><span class="tag">环网</span>
@@ -119,7 +119,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

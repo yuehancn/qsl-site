@@ -6,7 +6,7 @@
 <title>llama.cpp 纯 CPU 跑 PLaMo 0.8B：五步命令 + 线程扫到饱和点 · 丘山录实测库</title>
 <meta name="description" content="一台没有显卡的机器也能跑 0.8B 翻译模型：546.6 MiB 的 GGUF，4 核老机器全核 7.59 tok/s 已经能用，单线程只有 2.01。但 decode 在 8 线程就到顶 —— 因为瓶颈是内存带宽不是算力，同一台机器 prefill 却能一路涨到 20 线程。">
 <link rel="canonical" href="https://88918888.xyz/fix/plamo-cpu-llamacpp-tutorial-20261106/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"llama.cpp 纯 CPU 跑 PLaMo 0.8B：五步命令 + 线程扫到饱和点","datePublished":"2026-11-06","description":"一台没有显卡的机器也能跑 0.8B 翻译模型：546.6 MiB 的 GGUF，4 核老机器全核 7.59 tok/s 已经能用，单线程只有 2.01。但 decode 在 8 线程就到顶 —— 因为瓶颈是内存带宽不是算力，同一台机器 prefill 却能一路涨到 20 线程。五步命令从零到出译文，附「什么机器在哪一档」的对号入座表。","author":{"@type":"Person","name":"丘山录"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"llama.cpp 纯 CPU 跑 PLaMo 0.8B：五步命令 + 线程扫到饱和点","datePublished":"2026-12-07","description":"一台没有显卡的机器也能跑 0.8B 翻译模型：546.6 MiB 的 GGUF，4 核老机器全核 7.59 tok/s 已经能用，单线程只有 2.01。但 decode 在 8 线程就到顶 —— 因为瓶颈是内存带宽不是算力，同一台机器 prefill 却能一路涨到 20 线程。五步命令从零到出译文，附「什么机器在哪一档」的对号入座表。","author":{"@type":"Person","name":"丘山录"}}</script>
 <style>
 :root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
 --accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
@@ -87,7 +87,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <main class="wrap">
 
 <h1>llama.cpp 纯 CPU 跑 PLaMo 0.8B：五步命令 + 线程扫到饱和点</h1>
-<div class="meta"><span>环境与安装 · 约 5 步 / 25 分钟</span><span><span class="lv lv-L0">L0</span></span><span>整理于 2026-11-06</span>
+<div class="meta"><span>环境与安装 · 约 5 步 / 25 分钟</span><span><span class="lv lv-L0">L0</span></span><span>整理于 2026-12-07</span>
 <span>有效期 30d</span></div>
 <p class="lede">一台没有显卡的机器也能跑 0.8B 翻译模型：546.6 MiB 的 GGUF，4 核老机器全核 7.59 tok/s 已经能用，单线程只有 2.01。但 decode 在 8 线程就到顶 —— 因为瓶颈是内存带宽不是算力，同一台机器 prefill 却能一路涨到 20 线程。五步命令从零到出译文，附「什么机器在哪一档」的对号入座表。</p>
 <span class="tag">llama.cpp</span><span class="tag">纯CPU</span><span class="tag">GGUF</span><span class="tag">PLaMo</span><span class="tag">量化</span><span class="tag">线程</span><span class="tag">内存带宽</span><span class="tag">decode</span><span class="tag">prefill</span><span class="tag">本地部署</span><span class="tag">无显卡</span><span class="tag">命令</span>
@@ -117,7 +117,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-06 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">

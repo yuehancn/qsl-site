@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>接单剪辑：分镜表先按一遍总时长和素材账，再开剪 · 丘山录实测库</title>
+<meta name="description" content="接一条 200 块的探店片，素材 490 秒，要求剪成 3 分钟。把素材清单丢给本地 DeepSeek-V4.1-Flash，**20.39 秒**给出六段分镜表。骨架比我自己的第一版好——把最诱人的一道菜提到第 5 秒，菜品段用「特写→采访一句→特写」交替推进。">
+<link rel="canonical" href="https://88918888.xyz/fix/shootlist-time-sum-check-20261207/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"接单剪辑：分镜表先按一遍总时长和素材账，再开剪","datePublished":"2026-12-07","description":"接一条 200 块的探店片，素材 490 秒，要求剪成 3 分钟。把素材清单丢给本地 DeepSeek-V4.1-Flash，**20.39 秒**给出六段分镜表。骨架比我自己的第一版好——把最诱人的一道菜提到第 5 秒，菜品段用「特写→采访一句→特写」交替推进。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>接单剪辑：分镜表先按一遍总时长和素材账，再开剪</h1>
+<div class="meta"><span>成本账 · 约 490 秒素材 / 六段分镜</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-07</span>
+<span>有效期 30d</span></div>
+<p class="lede">接一条 200 块的探店片，素材 490 秒，要求剪成 3 分钟。把素材清单丢给本地 DeepSeek-V4.1-Flash，**20.39 秒**给出六段分镜表。骨架比我自己的第一版好——把最诱人的一道菜提到第 5 秒，菜品段用「特写→采访一句→特写」交替推进。但拿计算器按一遍，五处对不上：六段相加 **180 秒**，它自己写「合计约 178 秒」；按分镜算实排素材只有 **139 秒**，**缺 39 秒**拿空镜填；两条 4 秒进店镜头变 9 秒；标题写「约 3 分钟口播量」实际只有 **89 个汉字**（约 19.8 秒，占正片 11.4%）；地址、菜名、口感 **7 处**全空着。**判据：分镜表能不能用，先看两个数对不对得上——各段之和 vs 素材总长。**</p>
+<span class="tag">AI接单</span><span class="tag">AI剪辑</span><span class="tag">视频剪辑</span><span class="tag">副业接单</span><span class="tag">提示词</span>
+<h2>这条适用于</h2><ul><li>手上有一份明确时长的素材清单（每条多长、几段）</li><li>目标成片时长已知（本例 3 分钟）</li><li>会按时间轴自己核一遍算术</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-07 | deepseek-v4.1-flash | 分镜表核账法 | 六段之和 vs 素材总长</code></p>
+<h2>具体做法</h2>
+<h3>这一单的背景</h3>
+<p>朋友给两百块，让我给他那家小店拍一条探店视频。素材一天拍完，<br>合计 490 秒：门口招牌 1 条（10 秒）、进店 2 条（各 4 秒）、菜品特写 6 条（85 秒）、老板采访 40 秒。</p>
+<p>要求不高：3 分钟，老板满意就行。</p>
+<p>真正耗人的是后头。上一单同类型片子，我从打开软件到导出交了四个多小时，中间换了十几版。<br>不是不会剪，是<strong></strong>：怕哪段太赶、哪段太拖，老板一句「有点急」就整条重来。</p>
+<h3>它给的分镜表</h3>
+<p>提示词（原话）：</p>
+<p>&gt; 客户要一条 3 分钟的探店视频，素材我已经拍好了：进店镜头 2 条、菜品特写 6 条、<br>&gt; 老板采访 1 段 40 秒、门口招牌 1 条。帮我排一下剪辑顺序、每段的时长，再写一版旁白。</p>
+<p><strong></strong>回来，987 字符（中文 414 字）。三次跑 20.39 / 20.39 / 22.01 秒，中位 20.39。</p>
+<p>它给的分镜表：</p>
+<p>``<code></code>``</p>
+<p>结构上它比我第一版强：我自己的开场是招牌加进店，它把「最诱人的一道菜」提到第 5 秒，<br>先馋人再进店。这个顺序我自己试了两版才摸到。</p>
+<p>菜品段它写「菜品特写 → 采访一句 → 菜品特写，交替推进」。我以前是一条条菜过完再上采访，<br>剪出来像报菜名。交替确实不会看疲。</p>
+<h3>然后我按了一遍计算器</h3>
+<pre><code>一、六段相加 180 秒，它自己写「合计约 178 秒」。
+15+13+82+35+30+5 = 180。差两秒在手机上看不出来，但这是一张卡到帧的施工表，
+总数对不上说明它写完没回头核。</code></pre>
+<pre><code>二、39 秒没有素材来源。
+按它的分镜，实际排进去的素材只有 139 秒：招牌 10 + 进店 9 + 菜品 85 + 采访 35。
+178 − 139 = 39 秒。这 39 秒它填的是「环境空镜 / 转场 / 招牌回扣」，
+可我输入里写得很清楚——手上只有那四类素材。它没问我一句「你有没有空镜」。</code></pre>
+<pre><code>三、两条 4 秒的镜头变成 9 秒。
+素材清单写「进店镜头 2 条，8 秒（各 4 秒）」。分镜第 1 段给「进店镜头 1 条 5 秒」，
+第 2 段给「第 2 条 4 秒」。5 + 4 = 9，多出来的 1 秒是编的。</code></pre>
+<p><strong></strong><br>这一节标题写着「旁白文案（约 3 分钟口播量）」。我数了一遍，中文汉字 89 个。<br>按每秒 4.5 字，约 19.8 秒，占 173 秒正片的 11.4%。而且它写到第三段就断了：</p>
+<p>``<code></code>``</p>
+<p>不是额度到顶（700 token 还留着一截），是它自己收的尾。</p>
+<p><strong></strong><br><code></code> <code></code> <code></code>。<br>换个人可能觉得这是「留给你填的人性化设计」。可这三处恰恰是这一单最值钱的东西——<br>朋友要的就是「本店在哪、这道菜怎么个好吃」。它不知道，我也没法指望它知道。</p>
+<h3>补完这五处，四十七分钟交片</h3>
+<p>从报完素材到片子导出，用了 <strong></strong>。前 20 秒是它的，后 46 分多是我的。</p>
+<p>我干了三件事：补那 39 秒空档（六条菜品重过一遍，舍掉一条老板手入镜的，加一段门口街景）；<br>重排进店镜头（按实际时长给 4 秒和 5 秒）；按它的时间轴把旁白自己写满三分钟。</p>
+<p>上一单同类型片子四个多小时。这一单 47 分钟。</p>
+<p>省下来的不是「AI 会剪片」，是我不必再从零想结构——它把「这段放几秒、接什么」这个最耗神的骨架先给了，<br>我只补肉、挑错、定调。</p>
+<h3>交给读者的表</h3>
+<div class="tw"><div class="tw"><table><tr><th>要核的项</th><th>怎么算</th><th>本例实测</th><th>对不上说明什么</th></tr><tr><td>各段秒数之和</td><td>逐段相加，跟它自报的「合计」比</td><td>180 vs 自报 178</td><td>它没回头核总数，后面每一段都别全信</td></tr><tr><td>实排素材时长</td><td>只算对得上素材清单的秒数</td><td>139 秒</td><td>与目标时长的差额就是它拿你没的素材填的</td></tr><tr><td>素材缺口</td><td>自报合计 − 实排素材</td><td>39 秒</td><td>你得先补拍或改结构，否则剪到一半卡住</td></tr><tr><td>单条素材时长</td><td>素材清单 vs 分镜里给的秒数</td><td>8 秒被写成 9 秒</td><td>单条被放大，成片节奏必偏</td></tr><tr><td>旁白够不够念</td><td>汉字数 ÷ 每秒 4.5 字</td><td>89 字 ≈ 19.8 秒 / 173 秒</td><td>占比低于 60% 基本等于没写</td></tr><tr><td>空着的括号</td><td>数 `（ ）` 内没有内容的处数</td><td>7 处</td><td>每处都要你填，填不出来的就是这单的钱</td></tr></table></div></div>
+<h3>它干不了的那部分</h3>
+<p><strong></strong> 探店片至少三种：给店家看的（要卖相、显档次）、给食客看的（要馋人）、<br>给自己账号引流用的（要转化）。三种节奏完全不同。它给的是「哪家店都能套」的通用版。</p>
+<p><strong></strong> 六条菜品它平均每条 15 秒，最标准的偷懒分法。<br>我打开一看：一条蒜蓉粉丝冒热气、一条老板手入镜、一条对焦跑到桌角。<br>真剪的时候招牌菜那条要给 20 秒，配角 6 秒就够。焦没焦，它看不见。</p>
+<p><strong></strong> 那 39 秒它随手加一遍就能发现，但它没有这个动作。</p>
+<h3>结论</h3>
+<p>一条片能不能交，从来不取决于 AI 排得多快，取决于<strong></strong>。<br>先让它排，再拿计算器按一遍总数和素材时长，两个数对不上就别急着开剪。</p>
+<p>---<br>数据来源：本机 DGX Spark 集群（DeepSeek-V4.1-Flash），同一输入连跑三次取中位，输出原文留档。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 单次单人实测，47 分钟是这一单的实际耗时，不是平均值；手快手慢会差一二十分钟。<br>- 素材条数与时长都跟这一单绑定，换一单、换一种片子（口播 / 剧情 / 产品）结论要重测。<br>- 「200 块」是这一单的报价，不构成任何收入承诺；能不能挣钱取决于接单频次和单价。<br>- 分镜表能用与否不只看算法，还看拍摄时素材本身的质量；对焦跑掉的素材再会排也用不上。<br>- 这条讲的是能不能交片，不涉及任何收入承诺。</div>
+<div class="pager"><a href="/fix/edit-skeleton-not-film-20261205/">← 接单剪片：AI 交的是骨架不是片子，能省的只有排顺序那半小时</a><a href="/fix/three-kinds-of-slow-20260930/" style="text-align:right">集群慢不一定是卡不够：三种慢，只有一种值得花钱 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-07 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
