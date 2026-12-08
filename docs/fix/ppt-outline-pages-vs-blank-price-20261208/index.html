@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>让 AI 排提案大纲：先数页号齐不齐，再搜「元」出现了几次 · 丘山录实测库</title>
+<meta name="description" content="给客户提案要 10 页 PPT 大纲，一句话丢给本地 DeepSeek-V4.1-Flash，**21.83 秒**出 1097 字符（中文 701 字）。页号 **1 到 10 齐全**，每页 3 条要点（第 10 页算到 4 条），合计 **31 条**，这一步真省。">
+<link rel="canonical" href="https://88918888.xyz/fix/ppt-outline-pages-vs-blank-price-20261208/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"让 AI 排提案大纲：先数页号齐不齐，再搜「元」出现了几次","datePublished":"2026-12-08","description":"给客户提案要 10 页 PPT 大纲，一句话丢给本地 DeepSeek-V4.1-Flash，**21.83 秒**出 1097 字符（中文 701 字）。页号 **1 到 10 齐全**，每页 3 条要点（第 10 页算到 4 条），合计 **31 条**，这一步真省。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>让 AI 排提案大纲：先数页号齐不齐，再搜「元」出现了几次</h1>
+<div class="meta"><span>成本账 · 10 页 / 31 条要点</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-08</span>
+<span>有效期 30d</span></div>
+<p class="lede">给客户提案要 10 页 PPT 大纲，一句话丢给本地 DeepSeek-V4.1-Flash，**21.83 秒**出 1097 字符（中文 701 字）。页号 **1 到 10 齐全**，每页 3 条要点（第 10 页算到 4 条），合计 **31 条**，这一步真省。但脚本扫全文：「元」「万」「￥」「¥」「预算」「门店数」各出现 **0 次**，第 9 页报价写的是 `X 周（按实际填写）`，**1 处**。更狠的是把「门店巡检小程序」换成「仓库盘点小程序」，这 10 页一个字都不用改。**判据：这份大纲能不能拿去见客户，看页数（齐）和金额次数（是不是 0）两件事。**</p>
+<span class="tag">AI办公</span><span class="tag">PPT大纲</span><span class="tag">提案</span><span class="tag">接单变现</span><span class="tag">DeepSeek</span>
+<h2>这条适用于</h2><ul><li>手上有这一单的真实单价与工期</li><li>知道客户的真名和他们的真痛点</li><li>能用 Ctrl+F 或脚本数词频</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-08 | deepseek-v4.1-flash | 提案大纲三搜法 | 页号10/金额0/X周1</code></p>
+<h2>具体做法</h2>
+<h3>这一单的背景</h3>
+<p>要给客户提案：给他们的连锁门店做一套巡检小程序，现场拍照、自动出报告。</p>
+<p>我卡住的不是想不出功能，是排 PPT 大纲。10 页，每页三条，从封面排到报价页，一件都不能漏。<br>以前我一个人坐那儿列，列到第 6 页就开始走神。</p>
+<h3>21.83 秒，一页不缺</h3>
+<p>提示词（原话）：</p>
+<p>&gt; 帮我把这个做成 10 页 PPT 大纲：我们要给客户做一个门店巡检小程序，能拍照上传、自动生成报告。</p>
+<p><strong></strong>（三次 21.02 / 21.83 / 22.28），回来 1097 字符、中文 701 字。</p>
+<p>它排的 10 页：</p>
+<div class="tw"><div class="tw"><table><tr><th>页码</th><th>标题</th><th>要点条数</th></tr><tr><td class="num">1</td><td>封面</td><td class="num">3</td></tr><tr><td class="num">2</td><td>项目背景与痛点</td><td class="num">3</td></tr><tr><td class="num">3</td><td>方案总览</td><td class="num">3</td></tr><tr><td class="num">4</td><td>核心功能一：巡检任务与检查项</td><td class="num">3</td></tr><tr><td class="num">5</td><td>核心功能二：拍照上传</td><td class="num">3</td></tr><tr><td class="num">6</td><td>核心功能三：自动生成报告</td><td class="num">3</td></tr><tr><td class="num">7</td><td>管理端与数据看板</td><td class="num">3</td></tr><tr><td class="num">8</td><td>方案价值</td><td class="num">3</td></tr><tr><td class="num">9</td><td>实施计划与报价</td><td class="num">3</td></tr><tr><td class="num">10</td><td>案例/团队与下一步</td><td class="num">3</td></tr></table></div></div>
+<p>我用脚本数过：<strong></strong>，合计 <strong></strong>要点。<br>这一步是真省——以前我列到第 6 页就要想「第 7 页放什么来着」。</p>
+<h3>但第 9 页是空的</h3>
+<p>第 9 页叫「实施计划与报价」。原样贴它那三行：</p>
+<p>``<code></code>``</p>
+<p>看着像模像样。我用脚本把全文扫了一遍：</p>
+<div class="tw"><div class="tw"><table><tr><th>这一项</th><th>全文出现次数</th></tr><tr><td>「元」</td><td>**0**</td></tr><tr><td>「万」</td><td>**0**</td></tr><tr><td>「￥」「¥」</td><td>**0**</td></tr><tr><td>「预算」</td><td>**0**</td></tr><tr><td>「门店数」</td><td>**0**</td></tr><tr><td>「按实际填写」</td><td class="num">1</td></tr></table></div></div>
+<p>一份拿去跟客户谈钱的大纲，报价那页一个金额都没有，只有一个 <code></code>。</p>
+<p>单价不在提示词里，所以数字一个不给。这单的商业底牌只在我兜里。</p>
+<h3>换个产品名，这 10 页一个字都不用改</h3>
+<p>我盯着「背景—方案—价值—落地」这个结构看了一会儿，忽然发现：<br><strong></strong></p>
+<p>第 2 页写「纸质表单、微信群发照片、Excel 汇总」，第 5 页写「拍照自动带时间、地点、巡检人水印」<br>——这两条对任何「现场拍照打卡」的产品都成立。也正因为如此，它没有一条是为<strong></strong>写的。</p>
+<p>拿这份东西去见客户，第一页还撑得住，翻到第 2 页客户就会问：你了解我们店的情况吗？</p>
+<h3>你自己复现，就五步</h3>
+<p>1. <strong></strong>，同时说死页数和每页条数。先说页数，它就一页不差地排出来。<br>2. <strong></strong>：从 1 数到 N，看有没有跳号、有没有提前停。<br>3. <strong></strong>。搜到一个 <code></code>，那页就是空的。<br>4. <strong></strong>：把产品名换成隔壁行业的产品名，还成立的就是模板页。<br>5. <strong></strong>：客户真名、他们的真痛点、你的真价钱。</p>
+<p>第 3 步是整套里最关键的一步。这版大纲 10 页，你能一眼看出哪几页是<strong></strong>、哪几页是<strong></strong>。</p>
+<h3>它干不了的那部分</h3>
+<p><strong></strong> 它给的三条停在「纸质表、微信群、Excel」这一层，<br>而这一层对哪家店都成立。同一套巡检程序，卖给连锁餐饮和卖给工厂车间，这一页要重写。</p>
+<p><strong></strong> 全文金额 0 次。不给单价表，它算不出来，这份钱也不该由它定。</p>
+<p><strong></strong> 第 10 页第 1 条写的是「同类项目案例或团队能力简介」，这是个格式框，<br>真往里填要有你干过的活。</p>
+<p><strong></strong> 这四样不在提示词里，也不该指望它猜。</p>
+<h3>结论</h3>
+<p>AI 排 10 页 PPT 只要 21.83 秒，页号一个不缺。<br>但拿去见客户之前，先自己数一遍页号、搜一遍「元」——那两页才是这一单值钱的地方。</p>
+<p>---<br>数据来源：本机 DGX Spark 集群（DeepSeek-V4.1-Flash），同一输入连跑三次取中位，输出原文留档；算术由独立脚本复算。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 单次单人实测，21.83 秒是本机三次真跑的中位耗时，不是行业平均值。<br>- 页数、条数都跟这一单的提示词绑定；换页数要求、换行业，结构会重排，结论要重测。<br>- 本文只讲能不能交得出手，不构成任何收入承诺；接单能不能成看客户认不认。<br>- 客户名称、门店数、预算在本文中一律不出现（源数据里也没有），保持脱敏。</div>
+<div class="pager"><a href="/fix/quote-skeleton-then-price-20261207/">← 写报价方案：先要骨架，再自己填价，最后数页数</a><a href="/fix/kv-const-vs-linear-concurrency-20261102/" style="text-align:right">4B 模型显存别只算权重：权重决定装不装得下，KV 决定能挂几路 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-08 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
