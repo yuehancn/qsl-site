@@ -57,18 +57,15 @@ margin:18px 0;font-size:14.5px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
 font-size:13px;color:var(--sub)}
 footer a{color:var(--sub)}
-.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
-.tel a{color:var(--ink);font-weight:600;text-decoration:none}
-.tel a:hover{text-decoration:underline}
 .qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
 display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
-/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
-max-width:calc(3 * 122px + 2 * 26px)}
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
 .qr-item{text-align:center;flex:0 0 auto}
 .qr-item img{width:108px;height:108px;object-fit:contain;display:block;
 background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
 .qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
-@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
 .qr-item img{width:92px;height:92px}}
 .pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
 padding-top:20px;border-top:1px solid var(--line);font-size:14px}
@@ -85,7 +82,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <body>
 <header class="site"><div class="wrap">
 <a class="logo" href="/">丘山录实测库</a>
-<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
 </div></header>
 <main class="wrap">
 
@@ -121,7 +118,6 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
 <p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-10 · <a href="/about/">数据口径与方法</a></p>
-<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
@@ -134,6 +130,26 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <div class="qr-item">
 <img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
 <span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
 </div>
 </div>
 </div></footer>
