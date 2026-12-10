@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.4 万字方案到底几个 token：字节÷3 多算 34%，报价差 50 倍差在输出价不是输入价 · 丘山录实测库</title>
+<meta name="description" content="14534 字 / 34802 字节的技术方案，用 DeepSeek-V3 官方 tokenizer.json（128815 词表 / 127741 条合并规则）配官方 tokenizers 0.23.3 整份编码，**实测 8656 个 token**（1.679 字/token，耗时 207.">
+<link rel="canonical" href="https://88918888.xyz/fix/token-count-and-price-spread-20261210/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"1.4 万字方案到底几个 token：字节÷3 多算 34%，报价差 50 倍差在输出价不是输入价","datePublished":"2026-12-10","description":"14534 字 / 34802 字节的技术方案，用 DeepSeek-V3 官方 tokenizer.json（128815 词表 / 127741 条合并规则）配官方 tokenizers 0.23.3 整份编码，**实测 8656 个 token**（1.679 字/token，耗时 207.95 秒）。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>1.4 万字方案到底几个 token：字节÷3 多算 34%，报价差 50 倍差在输出价不是输入价</h1>
+<div class="meta"><span>成本账 · 11 家单价 / 5 轮账</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-10</span>
+<span>有效期 30d</span></div>
+<p class="lede">14534 字 / 34802 字节的技术方案，用 DeepSeek-V3 官方 tokenizer.json（128815 词表 / 127741 条合并规则）配官方 tokenizers 0.23.3 整份编码，**实测 8656 个 token**（1.679 字/token，耗时 207.95 秒）。两种流传的估法都偏：「字节÷3」= 11601，**多算 34.0%**；「字数×0.6」= 8720，多算 0.7%。再按 LiteLLM 价目快照（7456 条）取 2026 在售 11 家原值：单次输入最低 Claude Haiku 5.5 ¥0.0061、最高 GPT-5.5 ¥0.3073，差 **50 倍**；算上 800 token 输出后 ¥0.0090 对 ¥0.4493，差 **49.9 倍**。缓存只剩两档：DeepSeek V4 Flash 2 折、V4 Pro 3.3 折，其余全 1 折——去年的五折今年已见不到。五轮复读走缓存：DeepSeek V4 Pro 省 **60.5%**、V4 Flash **57.2%**、其余约 **43%**。**判据：先看你一天干几份，再看前缀会不会变，最后才选哪家——顺序反了就白省。**</p>
+<span class="tag">AI办公</span><span class="tag">token计费</span><span class="tag">价目表</span><span class="tag">缓存折扣</span><span class="tag">DeepSeek</span><span class="tag">成本核算</span>
+<h2>这条适用于</h2><ul><li>拿到一份真实的、够长的文档（本篇 1.4 万字）</li><li>能装官方 tokenizers 库，或至少有目标模型的 tokenizer.json</li><li>知道自己一天大概要读几份（否则月度账算不出意义）</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-10 | tokenizers 0.23.3 | 8656 token | 输入差50x/含输出49.9x | 缓存2折与1折两档</code></p>
+<h2>具体做法</h2>
+<h3>这份账解决什么</h3>
+<p>一份 1.4 万字的技术方案要 AI 反复读、改五遍。改之前先算账——不是怕贵，是怕算错。「一万多字读一遍多少钱」网上说法差得太离谱，所以 token 数本机真编，价格只认官方一手价目表。</p>
+<h3>两种估法都偏</h3>
+<div class="tw"><div class="tw"><table><tr><th>算法</th><th>结果</th><th>与真实值差</th></tr><tr><td>UTF-8 字节 ÷ 3</td><td class="num">11601</td><td>**多算 34.0%**</td></tr><tr><td>字数 × 0.6</td><td class="num">8720</td><td>多算 0.7%</td></tr><tr><td>**官方 tokenizer 实编**</td><td>**8656**</td><td>基准</td></tr></table></div></div>
+<p>14534 除 8656 = <strong></strong>。词表里常见汉字是整块存的，「你好」是一个 token 不是两个，所以「字节三除一」这个最流行的估法多算了三分之一。</p>
+<h3>报价差 50 倍，差在输出价</h3>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>输入 $/M</th><th>输出 $/M</th><th>这份输入</th><th>含 800 输出</th></tr><tr><td>Claude Haiku 5.5</td><td class="num">0.100</td><td class="num">0.500</td><td>¥0.0061</td><td>¥0.0090</td></tr><tr><td>GPT-5.6 Luna</td><td class="num">0.200</td><td class="num">1.200</td><td>¥0.0123</td><td>¥0.0191</td></tr><tr><td>GPT-5.4 nano</td><td class="num">0.200</td><td class="num">1.250</td><td>¥0.0123</td><td>¥0.0194</td></tr><tr><td>DeepSeek V4 Flash</td><td class="num">0.300</td><td class="num">1.200</td><td>¥0.0184</td><td>¥0.0253</td></tr><tr><td>Gemini 3.7 Flash</td><td class="num">0.750</td><td class="num">3.750</td><td>¥0.0461</td><td>¥0.0674</td></tr><tr><td>DeepSeek V4 Pro</td><td class="num">1.320</td><td class="num">3.960</td><td>¥0.0811</td><td>¥0.1036</td></tr><tr><td>Gemini 3.1 Pro</td><td class="num">2.000</td><td class="num">12.000</td><td>¥0.1229</td><td>¥0.1911</td></tr><tr><td>GPT-5.6 Terra</td><td class="num">2.000</td><td class="num">12.000</td><td>¥0.1229</td><td>¥0.1911</td></tr><tr><td>Claude Sonnet 5</td><td class="num">2.000</td><td class="num">10.000</td><td>¥0.1229</td><td>¥0.1797</td></tr><tr><td>GPT-5.5</td><td class="num">5.000</td><td class="num">30.000</td><td>¥0.3073</td><td>¥0.4777</td></tr><tr><td>Claude Opus 4.8</td><td class="num">5.000</td><td class="num">25.000</td><td>¥0.3073</td><td>¥0.4493</td></tr></table></div></div>
+<p>单次输入最低 0.100 对最高 5.000，差 <strong></strong>。<strong></strong>——那批文章算的是 17.6 倍、含输出 31 倍，用的是 GPT-4o 与 Sonnet 4.5。今年价差拉大不是贵的更贵，是便宜的打下来了。</p>
+<h3>按月算，钱到底多少</h3>
+<div class="tw"><div class="tw"><table><tr><th>使用强度</th><th>Haiku 5.5</th><th>V4 Flash</th><th>Sonnet 5</th><th>Opus 4.8</th></tr><tr><td>每天 1 份</td><td>¥0.20</td><td>¥0.56</td><td>¥3.95</td><td>¥9.88</td></tr><tr><td>每天 3 份</td><td>¥0.59</td><td>¥1.67</td><td>¥11.86</td><td>¥29.65</td></tr><tr><td>每天 10 份</td><td>¥1.98</td><td>¥5.57</td><td>¥39.53</td><td>¥98.85</td></tr><tr><td>每天 20 份</td><td>¥3.96</td><td>¥11.13</td><td>¥79.07</td><td>¥197.69</td></tr></table></div></div>
+<p><strong></strong>为了省这两三毛去研究缓存、换模型、调参数，花的时间比省的钱值钱得多。钱在「每天十份以上」那一档。</p>
+<h3>缓存只剩两档</h3>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>缓存价 / 正常价</th><th>折扣</th></tr><tr><td>DeepSeek V4 Flash</td><td class="num">0.006 / 0.300</td><td>**2 折**</td></tr><tr><td>DeepSeek V4 Pro</td><td class="num">0.044 / 1.320</td><td>**3.3 折**</td></tr><tr><td>Claude 全系 / GPT-5 全系 / Gemini</td><td>0.1 倍</td><td>**1 折**</td></tr></table></div></div>
+<p>去年的「五折缓存」（GPT-4o 那类）今年在在售模型里已见不到。Claude 与 GPT-5.6 还有个坑：<strong></strong>，第一轮比不走缓存还贵 25%。</p>
+<p>五轮复读实测：V4 Pro 省 <strong></strong>、V4 Flash <strong></strong>、Gemini 3.7 Flash 49.2%、GPT-5.5 46.3%、Sonnet 5 45.8%、GPT-5.6 Luna 43.1%。差这十几个点全在折扣表上。</p>
+<h3>AI 干不了的部分</h3>
+<p><strong></strong> 缓存只在<strong></strong>时才命中，第 3 段改两行前面全废。改哪一行、改在前面还是后面，只有你知道。</p>
+<p><strong></strong> 一天 1 份一个月两毛、20 份一个月四块——要不要上缓存取决于你一天干几份，它问不出来。</p>
+<p><strong></strong> 我问它「这份文档读一遍多少钱」，它给个四位小数，没说按哪家价、算不算输出、走没走缓存。<strong></strong></p>
+<div class="caveat"><strong>失效边界</strong><br>- token 数随 tokenizer 版本变。本库口径 = DeepSeek-V3 官方 tokenizer.json + tokenizers 0.23.3；换供应商的 tokenizer 结果会差几个百分点。<br>- 单价取 2026-12-09 的 LiteLLM 本机快照原值，<strong></strong>；报价变动请自己回查。<br>- 美元折人民币固定按 7.10，只为好读。<br>- 输出按每轮 800 token 估，与实际写出长度有关，未逐模型实测。<br>- 五轮账假设「整份文档做稳定前缀」，现实里改稿常改动前缀 → 命中率会低于此处的理想值。<br>- 旧口径作废：8896 token / 字节÷3 多算 30.4% / 含输出 31 倍，均为上一版数据，勿引用。<br>- 本文只讲算得对不对，不构成任何收入承诺。</div>
+<div class="pager"><a href="/fix/invoice-ai-total-right-subtotal-wrong-20261209/">← 让 AI 算一年接单的账：总额三次全对，错的是小计里那笔退款</a><a href="/fix/kv-const-vs-linear-concurrency-20261102/" style="text-align:right">4B 模型显存别只算权重：权重决定装不装得下，KV 决定能挂几路 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-10 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

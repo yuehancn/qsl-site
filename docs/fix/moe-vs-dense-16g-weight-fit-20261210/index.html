@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16G 卡同一个提示词：34.7B MoE 跑 52.32 tok/s，27.3B 稠密只有 13.60 —— 差的全在装没装满 · 丘山录实测库</title>
+<meta name="description" content="同一块 RTX 5060 Ti 16G、同一个提示词、同一份 Ollama，四个模型各跑一轮，再对两个大模型复跑三次：34.7B MoE（qwen3.5:35b，Q4_K_M，权重 15.01 GB）上卡 **99%**、解码中位 **52.32 tok/s**；">
+<link rel="canonical" href="https://88918888.xyz/fix/moe-vs-dense-16g-weight-fit-20261210/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"16G 卡同一个提示词：34.7B MoE 跑 52.32 tok/s，27.3B 稠密只有 13.60 —— 差的全在装没装满","datePublished":"2026-12-10","description":"同一块 RTX 5060 Ti 16G、同一个提示词、同一份 Ollama，四个模型各跑一轮，再对两个大模型复跑三次：34.7B MoE（qwen3.5:35b，Q4_K_M，权重 15.01 GB）上卡 **99%**、解码中位 **52.32 tok/s**；","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 8 个码：容器宽限为「4 个码 + 3 个间距」，自然排成 4+4 两行（2026-11-16） */
+max-width:calc(4 * 122px + 3 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(4 * 100px + 3 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>16G 卡同一个提示词：34.7B MoE 跑 52.32 tok/s，27.3B 稠密只有 13.60 —— 差的全在装没装满</h1>
+<div class="meta"><span>性能 · 4 模型 / 各 3 次复跑</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-10</span>
+<span>有效期 180d</span></div>
+<p class="lede">同一块 RTX 5060 Ti 16G、同一个提示词、同一份 Ollama，四个模型各跑一轮，再对两个大模型复跑三次：34.7B MoE（qwen3.5:35b，Q4_K_M，权重 15.01 GB）上卡 **99%**、解码中位 **52.32 tok/s**；27.3B 稠密（qwen3.8:27b，17.55 GB）只上卡 **81%**、解码中位 **13.60 tok/s**——参数多 7.4B、权重反而小 2.54 GB，速度快 **3.85 倍**（单轮口径 3.18 倍）。把上下文加到 32768 后 27B 掉到 **70%** 上卡，读题 484.1→**394.1 tok/s**（−18.6%）、解码 13.39→**9.96**（−25.6%）；而同机 9B 全程 100% 上卡，读题 **1556.5**，是 27B 的 **3.2 倍**。**判据：选模型先算 size_vram/size，不是先看参数量——掉出 100% 之后先崩的是读题。**</p>
+<span class="tag">本地部署</span><span class="tag">显存</span><span class="tag">MoE</span><span class="tag">稠密模型</span><span class="tag">Ollama</span><span class="tag">RTX5060Ti</span><span class="tag">选型</span>
+<h2>这条适用于</h2><ul><li>有一块显存装不下目标模型的卡（本篇 16 GB 档）</li><li>能用 Ollama 或同类引擎按模型名切换加载</li><li>愿意卸载重载跑 3 次取中位，而不是只看一次结果</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-10 | Ollama 0.40.21 | RTX 5060 Ti 16G | 34.7B MoE 52.32 vs 27.3B 稠密 13.60 = 3.85x</code></p>
+<h2>具体做法</h2>
+<h3>这篇解决什么</h3>
+<p>16G 的卡，一年来我贴的标签一直是「只能跑 14B 以下」。这半年 MoE 多了，<strong></strong>，这两件事被拆开了。所以我用同一块 5060 Ti 16G 验一个具体组合：装不下的稠密 27B 对装得下的 MoE 34.7B，谁快。</p>
+<h3>四模型原始数字</h3>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>参数</th><th>量化</th><th>权重</th><th>上卡</th><th>GPU 占比</th><th>解码 tok/s</th><th>读题 tok/s</th></tr><tr><td>qwen3.5:4b</td><td>4.2B 稠密</td><td>Q4_K_M</td><td>3.14 GB</td><td>3.14 GB</td><td>**100%**</td><td>**83.33**</td><td class="num">187.9</td></tr><tr><td>qwen3.5:9b</td><td>9.0B 稠密</td><td>Q4_K_M</td><td>5.61 GB</td><td>5.61 GB</td><td>**100%**</td><td>**58.34**</td><td class="num">278.4</td></tr><tr><td>qwen3.8:27b</td><td>27.3B 稠密</td><td>Q4_K_M</td><td>17.55 GB</td><td>14.29 GB</td><td>**81%**</td><td>**16.09**</td><td class="num">26.9</td></tr><tr><td>qwen3.5:35b</td><td>34.7B **MoE**</td><td>Q4_K_M</td><td>15.01 GB</td><td>14.82 GB</td><td>**99%**</td><td>**51.18**</td><td class="num">30.8</td></tr></table></div></div>
+<pre><code>卡的显存 16311 MiB = 15.93 GiB。27B 权重 17.55 GB 差 1.62 GB 装不进去，只上卡 81%，剩下 19% 每算一次都要跨 PCIe 去捞。</code></pre>
+<h3>三次复跑，排掉「一次偶然」</h3>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>第 1 次</th><th>第 2 次</th><th>第 3 次</th><th>中位</th></tr><tr><td>qwen3.8:27b 解码</td><td class="num">12.58</td><td class="num">14.11</td><td class="num">13.60</td><td>**13.60**</td></tr><tr><td>qwen3.5:35b 解码</td><td class="num">52.32</td><td class="num">52.34</td><td class="num">49.71</td><td>**52.32**</td></tr></table></div></div>
+<p>中位比 52.32 ÷ 13.60 = <strong></strong>；单轮比 51.18 ÷ 16.09 = <strong></strong>。两个口径都报，对外说「3.2 到 3.9 倍」。</p>
+<h3>显存一掉出 100%，先崩的是读题</h3>
+<p>同一句提示词扩到 2412 token，只改 <code></code>：</p>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>num_ctx</th><th>实际占用</th><th>占卡</th><th>读题 tok/s</th><th>解码 tok/s</th></tr><tr><td>qwen3.5:9b</td><td class="num">8192</td><td>5.86 GB</td><td class="num">100%</td><td class="num">921.7</td><td class="num">25.84</td></tr><tr><td>qwen3.5:9b</td><td class="num">32768</td><td>6.72 GB</td><td class="num">100%</td><td>**1556.5**</td><td class="num">25.99</td></tr><tr><td>qwen3.8:27b</td><td class="num">8192</td><td>17.59 GB</td><td class="num">80%</td><td>**484.1**</td><td class="num">13.39</td></tr><tr><td>qwen3.8:27b</td><td class="num">32768</td><td>18.29 GB</td><td class="num">70%</td><td>**394.1**</td><td class="num">9.96</td></tr></table></div></div>
+<p>27B 从 80% 掉到 70%：读题 −18.6%、解码 −25.6%。而从头到尾 100% 上卡的 9B 读题 1556.5，是 27B 的 <strong></strong>。</p>
+<h3>什么活配什么模型</h3>
+<div class="tw"><div class="tw"><table><tr><th>你要干的事</th><th>该挑什么</th><th>依据（本文实测）</th></tr><tr><td>长文档摘要 / 批量改稿 / 代码问答</td><td>**装得下的最小模型**</td><td>9B 读题 1556.5 vs 27B 484.1，差 3.2 倍</td></tr><tr><td>只有 16G 又想上 30B 级</td><td>**挑 MoE，别挑稠密**</td><td>34.7B MoE 52.32 vs 27.3B 稠密 13.60</td></tr><tr><td>短问答、要求秒回</td><td>4B 就够</td><td>83.33 tok/s，加载 3.98 秒</td></tr><tr><td>要开 32K 以上上下文</td><td>**先算还剩多少显存**</td><td>27B@32K 掉到 70%，读题再掉 18.6%</td></tr></table></div></div>
+<h3>三个坑</h3>
+<p><strong></strong> 27B 只剩 878 MB 仍在正常出字，9B 剩 8 GB 多却只有 26 tok/s。剩余多少跟快慢没直接关系，要看权重有没有全上卡。</p>
+<p><strong></strong> 34.7B MoE 比 27.3B 稠密快 3.85 倍。MoE 和稠密别用参数量一起排队。</p>
+<p><strong></strong> 30 个字时 27B 还能看，塞进 2412 token 后读题从 484 掉到 394。要用你自己最长的那段输入去测。</p>
+<h3>AI 干不了的部分</h3>
+<p>跑 tok/s、算倍率，一条命令就出来。但<strong></strong>——取决于你每天读多少字、能不能忍换页；<strong></strong>——跑批处理的人不在乎，开会演示卡一下就完了。这些在你的脑子里，不在任何输入里。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 只测速度，没测答案质量：4 个模型只比了 tok/s，9B 与 35B 回答准不准一个字没验。<br>- 只测一个提示词（2412 token 的短文档），真实长文档的差距未测。<br>- 只测 Q4_K_M 一档量化，Q8_0 / Q5_K_M 在 16G 上的表现未知。<br>- 35B 为什么快给的是现象不是机理：只拿到端到端 tok/s，没取每个 token 实际激活了多少参数。<br>- 该机常驻一个矿池守护进程占约 140 MiB 显存，绝对速度可能被轻微压低。<br>- 正文写「权重比显存还差 1.24 GB」按实测应为 <strong></strong>（17.55 − 15.93），本库按实测记。<br>- 「参数多 7.4B、权重反而小 2.54 GB」比的是权重体积；两者实际上卡量是 14.29 与 14.82 GB，MoE 反而多占 0.53 GB。两个口径别混用。<br>- 本文只讲跑不跑得动，不构成任何收入承诺。</div>
+<div class="pager"><a href="/fix/thread-sweep-before-nproc-20261204/">← 线程数别按 nproc 填：从 1 开始扫，生成和预填是两个峰值</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-10 · <a href="/about/">数据口径与方法</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/xiaohongshu-code.png" width="108" height="108" alt="丘山录小红书二维码">
+<span>丘山录 · 小红书</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/douyin-code.png" width="108" height="108" alt="丘山录抖音号二维码">
+<span>丘山录 · 抖音号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/bilibili-code.png" width="108" height="108" alt="丘山录B站号二维码">
+<span>丘山录 · B站号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/zhihu-code.png" width="108" height="108" alt="丘山录知乎二维码">
+<span>丘山录 · 知乎</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/csdn-code.png" width="108" height="108" alt="丘山录CSDN二维码">
+<span>丘山录 · CSDN</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

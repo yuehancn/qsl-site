@@ -26,6 +26,8 @@ import html
 import shutil
 from datetime import datetime
 
+import skills_feed
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 SEED = r"E:\workbuddy\丘山录\hardware-lab-miniprogram\seed"
 OUT = os.path.join(BASE, "docs")
@@ -208,8 +210,13 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 """
 
 NAV = ('<a href="/bench/">跑分</a><a href="/fix/">排错</a>'
+       '<a href="/skills/">技能</a>'
        '<a href="/license/">许可证</a><a href="/machines/">机器</a>'
        '<a href="/about/">口径</a>')
+
+# 2026-12-10 加：技能/专家宣传块的首页摘要，由 skills_feed.build() 填充。
+# 放在页面顶部正文之前，build_index() 会读它；为空时首页不出现该区块。
+SKILL_BLOCK = ""
 
 
 def page(title, desc, body, canonical="", jsonld=None):
@@ -348,7 +355,7 @@ def build_index(benches, sols, repos, machines):
 <h2>最近整理的排错方案</h2>
 %s
 <p><a href="/fix/">→ 全部 %d 条排错方案</a></p>
-
+%s
 <h2>这个站不做什么</h2>
 <ul>
 <li>不转载别人的评测。没有我自己机器上的原始数据，就不写。</li>
@@ -356,7 +363,8 @@ def build_index(benches, sols, repos, machines):
 <li>不推荐购买渠道。我只回答「这张卡够不够」，不回答「去哪买最便宜」。</li>
 </ul>
 """ % (len(benches), n_buyer, n_l1, len(sols), len(repos), bad, danger,
-       len(machines), n_buyer, len(repos), bad, danger, cards, len(sols))
+       len(machines), n_buyer, len(repos), bad, danger, cards, len(sols),
+       SKILL_BLOCK)
     write("index.html", page(
         "%s · AI 硬件真机实测数据" % SITE, SITE_DESC, body, "",
         {"@context": "https://schema.org", "@type": "WebSite", "name": SITE,
@@ -904,6 +912,19 @@ def build_about(benches, sols, repos):
         "本站所有实测数据的验证等级、测量方法、失效边界与已知局限。", body, "about/"))
 
 
+# ---------------------------------------------------------------- skills / experts
+
+def build_skills(feed):
+    """技能与专家宣传页。口径全部由 skills_feed 决定，这里只做落盘。"""
+    if not feed or not feed.get("ok"):
+        return False
+    html = feed.get("page_html") or ""
+    if not html:
+        return False
+    write("skills/index.html", html)
+    return True
+
+
 # ---------------------------------------------------------------- sitemap / robots
 
 def build_sitemap(urls):
@@ -924,6 +945,7 @@ def build_sitemap(urls):
 # ---------------------------------------------------------------- main
 
 def main():
+    global SKILL_BLOCK
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
@@ -963,9 +985,24 @@ def main():
     build_license(repos)
     build_about(benches, sols, repos)
 
+    # 技能 / 专家宣传页（2026-12-10）
+    # 顺序要求：先拿 feed 填 SKILL_BLOCK，再重跑 build_index 让首页摘要块生效。
+    # skills_feed 内部已做双路兜底（live 后台接口 → 公开市场快照），
+    # 两路都拿不到时返回空，页面不生成，首页也不出现该区块，绝不写占位假数据。
+    feed = skills_feed.build()
+    if build_skills(feed):
+        SKILL_BLOCK = feed.get("index_html") or ""
+        build_index(benches, sols, repos, machines)
+        print("  skills=%d（来源 %s）" % (
+            len(feed.get("rows") or []), feed.get("source", "?")))
+    else:
+        print("  skills=0（无可用数据源，跳过该页）")
+
     urls = [("", "daily", "1.0"), ("bench/", "weekly", "0.9"),
             ("license/", "weekly", "0.9"), ("fix/", "weekly", "0.8"),
             ("machines/", "monthly", "0.7"), ("about/", "monthly", "0.5")]
+    if feed and SKILL_BLOCK:
+        urls.append(("skills/", "daily", "0.8"))
     urls += [("fix/%s/" % s["slug"], "monthly", "0.7") for s in sols]
     urls += [("machines/%s/" % m.get("slug"), "monthly", "0.6") for m in machines]
     build_sitemap(urls)

@@ -45,6 +45,11 @@ PY = sys.executable
 # 只有这 4 个文件参与建站（见 gen_site.py 的 load() 调用）
 WATCH = ["benchmarks.json", "solutions.json", "machines.json", "repo_catalog.json"]
 
+# 2026-12-10 加：技能/专家宣传页的数据也在本目录，独立算一组指纹。
+# 🔴 只在文件存在时参与；缺失即跳过，不让技能数据缺失阻断整个站点同步。
+SKILL_SEED = os.path.join(BASE, "skills_seed")
+SKILL_WATCH = ["live_state.json", "_live_all.json", "_market_snapshot.json"]
+
 
 def sha256_of(path):
     h = hashlib.sha256()
@@ -75,6 +80,16 @@ def fingerprint():
         if not os.path.isfile(p):
             return None
         fp[name] = sha256_of(p)
+    return fp
+
+
+def skill_fingerprint():
+    """技能/专家数据指纹。全部缺失时返回空 dict（= 无技能页，不阻断同步）。"""
+    fp = {}
+    for name in SKILL_WATCH:
+        p = os.path.join(SKILL_SEED, name)
+        if os.path.isfile(p):
+            fp[name] = sha256_of(p)
     return fp
 
 
@@ -159,7 +174,11 @@ def main():
 
     st = load_state()
     old = st.get("seed_fingerprint") or {}
-    changed = force or (not old) or (old != fp)
+    old_sk = st.get("skill_fingerprint") or {}
+    sk_fp = skill_fingerprint()
+    # 技能侧：从「无」变成「有」也算变更（首次接入该页）；两侧都没有则不算。
+    sk_changed = bool(sk_fp) and (sk_fp != old_sk)
+    changed = force or (not old) or (old != fp) or sk_changed
 
     if not changed:
         print("\n指纹一致，数据未变 → 无需重建（lastmod 保持不变）")
@@ -174,6 +193,9 @@ def main():
         print("  变化文件：" + (", ".join(diff) if diff else "（仅新建状态文件）"))
     else:
         print("  变化文件：无历史同步记录 → 首次建立基线")
+    if sk_changed:
+        sk_diff = [n for n in SKILL_WATCH if old_sk.get(n) != sk_fp.get(n)]
+        print("  技能数据变化：" + (", ".join(sk_diff) if sk_diff else "（新增）"))
 
     if check:
         print("\n[CHECK] 只报告，未做任何写操作")
@@ -227,6 +249,7 @@ def main():
                                     "solutions": c.get("solutions.json"),
                                     "machines": c.get("machines.json"),
                                     "repo_catalog": c.get("repo_catalog.json")},
+                    "skill_fingerprint": sk_fp,
                     "commit_msg": msg, "pushed": pushed,
                     "live_verified": match})
     print("\n" + "=" * 62)
