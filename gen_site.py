@@ -188,6 +188,9 @@ margin:18px 0;font-size:14.5px}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
 font-size:13px;color:var(--sub)}
 footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
 .qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
 display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
 /* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
@@ -263,6 +266,7 @@ def page(title, desc, body, canonical="", jsonld=None):
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
 <p>数据源自丘山录硬件实测库 · 本页生成于 %s · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
 <img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
@@ -887,8 +891,8 @@ def build_about(benches, sols, repos):
 </table>
 
 <h2>联系</h2>
-<p>数据有错、或你有某张卡想让我测，可以在公众号「丘山录」留言。
-报上显卡型号和想跑的任务，我直接说跑不跑得动。</p>
+<p>数据有错、或你有某张卡想让我测，可以在公众号「丘山录」留言，或打
+<a href="tel:05338891888">0533-8891888</a>。报上显卡型号和想跑的任务，我直接说跑不跑得动。</p>
 """ % (len(benches), sum(1 for b in benches if is_buyer_relevant(b)),
        len(benches), len(sols), len(repos))
     write("about/index.html", page(
@@ -1004,8 +1008,8 @@ Agent 工具调用与流程编排、前端交付（小程序或网页）、后�
 <h2>联系方式</h2>
 <p>如果你的场景正好落在上面某一条，可以直接来找我聊六十分钟，不收费。
 我会告诉你三件事：能不能做、大概什么量级、有哪些坑。不适合做的，我会直接说。</p>
-<p>入口在页脚的公众号「丘山录」——留言时带上业务场景和期望交付时间，
-我按上面的四步走。</p>
+<p>入口有两个：直接打 <a href="tel:05338891888">0533-8891888</a>，
+或在公众号「丘山录」留言 —— 留言时带上业务场景和期望交付时间，我按上面的四步走。</p>
 
 <div class="caveat"><strong>这段要说清楚</strong><br>
 本文所述能力均基于自有算力与自研工程实践。<strong>具体项目范围、报价与验收标准以双方签署的
