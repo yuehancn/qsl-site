@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>发报价单前扫一遍：12 个公式坑定位到单元格，但小计写错 999 它给 100 分 · 丘山录实测库</title>
+<meta name="description" content="一张 3 行产品、4 列、**32 个单元格 / 12 个公式**的报价单，用 Excel公式体检（v1.0.2）扫一遍：**得分 0 / 100「先别交」，阻断 2 项 / 警告 2 项 / 提示 1 项，耗时 9 毫秒**（5 次中位）。">
+<link rel="canonical" href="https://88918888.xyz/fix/xlsx-formula-check-before-handoff-20261212/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"发报价单前扫一遍：12 个公式坑定位到单元格，但小计写错 999 它给 100 分","datePublished":"2026-12-12","description":"一张 3 行产品、4 列、**32 个单元格 / 12 个公式**的报价单，用 Excel公式体检（v1.0.2）扫一遍：**得分 0 / 100「先别交」，阻断 2 项 / 警告 2 项 / 提示 1 项，耗时 9 毫秒**（5 次中位）。500 行、2,535 单元格、530 公式的大表冷跑 **206 ms**、热跑 **102 ms**，得分 85「建议先改」。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>发报价单前扫一遍：12 个公式坑定位到单元格，但小计写错 999 它给 100 分</h1>
+<div class="meta"><span>成本账 · 4 张样本表 / 2 个反例</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-12</span>
+<span>有效期 180d</span></div>
+<p class="lede">一张 3 行产品、4 列、**32 个单元格 / 12 个公式**的报价单，用 Excel公式体检（v1.0.2）扫一遍：**得分 0 / 100「先别交」，阻断 2 项 / 警告 2 项 / 提示 1 项，耗时 9 毫秒**（5 次中位）。500 行、2,535 单元格、530 公式的大表冷跑 **206 ms**、热跑 **102 ms**，得分 85「建议先改」。定位到单元格：B5 / B6 / B7 四处 VLOOKUP 漏了精确匹配参数、A12 / B12 整列引用、A9–A11 写死 0.13、A13 自引用、A / B 两个未定义名称。**但它会放过错的表**：小计写死 999（数量 10 × 单价 50 应为 500）的 9 单元格表，工具给 **100 分「可以交」**；VLOOKUP 写全 FALSE 查不到的表同样 100 分。**判据：它能告诉你公式写法有没有坑，不能告诉你算出来的结论对不对——核对的最后一步必须人工加总。**</p>
+<span class="tag">Excel公式体检</span><span class="tag">表格检查</span><span class="tag">报价单</span><span class="tag">VLOOKUP</span><span class="tag">办公自动化</span><span class="tag">交付前校验</span>
+<h2>这条适用于</h2><ul><li>有一张手改过、要发给客户或同事的 .xlsx</li><li>能接受「工具只查写法、数字另核」这个分工</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-12 | Excel公式体检 v1.0.2 | 主样本 0 分 9ms | 反例 999 表 100 分</code></p>
+<h2>具体做法</h2>
+<h3>这篇解决什么</h3>
+<p>报价单发出去三天，客户回一句「合计对不上」，打开一看 <code></code> 把表头那行字也圈进去了。<strong></strong></p>
+<p>这篇给一个可复跑的检查口径：扫一遍知道公式写法有没有坑，再用人工加总确认结论对不对。</p>
+<h3>一、三档判定，先分清再动手</h3>
+<div class="tw"><div class="tw"><table><tr><th>档</th><th>意思</th><th>判断</th></tr><tr><td>阻断</td><td>对方会看到错的数</td><td>必须改，不改不发</td></tr><tr><td>警告</td><td>现在没错，以后会错</td><td>这次能忍，下张表改</td></tr><tr><td>提示</td><td>不好维护，但不算错</td><td>记下来，等改版一起动</td></tr></table></div></div>
+<p><strong></strong> 整列引用在小表里完全没错，加到几百行之后才咬人。</p>
+<h3>二、真实数字（工具 --json 原样输出）</h3>
+<div class="tw"><div class="tw"><table><tr><th>表</th><th>得分</th><th>结论</th><th>单元格</th><th>公式</th><th>阻断/警告/提示</th><th>耗时</th></tr><tr><td>客户报价单（主样本）</td><td class="num">0</td><td>先别交</td><td class="num">32</td><td class="num">12</td><td class="num">2 / 2 / 1</td><td>9 ms</td></tr><tr><td>大表 500 行</td><td class="num">85</td><td>建议先改</td><td class="num">2,535</td><td class="num">530</td><td class="num">0 / 1 / 1</td><td>206 / 102 ms</td></tr><tr><td>反例一：小计写死 999</td><td>**100**</td><td>**可以交（放过了）**</td><td class="num">9</td><td class="num">1</td><td class="num">0 / 0 / 0</td><td>—</td></tr><tr><td>反例二：VLOOKUP 全 FALSE 查不到</td><td class="num">100</td><td>可以交（不报）</td><td class="num">11</td><td class="num">1</td><td class="num">0 / 0 / 1</td><td>—</td></tr></table></div></div>
+<p>它没只报「4 处漏了参数」，而是给到单元格 <code></code>、<code></code>、<code></code>。</p>
+<h3>三、三个坑</h3>
+<p><strong></strong> 4 处漏参数的 VLOOKUP 里，有几处查找值本来就存在，结果是对的——<strong></strong>。分不开这两件事，你会把能用的表改到半夜。</p>
+<p><strong></strong> 合计那栏是个数字，格式对、没红字、除得尽，错只在「和明细加起来对不对」这一层，而人对这层不敏感。</p>
+<p><strong></strong> 数量 10 × 单价 50 该是小计 500，我为占位写 999 忘了改回来。工具 100 分、人工复核才抓回来。</p>
+<h3>四、AI 干不了的部分</h3>
+<p>工具做的是<strong></strong>：读文件里存的公式文本和缓存值，不重新算。三件事明确干不了：</p>
+<p>- 不判断业务逻辑：能说 B2/B4 没做除零保护，不能说这个占比该不该这么算<br>- 不校验数字合不合理：小计写 999 公式没错就放过，我给过这种表 100 分<br>- 写死数字是启发式：业务上合法的常数（比如 12 个月）也会被报出来</p>
+<p>一句话：<strong></strong></p>
+<pre><code>自己算那条更硬：合计 = 单价 × 数量逐行加起来。我那张表三项相加是 600，必须一字不差落在合计栏。对不上就是业务错，工具给 100 分也救不了。</code></pre>
+<div class="caveat"><strong>失效边界</strong><br>- 正文写「扫描耗时 0.01 秒」，是本机 9 毫秒的取整；本库按 9 ms / 206 ms / 102 ms 原值记。<br>- 正文写「埋了 12 个坑」，实为 <strong></strong>、<strong></strong>：X105 四处、X106 三处、X103 两处、X107 一处、X108 一处（工具报「找不到定义：A、B」两项）。本库按 JSON 计数记，不按正文叙述记。<br>- 反例二 <code></code> 另有 1 项 info（写死 3），得分仍为 100，结论「可以交」。<br>- 耗时含进程启动，不含首次 import；5 次取中位，单次值未逐条留档。<br>- 工具只读不改文件、不联网；<code></code> / <code></code> 读不了，跨文件外部链接不管。<br>- 本文只讲检查口径与工具边界，不构成任何收入承诺。</div>
+<div class="pager"><a href="/fix/token-count-and-price-spread-20261210/">← 1.4 万字方案到底几个 token：字节÷3 多算 34%，报价差 50 倍差在输出价不是输入价</a><a href="/fix/kv-const-vs-linear-concurrency-20261102/" style="text-align:right">4B 模型显存别只算权重：权重决定装不装得下，KV 决定能挂几路 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-12 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

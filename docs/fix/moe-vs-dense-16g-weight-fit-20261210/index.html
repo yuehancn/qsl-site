@@ -118,14 +118,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h3>AI 干不了的部分</h3>
 <p>跑 tok/s、算倍率，一条命令就出来。但<strong></strong>——取决于你每天读多少字、能不能忍换页；<strong></strong>——跑批处理的人不在乎，开会演示卡一下就完了。这些在你的脑子里，不在任何输入里。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 只测速度，没测答案质量：4 个模型只比了 tok/s，9B 与 35B 回答准不准一个字没验。<br>- 只测一个提示词（2412 token 的短文档），真实长文档的差距未测。<br>- 只测 Q4_K_M 一档量化，Q8_0 / Q5_K_M 在 16G 上的表现未知。<br>- 35B 为什么快给的是现象不是机理：只拿到端到端 tok/s，没取每个 token 实际激活了多少参数。<br>- 该机常驻一个矿池守护进程占约 140 MiB 显存，绝对速度可能被轻微压低。<br>- 正文写「权重比显存还差 1.24 GB」按实测应为 <strong></strong>（17.55 − 15.93），本库按实测记。<br>- 「参数多 7.4B、权重反而小 2.54 GB」比的是权重体积；两者实际上卡量是 14.29 与 14.82 GB，MoE 反而多占 0.53 GB。两个口径别混用。<br>- 本文只讲跑不跑得动，不构成任何收入承诺。</div>
-<div class="pager"><a href="/fix/thread-sweep-before-nproc-20261204/">← 线程数别按 nproc 填：从 1 开始扫，生成和预填是两个峰值</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/thread-sweep-before-nproc-20261204/">← 线程数别按 nproc 填：从 1 开始扫，生成和预填是两个峰值</a><a href="/fix/prefix-cache-first-vs-repeat-20261212/" style="text-align:right">20 万字首跑 60.87 秒、复问 1.83 秒 —— DeepSeek 前缀缓存差 33 倍，改 system 就归零 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-11 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-12 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

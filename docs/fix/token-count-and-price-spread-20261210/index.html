@@ -117,14 +117,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p><strong></strong> 一天 1 份一个月两毛、20 份一个月四块——要不要上缓存取决于你一天干几份，它问不出来。</p>
 <p><strong></strong> 我问它「这份文档读一遍多少钱」，它给个四位小数，没说按哪家价、算不算输出、走没走缓存。<strong></strong></p>
 <div class="caveat"><strong>失效边界</strong><br>- token 数随 tokenizer 版本变。本库口径 = DeepSeek-V3 官方 tokenizer.json + tokenizers 0.23.3；换供应商的 tokenizer 结果会差几个百分点。<br>- 单价取 2026-12-09 的 LiteLLM 本机快照原值，<strong></strong>；报价变动请自己回查。<br>- 美元折人民币固定按 7.10，只为好读。<br>- 输出按每轮 800 token 估，与实际写出长度有关，未逐模型实测。<br>- 五轮账假设「整份文档做稳定前缀」，现实里改稿常改动前缀 → 命中率会低于此处的理想值。<br>- 旧口径作废：8896 token / 字节÷3 多算 30.4% / 含输出 31 倍，均为上一版数据，勿引用。<br>- 本文只讲算得对不对，不构成任何收入承诺。</div>
-<div class="pager"><a href="/fix/invoice-ai-total-right-subtotal-wrong-20261209/">← 让 AI 算一年接单的账：总额三次全对，错的是小计里那笔退款</a><a href="/fix/kv-const-vs-linear-concurrency-20261102/" style="text-align:right">4B 模型显存别只算权重：权重决定装不装得下，KV 决定能挂几路 →</a></div>
+<div class="pager"><a href="/fix/invoice-ai-total-right-subtotal-wrong-20261209/">← 让 AI 算一年接单的账：总额三次全对，错的是小计里那笔退款</a><a href="/fix/xlsx-formula-check-before-handoff-20261212/" style="text-align:right">发报价单前扫一遍：12 个公式坑定位到单元格，但小计写错 999 它给 100 分 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-11 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-12 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
