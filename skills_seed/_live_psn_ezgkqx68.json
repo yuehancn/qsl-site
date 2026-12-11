@@ -1,0 +1,986 @@
+{
+ "skill": {
+  "code": 0,
+  "data": {
+   "items": [
+    {
+     "assetId": "os_a7e8ed6b54b90449",
+     "capabilityType": "skill",
+     "name": "qsl-pet-injury-claim",
+     "displayName": {
+      "zh": "宠物伤人赔偿测算",
+      "en": "Pet Injury Claim Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/19a57344-f3ae-4c54-95e5-5601e8a6b817.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 314472,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-10T22:47:50+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_7a84109b069d4e40",
+     "capabilityType": "skill",
+     "name": "qsl-betrothal-gift-refund",
+     "displayName": {
+      "zh": "彩礼返还比例与金额测算",
+      "en": "Betrothal Gift Refund Ratio and Amount Calculation"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/099f77db-43a5-436e-a9bd-acfcde454541.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 297555,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-09T06:06:32+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_31848ec52f80d293",
+     "capabilityType": "skill",
+     "name": "qsl-inheritance-share-calc",
+     "displayName": {
+      "zh": "遗产继承份额与必留份测算",
+      "en": "Inheritance Share and Reserved Portion Calculation"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/19899b14-22bc-4c96-a382-83e5faadef43.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 296182,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-08T21:11:59+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_69b0aa85f8abbe9f",
+     "capabilityType": "skill",
+     "name": "qsl-rental-deposit-return",
+     "displayName": {
+      "zh": "租房押金退还与转租结算测算",
+      "en": "Rental Deposit Refund Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ee10b80f-a366-4c4e-8cf1-d85e57ad0088.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 294168,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-08T14:43:08+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b182327330e54979",
+     "capabilityType": "skill",
+     "name": "qsl-pension-account-tax",
+     "displayName": {
+      "zh": "个人养老金抵税与领取测算",
+      "en": "Personal Pension: Deduction and 3% Withdrawal Tax"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/37edd6c5-9a07-43c9-9661-1f30217364af.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 281866,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-08T11:47:05+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_813a18e8b1b93484",
+     "capabilityType": "skill",
+     "name": "qsl-gov-info-window",
+     "displayName": {
+      "zh": "政府信息公开申请期限倒排",
+      "en": "FOI Request Deadline Scheduler"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/918687db-3025-4ba6-8cd1-a0534fe18dc7.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 292999,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-08T10:16:48+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c64fd3769da10f42",
+     "capabilityType": "skill",
+     "name": "qsl-input-tax-transfer",
+     "displayName": {
+      "zh": "进项转出与不得抵扣测算",
+      "en": "Input VAT Transfer-Out Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/54d3fbc1-a66d-4214-8699-8dfb2732d7aa.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 285210,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-07T06:18:10+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c852452e93a7c99a",
+     "capabilityType": "skill",
+     "name": "qsl-union-fund-audit",
+     "displayName": {
+      "zh": "工会经费拨缴与税前扣除核对",
+      "en": "Union Fund Accrual and Deduction Checker"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c11154dd-979f-410a-be7d-92e5773d4fc6.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 284496,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-06T21:23:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_bf9c0a7ef490ea63",
+     "capabilityType": "skill",
+     "name": "qsl-three-funds-cap",
+     "displayName": {
+      "zh": "三项经费限额测算",
+      "en": "Three Funds Cap Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/3d3198de-2966-4f96-b9f5-6696ba47b9ee.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 283123,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-06T15:44:20+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_40355a9ea9ab650b",
+     "capabilityType": "skill",
+     "name": "qsl-bid-bond-refund",
+     "displayName": {
+      "zh": "投标保证金退还与逾期测算",
+      "en": "Bid Bond Refund Deadline Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/05614dc5-be35-4284-9391-21146af967e3.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 281296,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-06T09:36:39+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_df57a8676f29af50",
+     "capabilityType": "skill",
+     "name": "qsl-service-period-buyout",
+     "displayName": {
+      "zh": "服务期与竞业限制买断价",
+      "en": "Training-Bond and Non-Compete Buyout Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c09d9ef9-b67a-412a-9dd5-07c3292a2024.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 277006,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-05T18:42:32+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_a71ccb1a26316bb0",
+     "capabilityType": "skill",
+     "name": "qsl-skill-supply-chain-audit",
+     "displayName": {
+      "zh": "技能包装前安全审查",
+      "en": "AI Skill Supply Chain Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/506260ae-5428-4ef0-849b-ae49284ab57f.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 152868,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 6900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-19T18:09:31+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_ed00985b9a550576",
+     "capabilityType": "skill",
+     "name": "qsl-tender-disqualify",
+     "displayName": {
+      "zh": "标书废标风险核对",
+      "en": "Bid Disqualification Risk Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/57062404-1338-4265-b384-0d7fad5f1235.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 152860,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-12T18:45:04+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_6b6471561348ed7e",
+     "capabilityType": "skill",
+     "name": "multi-platform-publish-guard",
+     "displayName": {
+      "zh": "多平台发布前合规核对",
+      "en": "Multi-Platform Publishing Guard"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b39d53cf-5b7d-47fa-a3c6-1c8c5aa91162.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 142225,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T21:33:40+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_aba3a22eda7918af",
+     "capabilityType": "skill",
+     "name": "csv-table-audit",
+     "displayName": {
+      "zh": "表格体检-CSV脏数据排查",
+      "en": "CSV Table Health Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8ef69472-ae3d-4e38-9266-3139327b49e3.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 142366,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-08T13:44:02+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_30aeb5e5c679732d",
+     "capabilityType": "skill",
+     "name": "static-site-preflight",
+     "displayName": {
+      "zh": "静态站上线前的机械检查",
+      "en": "Static Site Preflight Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/4d3cd0fc-14a9-434c-878c-4404158e8bf4.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 89338,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-08T11:16:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_8a2a8601276d183e",
+     "capabilityType": "skill",
+     "name": "solo-pricing-calc",
+     "displayName": {
+      "zh": "一人公司报价反算",
+      "en": "Solo Business Rate Solver"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f5cbd7a1-4ee8-4a39-90d8-8f0a44f5eb85.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 89319,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-08T11:15:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_be3d8332eca6aa71",
+     "capabilityType": "skill",
+     "name": "git-hygiene-audit",
+     "displayName": {
+      "zh": "Git仓库体检-提交前",
+      "en": "Git Repo Hygiene Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/459c7176-a536-4963-8e1c-191b1a362dd1.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 87881,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-08T09:57:46+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_53ae782536b85700",
+     "capabilityType": "skill",
+     "name": "md-knowledge-base-audit",
+     "displayName": {
+      "zh": "Markdown知识库结构体检",
+      "en": "Markdown Vault Structure Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/2ae5f2a4-018b-4d52-afd0-de6b60c9a66f.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 89332,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-10-28T19:15:31+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_3a65993faf085c3a",
+     "capabilityType": "skill",
+     "name": "office-doc-hygiene",
+     "displayName": {
+      "zh": "Office文档外发前的泄露自查",
+      "en": "Office Document Leak Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/1a0e7552-7e9a-4ab9-ba01-626fc1648ea3.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 89327,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-10-28T18:34:01+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_7c05dae067cb5fcb",
+     "capabilityType": "skill",
+     "name": "pdf-to-hires-image",
+     "displayName": {
+      "zh": "PDF 转高清图片（控体积）",
+      "en": "PDF to Hi-Res Image (Size-Capped)"
+     },
+     "coverUrl": "letter:auto",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 78234,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-10-27T06:12:29+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    }
+   ],
+   "total": 21,
+   "page": 1,
+   "pageSize": 100
+  },
+  "msg": "OK",
+  "requestId": "a10e3a9c-ce9c-46b2-b35e-6c1e92e6a6c0"
+ },
+ "expert": {
+  "code": 0,
+  "data": {
+   "items": [
+    {
+     "assetId": "oe_50a809864ec0db3a",
+     "capabilityType": "expert",
+     "name": "agency-fee-jump-deal-adjudicator",
+     "displayName": {
+      "zh": "中介费与跳单争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "中介费与跳单争议裁决官",
+      "en": "Agency Fee and Jump-Deal Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_f15af793-3d2.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 289143,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-10T17:21:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_9c60b62a3a108700",
+     "capabilityType": "expert",
+     "name": "private-lending-rate-adjudicator",
+     "displayName": {
+      "zh": "民间借贷利率上限裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "民间借贷利率上限裁决官",
+      "en": "Private Lending Interest Ceiling Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_0bca537d-119.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 277121,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-09T06:06:18+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_36b411b6ae91cfb9",
+     "capabilityType": "expert",
+     "name": "qsl-lease-exit-adjudicator",
+     "displayName": {
+      "zh": "房东与租客退租争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "住宅退租争议裁决官",
+      "en": "Residential Lease Exit Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_4008e4ac-023.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 274781,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-08T14:42:55+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_4f85e9d007563517",
+     "capabilityType": "expert",
+     "name": "qsl-medical-period-adjudicator",
+     "displayName": {
+      "zh": "医疗期与病假工资裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "医疗期与病假工资裁决官",
+      "en": "Sick Leave Medical Period and Sick Pay Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_fc4403cf-41f.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 273488,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-08T11:47:19+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_20281678eec3957e",
+     "capabilityType": "expert",
+     "name": "qsl-credit-repair-advisor",
+     "displayName": {
+      "zh": "信用修复可行性裁决官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "信用修复可行性裁决官",
+      "en": "Credit Repair Feasibility Advisor"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_faa38854-8ec.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 267140,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-07T10:31:19+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_587563e198fdf5d6",
+     "capabilityType": "expert",
+     "name": "deemed-transaction-decider",
+     "displayName": {
+      "zh": "视同应税场景裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "视同应税场景裁决官",
+      "en": "Deemed Taxable Transaction Decider"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_b0cd8a00-c91.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 266899,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-07T06:55:55+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_a5c21cf0755b7e1e",
+     "capabilityType": "expert",
+     "name": "qsl-housing-fund-review",
+     "displayName": {
+      "zh": "住房公积金缴存争议审查官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "住房公积金缴存争议审查官",
+      "en": "Housing Fund Contribution Reviewer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_7ad41ebe-42b.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 261053,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-06T06:14:55+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_4487c8a2460c92e3",
+     "capabilityType": "expert",
+     "name": "bid-disqualify-reviewer",
+     "displayName": {
+      "zh": "投标废标预审",
+      "en": ""
+     },
+     "profession": {
+      "zh": "投标废标预审员",
+      "en": "Bid Rejection Pre-Check Specialist"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_5d773205-410.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 211048,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-27T16:02:57+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_1ea56264edc70e53",
+     "capabilityType": "expert",
+     "name": "wxmp-release-auditor",
+     "displayName": {
+      "zh": "小程序上线体检师",
+      "en": ""
+     },
+     "profession": {
+      "zh": "小程序上线体检师",
+      "en": "Mini Program Release Auditor"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_d316a56a-e8a.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 205580,
+      "version": "1.0.2",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-27T07:49:32+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_c1d693e80ee28256",
+     "capabilityType": "expert",
+     "name": "local-llm-ops",
+     "displayName": {
+      "zh": "本地大模型部署运维",
+      "en": ""
+     },
+     "profession": {
+      "zh": "本地推理集群运维工程师",
+      "en": "Local LLM Inference Operations Engineer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_1e43c4e0-c80.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 131824,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-14T17:11:16+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_540f92868e488f09",
+     "capabilityType": "expert",
+     "name": "spoken-script-deriver",
+     "displayName": {
+      "zh": "长文转口播脚本",
+      "en": ""
+     },
+     "profession": {
+      "zh": "长文转口播脚本师",
+      "en": "Long-form to Spoken Script Writer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_254ccb70-96a.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 132010,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-09T05:32:49+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_0c230e8cad87b0f7",
+     "capabilityType": "expert",
+     "name": "data-availability-auditor",
+     "displayName": {
+      "zh": "数据结论可信度复核",
+      "en": ""
+     },
+     "profession": {
+      "zh": "数据结论可信度复核",
+      "en": "Analysis Credibility Reviewer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_2f259846-0e0.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 131828,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-08T19:07:00+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    }
+   ],
+   "total": 12,
+   "page": 1,
+   "pageSize": 100
+  },
+  "msg": "OK",
+  "requestId": "894d5116-533f-4d6d-94b6-38a3c3fa2144"
+ }
+}

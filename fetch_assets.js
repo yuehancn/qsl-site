@@ -22,8 +22,12 @@ const STATE = process.env.WB_STATE
 const fs = require('fs');
 const path = require('path');
 
-const OUT_DIR = __dirname;
+// 🔴 必须与 skills_feed.py 的 SEED_DIR 一致（skills_seed/）。
+//    2026-12-11 修：原为 __dirname，数据落在工程根目录，skills_feed 读不到，
+//    导致每天抓的新数据白抓、页面一直用旧快照。
+const OUT_DIR = path.join(__dirname, 'skills_seed');
 const STATE_FILE = path.join(OUT_DIR, 'live_state.json');
+if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const PARTIES = [
   ['ent_iaqyrz89', '了凡云软件技术工作室'],

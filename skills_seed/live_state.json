@@ -1,0 +1,31 @@
+{
+ "fetched_at": "2026-12-11T00:21:35.380Z",
+ "parties": [
+  {
+   "id": "ent_iaqyrz89",
+   "name": "了凡云软件技术工作室"
+  },
+  {
+   "id": "ent_49qc80yf",
+   "name": "青岛了凡网络科技有限公司"
+  },
+  {
+   "id": "psn_ezgkqx68",
+   "name": "岳晗 · 个人开发者"
+  }
+ ],
+ "counts": {
+  "ent_iaqyrz89": {
+   "skill": 77,
+   "expert": 47
+  },
+  "ent_49qc80yf": {
+   "skill": 36,
+   "expert": 12
+  },
+  "psn_ezgkqx68": {
+   "skill": 21,
+   "expert": 12
+  }
+ }
+}

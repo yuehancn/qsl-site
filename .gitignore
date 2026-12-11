@@ -21,3 +21,8 @@ _payload.json
 
 # 改路径前的临时备份目录（2026-11-25 误提交过一次，1222 行噪音）
 _pathfix_backup_*/
+
+# fetch_assets.js 的落盘目录是 skills_seed/（2026-12-11 修）。
+# 根目录下这几份是修路径前误写的残留，不许再进版本库。
+/_live_*.json
+/live_state.json
