@@ -4,6 +4,228 @@
   "data": {
    "items": [
     {
+     "assetId": "os_ff97b7843309dbcb",
+     "capabilityType": "skill",
+     "name": "consumer-claims-free-gate",
+     "displayName": {
+      "zh": "消费维权档位自测",
+      "en": "Consumer Claim Tier Self-Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/3c6b16bc-58b8-4ee4-9035-df886ebef74b.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 322999,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T01:01:13+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_369c112668b8393d",
+     "capabilityType": "skill",
+     "name": "qsl-maintenance-fund-share",
+     "displayName": {
+      "zh": "专项维修资金分摊与动用测算",
+      "en": "Maintenance Fund Allocation and Use Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f5dcfeeb-2ea8-4d4c-860d-f9fd442502f2.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323011,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T01:00:43+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_1f2679dcc71fbe0e",
+     "capabilityType": "skill",
+     "name": "qsl-courier-loss-claim",
+     "displayName": {
+      "zh": "快递丢失损毁赔偿核定",
+      "en": "Parcel Loss and Damage Claim Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c04092ba-5e2f-4171-b95d-137992150734.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323004,
+      "version": "1.0.0",
+      "status": "pending",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-11T23:59:05+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_ff2fe1052e72e48c",
+     "capabilityType": "skill",
+     "name": "qsl-delivery-overdue-calc",
+     "displayName": {
+      "zh": "逾期交房违约金与退房款测算",
+      "en": "Overdue Handover Penalty and Refund Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5c736be0-9a68-4886-91a4-5ac98e7a0132.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 317962,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T11:25:35+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_7d8f9c374a43e843",
+     "capabilityType": "skill",
+     "name": "qsl-flight-refund-fee",
+     "displayName": {
+      "zh": "航班退改费用核算与免费情形判定",
+      "en": "Flight Refund and Change Fee Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f67007d8-ba37-4b1c-b0e4-d0ca9beeec94.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 318018,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T11:25:04+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_ba06d59cfc40d0e3",
+     "capabilityType": "skill",
+     "name": "qsl-labor-claim-checklist",
+     "displayName": {
+      "zh": "劳动仲裁请求金额清单与时效体检",
+      "en": "Labor Arbitration Claim Checklist and Limitation Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a1392df2-fc47-47b4-86be-507a9083830b.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 317998,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T11:24:34+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_041a9e4e8b03aff2",
+     "capabilityType": "skill",
+     "name": "qsl-return-freight-insurance-fee",
+     "displayName": {
+      "zh": "退货运费与保价费争议核算",
+      "en": "Return Freight and Parcel Insurance Claim Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/3e0b6cd1-8102-44e0-9b53-ea023356f456.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 318040,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T11:24:03+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_72bfb6e836d27467",
+     "capabilityType": "skill",
+     "name": "qsl-consumer-rights-gate",
+     "displayName": {
+      "zh": "消费维权期限与档位自测",
+      "en": "Consumer Rights Deadline and Gate Checker"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8b4ae37a-1f5a-4075-abb4-2755c0317646.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 317944,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T11:23:32+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_d5ae3e0ea360582e",
      "capabilityType": "skill",
      "name": "qsl-marital-debt-check",
@@ -1008,17 +1230,248 @@
      "needCredential": false
     }
    ],
-   "total": 36,
+   "total": 44,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "f6e21246-cc34-448a-9e79-8acccef5fd35"
+  "requestId": "ed905e55-85e5-4d87-8cf9-f5d4422845f1"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_a47e6ba545eeec4c",
+     "capabilityType": "expert",
+     "name": "community-vote-threshold-adjudicator",
+     "displayName": {
+      "zh": "业主表决门槛裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "业主共同决定表决门槛裁决官",
+      "en": "Owners' Meeting Voting Threshold Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_451bd4d3-c58.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 298117,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T07:08:49+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_2ef72bcf66d155d8",
+     "capabilityType": "expert",
+     "name": "courier-compensation-adjudicator",
+     "displayName": {
+      "zh": "快递赔偿额度裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "快递赔偿额度裁决官",
+      "en": "Courier Compensation Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_80ca8cdb-64a.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 298115,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T07:08:45+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_9cddfb973060bdd1",
+     "capabilityType": "expert",
+     "name": "rent-deposit-adjudicator",
+     "displayName": {
+      "zh": "租房退租押金裁决官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "房屋租赁押金与退租扣款裁决官",
+      "en": "Rental Deposit and Move-Out Deduction Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_ee4addb3-a6c.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 294617,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T14:56:06+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_abba486f75da9911",
+     "capabilityType": "expert",
+     "name": "labor-claim-omission-adjudicator",
+     "displayName": {
+      "zh": "劳动仲裁请求漏项裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "劳动仲裁请求漏项与时效裁决官",
+      "en": "Labor Arbitration Claim Omission and Limitation Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_bd2908aa-7d7.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 294218,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T14:56:00+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_c44cdf0d788c9428",
+     "capabilityType": "expert",
+     "name": "flight-refund-adjudicator",
+     "displayName": {
+      "zh": "航班退改费用裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "航班退改费用与责任裁决官",
+      "en": "Air Ticket Refund and Change Fee Liability Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_7ba1a992-ff1.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 294367,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T12:06:41+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_9042524c05d76fc1",
+     "capabilityType": "expert",
+     "name": "return-freight-adjudicator",
+     "displayName": {
+      "zh": "退货运费与保价费裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "退货运费与快递保价赔偿裁决官",
+      "en": "E-commerce Return Freight and Parcel Damage Claim Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_a85174ba-aa7.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 294256,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T12:03:55+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_1ab5f7d8396aed11",
+     "capabilityType": "expert",
+     "name": "delivery-overdue-adjudicator",
+     "displayName": {
+      "zh": "逾期交房违约金裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "逾期交房违约金与退房裁决官",
+      "en": "Overdue Handover Penalty and Rescission Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_f6ec09f6-145.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 294200,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T11:51:58+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_e6cf6a99c1eed2a8",
      "capabilityType": "expert",
@@ -1036,7 +1489,7 @@
      "currentVersion": {
       "versionId": 291154,
       "version": "1.0.0",
-      "status": "pending",
+      "status": "approved",
       "payMode": 1,
       "payDetail": [
        {
@@ -1046,8 +1499,8 @@
       ],
       "needEncrypt": true
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-10T18:05:24+08:00",
+     "status": "published",
+     "updatedAt": "2026-12-11T10:22:24+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -1416,11 +1869,11 @@
      "needCredential": false
     }
    ],
-   "total": 12,
+   "total": 19,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "128c8fbb-d78a-4c8e-8820-84f9c402543d"
+  "requestId": "72cf9e0a-32f5-4514-bbb1-348fe1ca6579"
  }
 }

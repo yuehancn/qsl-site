@@ -4,6 +4,180 @@
   "data": {
    "items": [
     {
+     "assetId": "os_2ff9c3d146b78d9d",
+     "capabilityType": "skill",
+     "name": "qsl-elevator-cost-share",
+     "displayName": {
+      "zh": "加装电梯出资分摊与补偿测算",
+      "en": "Elevator Retrofit Cost Sharing and Compensation Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/106e9792-1891-4a84-969c-7efde381757d.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323201,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T07:08:25+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_d2a5811c4d2ed565",
+     "capabilityType": "skill",
+     "name": "qsl-air-baggage-claim",
+     "displayName": {
+      "zh": "航空行李损毁赔偿核定",
+      "en": "Air Baggage Loss and Damage Compensation Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/020fc39d-ad49-444b-b304-68722df4a62c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323098,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T00:59:52+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_337103fde328873e",
+     "capabilityType": "skill",
+     "name": "qsl-parking-space-owner",
+     "displayName": {
+      "zh": "小区车位权属与收益归属判定",
+      "en": "Residential Parking Space Ownership and Revenue Attribution"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/314cc0eb-a83a-4e45-8d57-c704009a84fd.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323213,
+      "version": "1.0.0",
+      "status": "pending",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-12T00:35:44+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_d905f2c1088fefe7",
+     "capabilityType": "skill",
+     "name": "qsl-property-illegal-fee",
+     "displayName": {
+      "zh": "物业违规收费退还测算",
+      "en": "Property Fee Refund Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/dbd8746d-a6d0-4257-ba93-f787de011c73.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323187,
+      "version": "1.0.0",
+      "status": "pending",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-12T00:32:35+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_634c9e96e2bf9615",
+     "capabilityType": "skill",
+     "name": "qsl-hoa-income-share",
+     "displayName": {
+      "zh": "小区公共收益分摊与追讨测算",
+      "en": "Community Common Income Allocation and Recovery Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/fa0f4c5b-f96f-4646-b95a-9b11980447f8.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 323183,
+      "version": "1.0.0",
+      "status": "pending",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-12T00:30:59+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_9e11bd5dfc91183a",
+     "capabilityType": "skill",
+     "name": "qsl-marital-debt-recourse",
+     "displayName": {
+      "zh": "夫妻共同债务对外责任与追偿测算",
+      "en": "Marital Debt Exposure and Recourse Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/44401862-a715-4d02-825f-764477d69035.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 320159,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-11T17:24:20+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_55460a7e058b27bb",
      "capabilityType": "skill",
      "name": "qsl-marital-debt-share",
@@ -2202,12 +2376,12 @@
      "needCredential": false
     }
    ],
-   "total": 77,
+   "total": 83,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "7b6c3504-71ad-423f-a724-fa1b9c402236"
+  "requestId": "f2702bc4-1e7b-43d7-8610-71dbaaa70509"
  },
  "expert": {
   "code": 0,
@@ -2218,19 +2392,19 @@
      "capabilityType": "expert",
      "name": "qsl-debt-clearance-officer",
      "displayName": {
-      "zh": "夫妻共同债务认定与清偿裁决官",
+      "zh": "夫妻共同债务认定与清偿测算",
       "en": ""
      },
      "profession": {
-      "zh": "夫妻共同债务认定与清偿裁决官",
-      "en": "Marital Joint Debt Verdict Adjudicator"
+      "zh": "夫妻共同债务认定与清偿测算",
+      "en": "Marital Joint Debt Assessment Planner"
      },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_e868bcdb-c91.png",
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_141d25bd-542.png",
      "visibleScope": "ALL",
      "currentVersion": {
-      "versionId": 291083,
-      "version": "1.0.0",
-      "status": "pending",
+      "versionId": 298310,
+      "version": "1.0.1",
+      "status": "not_started",
       "payMode": 1,
       "payDetail": [
        {
@@ -2241,8 +2415,74 @@
       "needEncrypt": true
      },
      "status": "under_review",
-     "updatedAt": "2026-12-10T17:47:03+08:00",
-     "submitCountToday": 0,
+     "updatedAt": "2026-12-12T07:30:30+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_c09418f7dc51e380",
+     "capabilityType": "expert",
+     "name": "air-baggage-adjudicator",
+     "displayName": {
+      "zh": "航空行李赔偿争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "航空行李赔偿争议裁决官",
+      "en": "Air Baggage Compensation Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_a5c1ad66-ad4.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 298105,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T07:07:59+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_c888def7135881eb",
+     "capabilityType": "expert",
+     "name": "property-fee-compliance-adjudicator",
+     "displayName": {
+      "zh": "物业服务收费合规裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "物业服务收费合规裁决官",
+      "en": "Property Service Fee Compliance Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_ff588067-a54.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 298112,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-12T07:07:54+08:00",
+     "submitCountToday": 1,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -3755,11 +3995,11 @@
      "needCredential": false
     }
    ],
-   "total": 47,
+   "total": 49,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "4538224e-07b3-40eb-91de-03abfe4098ce"
+  "requestId": "4a435e9d-6d22-44df-b745-e9a4312ea38f"
  }
 }
