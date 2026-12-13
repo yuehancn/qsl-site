@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的 · 丘山录实测库</title>
+<meta name="description" content="同一张 RTX 5090 D 32G、同一条 prompt、同一个 num_ctx=32768，换模型之后测速出现两个数：qwen3.5:9b 一次 **184.74 t/s**、一次 **48.95 t/s**，差 3.77 倍。">
+<link rel="canonical" href="https://88918888.xyz/fix/ollama-swap-vram-not-released-20261213/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的","datePublished":"2026-12-13","description":"同一张 RTX 5090 D 32G、同一条 prompt、同一个 num_ctx=32768，换模型之后测速出现两个数：qwen3.5:9b 一次 **184.74 t/s**、一次 **48.95 t/s**，差 3.77 倍。根因不是模型，是**基线脏**——`ollama stop` 之后显存并没有还回去。判据只有一条：**峰值 − 生成前基线**。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的</h1>
+<div class="meta"><span>性能 · 4 模型 × 3 卸载口径 / 2 引擎 / 90 秒回落轮询</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-13</span>
+<span>有效期 180d</span></div>
+<p class="lede">同一张 RTX 5090 D 32G、同一条 prompt、同一个 num_ctx=32768，换模型之后测速出现两个数：qwen3.5:9b 一次 **184.74 t/s**、一次 **48.95 t/s**，差 3.77 倍。根因不是模型，是**基线脏**——`ollama stop` 之后显存并没有还回去。判据只有一条：**峰值 − 生成前基线**。qwen2.5:32b 权重 18.49 GiB，跑起来峰值 31,464 MiB、基线也是 31,464，增量 **0 MiB**，说明它的显存在上一个模型跑的时候就占上了。四个模型各 1 次：4b 56.73 / 9b 48.95 / 27b 14.72 / 32b 4.43 t/s（stop+3s 口径）。改成轮询 nvidia-smi 等回落后：4b 56.89、9b 184.74、27b 20.37、32b 4.41 —— 三档变化 ≤1.1%，只有 9b 翻了 3.77 倍。另外 stop 后 90 秒四档里三档显存一次未回落（只有 4b 本来干净），只能强停进程；强停后 ps 行消失、smi 立刻掉。补充：`--n-cpu-moe 20` 把 Qwen4-35B-A3B 显存从 22,021 压到 12,194 MiB、吐字 260.81→103.16；长上下文 `-p 2048` 把吐字从 260.81 砍到 94.96（36.4%）。**判据：测速前先算「峰值 − 基线」，任何模型增量≈0 而权重不为 0，这一行就是脏的，整表作废。**</p>
+<span class="tag">本地部署</span><span class="tag">Ollama</span><span class="tag">显存</span><span class="tag">测速</span><span class="tag">RTX5090D</span><span class="tag">llama.cpp</span><span class="tag">MoE</span><span class="tag">长上下文</span>
+<h2>这条适用于</h2><ul><li>一台能跑 Ollama 或 llama.cpp 的机器</li><li>能开第二个终端跑 nvidia-smi 采样（无需 GPU 也能跑 CPU 侧，但显存判据要 N 卡）</li><li>愿意在测速前多等一次「显存回落到空载线」</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-13 | Ollama 0.40.18 + llama.cpp b13146 | 4b 干净56.89 / 9b 脏184.74 / 27b 20.37 / 32b 4.41 | 32b 峰值−基线=0MiB</code></p>
+<h2>具体做法</h2>
+<h3>这篇解决什么</h3>
+<p>换模型测速，你得到的那份表可能有三成是废的。不是因为机器慢，是因为<strong></strong>，而你拿它留的坑当成了基线。</p>
+<p>本篇给一套能当场判真假的测法：两个数（峰值、基线）、一个减法、三个不看的东西。</p>
+<h3>一、先看这一格：184.74 和 48.95</h3>
+<p>同一台机器，qwen3.5:9b，两种卸载口径，两个数差 3.77 倍。</p>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>stop+3s</th><th>连测不等待</th><th>等显存回落</th></tr><tr><td>qwen3.5:4b</td><td class="num">56.73</td><td class="num">56.79</td><td>**56.89**</td></tr><tr><td>qwen3.5:9b</td><td class="num">48.95</td><td class="num">49.20</td><td>**184.74**</td></tr><tr><td>qwen3.5:27b</td><td class="num">14.72</td><td class="num">20.38</td><td>**20.37**</td></tr><tr><td>qwen2.5:32b</td><td class="num">4.43</td><td class="num">4.40</td><td>**4.41**</td></tr></table></div></div>
+<p>能信的是三档：4b 三口径差 0.3%，27b 差 0.05%，32b 差 1.1%。不能信的是 9b —— 而它恰好是唯一一档「跑之前卡上压着别人 12,778 MiB 权重」的模型。</p>
+<h3>二、判脏的那一刀：峰值减基线</h3>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>生成前基线 MiB</th><th>峰值 MiB</th><th>峰值−基线</th></tr><tr><td>qwen3.5:4b</td><td class="num">526</td><td class="num">13,293</td><td class="num">12,767</td></tr><tr><td>qwen3.5:9b</td><td class="num">13,293</td><td class="num">15,775</td><td class="num">2,482</td></tr><tr><td>qwen3.5:27b</td><td class="num">15,775</td><td class="num">31,464</td><td class="num">15,689</td></tr><tr><td>qwen2.5:32b</td><td class="num">31,464</td><td class="num">31,464</td><td>**0**</td></tr></table></div></div>
+<p>最后一行就是答案。18.49 GiB 的模型跑起来，卡上一块都没多占，而 <code></code> 同时报它64%/36% CPU/GPU、4.41 t/s。<strong></strong></p>
+<p>这时候的「基线」不是基线，是别人留下的坑。拿它算出来的增量、算出来的「装得下装不下」，全错。</p>
+<h3>三、<code></code> 到底做了什么</h3>
+<p>改成轮询等回落（上限 90 秒），四档里三档超时：</p>
+<div class="tw"><div class="tw"><table><tr><th>模型</th><th>等回落用了多久</th><th>后续处理</th></tr><tr><td>qwen3.5:4b</td><td>0.0 秒</td><td>本来就干净</td></tr><tr><td>qwen3.5:9b</td><td>超过 90 秒未回落</td><td>强停进程</td></tr><tr><td>qwen3.5:27b</td><td>超过 90 秒未回落</td><td>强停进程</td></tr><tr><td>qwen2.5:32b</td><td>超过 90 秒未回落</td><td>强停进程</td></tr></table></div></div>
+<p>强停之后 ps 行立刻消失、smi 也确实掉了；整个脚本跑完回到 526 MiB。<strong></strong></p>
+<p>至于为什么非得强停才还 —— 本篇不解释，这是环境的活，没查清的事我不写成结论。</p>
+<h3>四、两个坑</h3>
+<p><strong></strong> 27b 写 36 GB、32b 写 89 GB，而权重分别是 15.41 GiB / 18.49 GiB。这列含 KV 缓冲与运行时开销，是进程占用不是权重。拿它做显存规划，误差 3 倍起步。</p>
+<p><strong></strong> 退出码 0 只代表「停止请求被接受」。本篇三次超时的返回码全是 0。判据只能看 smi。</p>
+<h3>五、顺带量到的两件事</h3>
+<p>MoE 有第三个旋钮：<code></code> 把 20 层专家推回 CPU。</p>
+<div class="tw"><div class="tw"><table><tr><th>配置</th><th>显存峰值 MiB</th><th>占卡比</th><th>吐字 t/s</th></tr><tr><td>`-ngl 99`</td><td class="num">22,021</td><td class="num">67.5%</td><td class="num">260.81</td></tr><tr><td>`--n-cpu-moe 20`</td><td class="num">12,194</td><td class="num">37.4%</td><td class="num">103.16</td></tr><tr><td>`--n-cpu-moe 12`</td><td class="num">16,359</td><td class="num">50.2%</td><td>26.58（不稳）</td></tr></table></div></div>
+<p>省 9,827 MiB（-44.6%），代价吐字 -60.4%。12,194 MiB 低于 16G 卡上限 16,311 MiB ——「16G 卡能跑 35B」在显存上成立，但这是<strong></strong>。</p>
+<p>长上下文不是免费的，代价全在吐字侧：</p>
+<div class="tw"><div class="tw"><table><tr><th>测试</th><th>读题 pp t/s</th><th>吐字 tg t/s</th><th>相对 -p 128</th></tr><tr><td>`-p 128 -n 64`</td><td>—</td><td class="num">260.81</td><td class="num">100%</td></tr><tr><td>`-p 2048 -n 64`</td><td class="num">5,076.80</td><td class="num">94.96</td><td class="num">36.4%</td></tr><tr><td>`-p 2048 -n 64 -d 8192`</td><td class="num">4,871.06</td><td class="num">82.42</td><td class="num">31.6%</td></tr></table></div></div>
+<p>读题几乎不掉，掉的全在吐字。<strong></strong></p>
+<h3>六、怎么自己验一遍</h3>
+<pre><code>```bash
+# 终端一：盯着显存，每秒一行，全程别关
+nvidia-smi --query-gpu=memory.used --format=csv -l 1</code></pre>
+<h3>终端二：跑 A → stop → 立刻跑 B</h3><p>ollama run &lt;你的模型A&gt; &quot;hi&quot;<br>ollama stop &lt;你的模型A&gt;<br>ollama run &lt;你的模型B&gt; &quot;hi&quot;<br>```</p>
+<p>盯终端一：stop 之后那几行是回到空载线再跳上去，还是斜着一路往上、从没回过基线？后者说明你那份测速表不能用。</p>
+<h3>七、三个坑一句话</h3>
+<p><strong></strong> 用 manifest 的字节数，除以 2 的 30 次方。<br><strong></strong> 只认 smi 回落。<br><strong></strong> 权重不为 0 而显存没涨，说明它早就占着了。</p>
+<h3>AI 干不了的部分</h3>
+<p>采数、排列、算峰值减基线，脚本一遍就有。它给不了三件：<br><strong></strong> —— 我让它按 stop+3s 跑，它四档整整齐齐还标了个「±0.32 标准差，数据可用」，标准差小只说明每次测法一样，不说明测对了；<br><strong></strong> —— 4b 那格 0 MiB 是它采出来的，是人看到「增量 0」才回头问谁给的；<br><strong></strong> —— 20.3 t/s 对一个人边写边问够用，对一天 500 份合同不够，这条线在客户嘴里，不在任何输入里。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 四档 Ollama 对比各只 1 次（每种卸载口径各一轮），不是多次取中位；184.74 与 48.95 的差来自口径，不是重复测量。<br>- 247.26 t/s 是「压着上一个模型权重跑」的异常高值，<strong></strong>；本库把它与干净的 56.89 分开标，不要拿来当正常吞吐比。<br>- 「差 2GB 权重、速度差 3.3 倍」那一格（9b=48.95）12-12 已判为脏数据，<strong></strong>；引用旧稿结论请注意已作废。<br>- 「16G 卡能跑 Qwen4-35B」是从峰值 12,194 MiB 反推，本机四台 5060 Ti 未装 Ollama，<strong></strong>。<br>- 「为什么强停才归还显存」未查清，正文与本条均不解释。<br>- Qwen4-35B-A3B 数出 563.8 亿参数 vs 官方 35B，差的 213 亿判断为 PLE，<strong></strong>。<br>- GGUF 33.59 GiB 与第三方公开口径 20.5~24.7 GB 差 11~15 GB，<strong></strong>。<br>- 只测 Ollama 0.40.18 + llama.cpp b13146 两个引擎、4 个稠密模型 + 1 个 MoE，其它引擎的卸载行为未验证。<br>- 本文只讲测法口径，不构成任何收入承诺。</div>
+<div class="pager"><a href="/fix/prefix-cache-first-vs-repeat-20261212/">← 20 万字首跑 60.87 秒、复问 1.83 秒 —— DeepSeek 前缀缓存差 33 倍，改 system 就归零</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-13 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

@@ -134,14 +134,14 @@ nvidia-smi --query-gpu=power.draw --format=csv
 <h3>AI 干不了的部分</h3>
 <p>跑 tok/s、算倍数、抓 cached_tokens，跑一遍就有。它给不出的是：<strong></strong>——取决于你一天跑几份、能不能等 10 分钟；<strong></strong>——批处理不在乎，开会演示卡一下就完了。这些在你脑子里，不在任何输入里。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 冷启四档各只测 1 次（台账口径：15 次实测请求含 4 档冷启 + 4 次缓存对照 + 全新材料对照 + 三组失效实验），不是多次取中位；绝对耗时会有机器状态波动。<br>- 缓存对照 4 次耗时 1.69–2.03 秒，极差 0.34 秒，比「33 倍」小两个数量级，不影响结论方向。<br>- 整机功耗未测得（该机无 <code></code> 节点），正文所有整机数字均为显式粗估（×2 / ×3）。<br>- 电费 ¥0.0021 依赖自报电价 0.55 元/度，各地不同；云端价挂汇率 1 USD = 6.7088 CNY（2026-12-11 中间价）。<br>- 只测 DeepSeek-V4.1-Flash 一个模型；其它模型的前缀缓存实现（命中粒度、最小前缀长度）未验证。<br>- 只测文本长材料，多模态输入、工具调用轮次的前缀缓存行为未测。<br>- 本文只讲耗时与电费口径，不构成任何收入承诺。</div>
-<div class="pager"><a href="/fix/moe-vs-dense-16g-weight-fit-20261210/">← 16G 卡同一个提示词：34.7B MoE 跑 52.32 tok/s，27.3B 稠密只有 13.60 —— 差的全在装没装满</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/moe-vs-dense-16g-weight-fit-20261210/">← 16G 卡同一个提示词：34.7B MoE 跑 52.32 tok/s，27.3B 稠密只有 13.60 —— 差的全在装没装满</a><a href="/fix/ollama-swap-vram-not-released-20261213/" style="text-align:right">Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-12 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-13 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
