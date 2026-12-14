@@ -5,6 +5,175 @@
    "data": {
     "items": [
      {
+      "assetId": "os_92f80c4c145c6f48",
+      "capabilityType": "skill",
+      "name": "qsl-consumer-channel-router",
+      "displayName": {
+       "zh": "消费纠纷该找谁路径分流",
+       "en": "Consumer Dispute Channel Router"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/233a678f-0905-4405-80b2-df7568baab3e.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 332742,
+       "version": "1.0.0",
+       "status": "not_started",
+       "payMode": 0,
+       "payDetail": null,
+       "needEncrypt": false
+      },
+      "status": "under_review",
+      "updatedAt": "2026-12-14T07:58:58+08:00",
+      "submitCountToday": 1,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_5b3d06558a89dff5",
+      "capabilityType": "skill",
+      "name": "qsl-entity-tax-compare",
+      "displayName": {
+       "zh": "个体户与公司税负身份对比",
+       "en": "Sole Proprietor vs Company Tax Comparator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ea39769c-2dd2-4b9f-9701-1aa5b2b29144.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 331240,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T21:53:29+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_dceb9a797b69a66e",
+      "capabilityType": "skill",
+      "name": "qsl-utility-bill-calc",
+      "displayName": {
+       "zh": "水电气暖账单核对",
+       "en": "Utility Bill Checker"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9b3ac7a0-3615-41e4-863e-ce0058316592.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 330715,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T19:17:30+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_f00a2183da03110b",
+      "capabilityType": "skill",
+      "name": "qsl-moving-quote-dispute",
+      "displayName": {
+       "zh": "搬家坐地起价加价核算",
+       "en": "Moving Quote Surcharge Dispute Calculator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5f1d73f0-58a8-4c28-ab46-67479612da40.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 326863,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T21:24:52+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_337103fde328873e",
+      "capabilityType": "skill",
+      "name": "qsl-parking-space-owner",
+      "displayName": {
+       "zh": "小区车位权属与收益归属判定",
+       "en": "Residential Parking Space Ownership and Revenue Attribution"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/314cc0eb-a83a-4e45-8d57-c704009a84fd.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 323213,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T11:30:25+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_97855731ddcf4aae",
+      "capabilityType": "skill",
+      "name": "qsl-prepay-card-refund",
+      "displayName": {
+       "zh": "预付卡退卡退款测算",
+       "en": "Prepaid Card Refund Calculator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c96c6574-639f-4c01-b801-51bee1884e5f.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 323893,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T11:02:11+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
       "assetId": "os_2ff9c3d146b78d9d",
       "capabilityType": "skill",
       "name": "qsl-elevator-cost-share",
@@ -29,7 +198,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T07:08:25+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -58,36 +227,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T00:59:52+08:00",
-      "submitCountToday": 1,
-      "nextSubmitAt": null,
-      "needCredential": false
-     },
-     {
-      "assetId": "os_337103fde328873e",
-      "capabilityType": "skill",
-      "name": "qsl-parking-space-owner",
-      "displayName": {
-       "zh": "小区车位权属与收益归属判定",
-       "en": "Residential Parking Space Ownership and Revenue Attribution"
-      },
-      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/314cc0eb-a83a-4e45-8d57-c704009a84fd.jpg",
-      "visibleScope": "ALL",
-      "currentVersion": {
-       "versionId": 323213,
-       "version": "1.0.0",
-       "status": "pending",
-       "payMode": 1,
-       "payDetail": [
-        {
-         "price": 1900,
-         "duration_days": 0
-        }
-       ],
-       "needEncrypt": true
-      },
-      "status": "under_review",
-      "updatedAt": "2026-12-12T00:35:44+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -116,7 +256,7 @@
       },
       "status": "under_review",
       "updatedAt": "2026-12-12T00:32:35+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -145,7 +285,7 @@
       },
       "status": "under_review",
       "updatedAt": "2026-12-12T00:30:59+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -2377,12 +2517,12 @@
       "needCredential": false
      }
     ],
-    "total": 83,
+    "total": 88,
     "page": 1,
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "f2702bc4-1e7b-43d7-8610-71dbaaa70509"
+   "requestId": "a78cbc96-84d1-4677-9132-56d30e22c30c"
   },
   "expert": {
    "code": 0,
@@ -2405,7 +2545,7 @@
       "currentVersion": {
        "versionId": 298310,
        "version": "1.0.1",
-       "status": "not_started",
+       "status": "pending",
        "payMode": 1,
        "payDetail": [
         {
@@ -2417,7 +2557,7 @@
       },
       "status": "under_review",
       "updatedAt": "2026-12-12T07:30:30+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -2450,7 +2590,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T07:07:59+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -2483,7 +2623,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T07:07:54+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -4001,7 +4141,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "4a435e9d-6d22-44df-b745-e9a4312ea38f"
+   "requestId": "c066b352-efcf-47d9-a19f-48cad47fab21"
   }
  },
  "ent_49qc80yf": {
@@ -4009,6 +4149,233 @@
    "code": 0,
    "data": {
     "items": [
+     {
+      "assetId": "os_264b0a3dacba635c",
+      "capabilityType": "skill",
+      "name": "qsl-phone-plan-cost",
+      "displayName": {
+       "zh": "手机套餐总持有成本对比",
+       "en": "Phone Plan Cost Comparator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/35228008-027f-4ee5-a515-b6a9c866d37b.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 330971,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T20:37:34+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_f84103b6f9c089e3",
+      "capabilityType": "skill",
+      "name": "qsl-car-cost-calc",
+      "displayName": {
+       "zh": "私家车用车成本核算",
+       "en": "Car Ownership Cost Calculator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c121c2f3-7bbc-4252-bf24-e13e248a8adc.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 330518,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T18:38:02+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_404f0330d7edc37f",
+      "capabilityType": "skill",
+      "name": "qsl-renovation-quote-audit",
+      "displayName": {
+       "zh": "装修报价核对与增项超算",
+       "en": "Renovation Quote Audit"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d32a0d9d-7a81-4923-a9a7-5df2f7dd031b.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 330108,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T17:49:19+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_cde210d176e9762d",
+      "capabilityType": "skill",
+      "name": "qsl-neighbor-nuisance-claim",
+      "displayName": {
+       "zh": "楼上漏水噪音损失核算",
+       "en": "Upstairs Leak and Noise Loss Calculator"
+      },
+      "coverUrl": "letter:auto",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 329365,
+       "version": "1.0.1",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T13:56:54+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_e4c2b9c9e5914bac",
+      "capabilityType": "skill",
+      "name": "qsl-nanny-settlement",
+      "displayName": {
+       "zh": "月嫂育儿嫂费用结算与退款测算",
+       "en": "Nanny & Confinement Nanny Settlement Calculator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e4124927-0bd2-4e7a-8e3d-4cfa51047976.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 329187,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 1900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T13:07:36+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_2aeaf22b992b984f",
+      "capabilityType": "skill",
+      "name": "qsl-driving-school-refund",
+      "displayName": {
+       "zh": "驾校退费与已考科目结算",
+       "en": "Driving School Refund Calculator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e10e2c42-31b0-42d3-9989-b903aa70f465.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 324779,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T16:24:22+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_136653195e5ca274",
+      "capabilityType": "skill",
+      "name": "qsl-life-dispute-router",
+      "displayName": {
+       "zh": "生活纠纷该找谁",
+       "en": "Life Dispute Router"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/185746a6-29bf-4882-acd5-2ae33a2114a5.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 325262,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 0,
+       "payDetail": null,
+       "needEncrypt": false
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T16:24:13+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "os_80a032b6642d4c37",
+      "capabilityType": "skill",
+      "name": "qsl-moving-damage-claim",
+      "displayName": {
+       "zh": "搬家货损与延误索赔测算",
+       "en": "Moving Damage & Delay Claim Calculator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/60f46296-1428-4321-a883-6778f4f72622.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 324387,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T12:41:28+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
      {
       "assetId": "os_ff97b7843309dbcb",
       "capabilityType": "skill",
@@ -4058,7 +4425,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T01:00:43+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -5236,17 +5603,215 @@
       "needCredential": false
      }
     ],
-    "total": 44,
+    "total": 52,
     "page": 1,
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "ed905e55-85e5-4d87-8cf9-f5d4422845f1"
+   "requestId": "2545cbf5-2060-4fc9-9536-30cee4106abe"
   },
   "expert": {
    "code": 0,
    "data": {
     "items": [
+     {
+      "assetId": "oe_dd276bb6f3faec51",
+      "capabilityType": "expert",
+      "name": "prepaid-refund-referee",
+      "displayName": {
+       "zh": "预付卡退费裁决",
+       "en": ""
+      },
+      "profession": {
+       "zh": "预付消费退费折算测算官",
+       "en": "Prepaid Refund Calculation Officer"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_ebaca914-401.png",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 303298,
+       "version": "1.0.1",
+       "status": "not_started",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "under_review",
+      "updatedAt": "2026-12-13T13:53:35+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "oe_fc7cf70822ae10a8",
+      "capabilityType": "expert",
+      "name": "pet-air-transport-claim",
+      "displayName": {
+       "zh": "宠物托运伤亡索赔",
+       "en": ""
+      },
+      "profession": {
+       "zh": "宠物航空托运索赔裁决官",
+       "en": "Air Transport Claim Adjudicator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_1ecf3137-46c.png",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 303243,
+       "version": "1.0.0",
+       "status": "not_started",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "under_review",
+      "updatedAt": "2026-12-13T13:38:59+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "oe_a482b4ec5a86f385",
+      "capabilityType": "expert",
+      "name": "food-fee-compliance",
+      "displayName": {
+       "zh": "餐饮附加费合规",
+       "en": ""
+      },
+      "profession": {
+       "zh": "餐饮收费合规官",
+       "en": "Restaurant Fee Compliance Officer"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_2514ac4e-e27.png",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 300474,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-13T11:14:10+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "oe_f8e115fb0faf1986",
+      "capabilityType": "expert",
+      "name": "hidden-fee-adjudicator",
+      "displayName": {
+       "zh": "隐形收费核查",
+       "en": ""
+      },
+      "profession": {
+       "zh": "隐形收费核查官",
+       "en": "Hidden Surcharge Adjudicator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_96d45d64-b4b.png",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 300298,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T17:28:33+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "oe_782c3f76da2b03f9",
+      "capabilityType": "expert",
+      "name": "training-fee-refund-adjudicator",
+      "displayName": {
+       "zh": "培训班退费裁决",
+       "en": ""
+      },
+      "profession": {
+       "zh": "培训班退费裁决官",
+       "en": "Training Course Refund Dispute Adjudicator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_86f609ac-b1b.png",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 300197,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T16:52:41+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
+     {
+      "assetId": "oe_6d889cbf86502202",
+      "capabilityType": "expert",
+      "name": "fitout-settlement-negotiator",
+      "displayName": {
+       "zh": "装修结算谈判",
+       "en": ""
+      },
+      "profession": {
+       "zh": "装修结算谈判官",
+       "en": "Fit-out Settlement Negotiator"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_db95785c-e45.png",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 300129,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-12T16:52:11+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
      {
       "assetId": "oe_a47e6ba545eeec4c",
       "capabilityType": "expert",
@@ -5276,7 +5841,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T07:08:49+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -5309,7 +5874,7 @@
       },
       "status": "published",
       "updatedAt": "2026-12-12T07:08:45+08:00",
-      "submitCountToday": 1,
+      "submitCountToday": 0,
       "nextSubmitAt": null,
       "needCredential": false
      },
@@ -5875,12 +6440,12 @@
       "needCredential": false
      }
     ],
-    "total": 19,
+    "total": 25,
     "page": 1,
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "72cf9e0a-32f5-4514-bbb1-348fe1ca6579"
+   "requestId": "dd7df02d-9fa0-4bca-bfc0-4a5b1e8a6121"
   }
  },
  "psn_ezgkqx68": {
@@ -6473,7 +7038,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "bca44756-6348-4338-94c4-0b721c58783e"
+   "requestId": "42f0c239-1b65-4746-a42d-10ce33ddabbe"
   },
   "expert": {
    "code": 0,
@@ -6866,7 +7431,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "3ae3e03d-f434-4c4b-b84d-ca71dfe202a5"
+   "requestId": "5ff3d751-cc36-48f6-b663-4b74fc724636"
   }
  }
 }

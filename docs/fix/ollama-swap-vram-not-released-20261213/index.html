@@ -134,14 +134,14 @@ nvidia-smi --query-gpu=memory.used --format=csv -l 1</code></pre>
 <h3>AI 干不了的部分</h3>
 <p>采数、排列、算峰值减基线，脚本一遍就有。它给不了三件：<br><strong></strong> —— 我让它按 stop+3s 跑，它四档整整齐齐还标了个「±0.32 标准差，数据可用」，标准差小只说明每次测法一样，不说明测对了；<br><strong></strong> —— 4b 那格 0 MiB 是它采出来的，是人看到「增量 0」才回头问谁给的；<br><strong></strong> —— 20.3 t/s 对一个人边写边问够用，对一天 500 份合同不够，这条线在客户嘴里，不在任何输入里。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 四档 Ollama 对比各只 1 次（每种卸载口径各一轮），不是多次取中位；184.74 与 48.95 的差来自口径，不是重复测量。<br>- 247.26 t/s 是「压着上一个模型权重跑」的异常高值，<strong></strong>；本库把它与干净的 56.89 分开标，不要拿来当正常吞吐比。<br>- 「差 2GB 权重、速度差 3.3 倍」那一格（9b=48.95）12-12 已判为脏数据，<strong></strong>；引用旧稿结论请注意已作废。<br>- 「16G 卡能跑 Qwen4-35B」是从峰值 12,194 MiB 反推，本机四台 5060 Ti 未装 Ollama，<strong></strong>。<br>- 「为什么强停才归还显存」未查清，正文与本条均不解释。<br>- Qwen4-35B-A3B 数出 563.8 亿参数 vs 官方 35B，差的 213 亿判断为 PLE，<strong></strong>。<br>- GGUF 33.59 GiB 与第三方公开口径 20.5~24.7 GB 差 11~15 GB，<strong></strong>。<br>- 只测 Ollama 0.40.18 + llama.cpp b13146 两个引擎、4 个稠密模型 + 1 个 MoE，其它引擎的卸载行为未验证。<br>- 本文只讲测法口径，不构成任何收入承诺。</div>
-<div class="pager"><a href="/fix/prefix-cache-first-vs-repeat-20261212/">← 20 万字首跑 60.87 秒、复问 1.83 秒 —— DeepSeek 前缀缓存差 33 倍，改 system 就归零</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/prefix-cache-first-vs-repeat-20261212/">← 20 万字首跑 60.87 秒、复问 1.83 秒 —— DeepSeek 前缀缓存差 33 倍，改 system 就归零</a><a href="/fix/16g-card-moe-offload-sweet-spot-20261214/" style="text-align:right">16G 卡跑 35B 先算三个数：权重 / 可用显存 / 切几层，缺一个都白调 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-13 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-14 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

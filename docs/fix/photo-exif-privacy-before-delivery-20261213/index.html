@@ -122,14 +122,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h3>七、你能自己核对的两点</h3>
 <p>① 拿一张带 GPS 的原片跑一遍，看分数是不是 30 左右；② 把它涂黑再存一次重跑，看分数是不是纹丝不动 —— 不动就说明你理解的「打码」是错的。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 计时口径：<code></code> 外挂掐表、同一目录连跑 5 次。本轮复跑最小 0.530 s / 中位 0.585 s；正文写的 0.426 / 0.446 s 是 12-12 另一轮同口径结果，两轮差 0.1 s 量级，属进程启动抖动。<br>- 严重度计数口径：public 档 6 张合计 block 2 / warn 5 / info 4（逐张见步骤 3）；正文「6 张里干净 2 张」指 score=100 的两张，与「无阻断项」不是同一件事。<br>- 测试图由本机脚本构造，场景对应真实外发情形；其中 2 张真实微信收图的结论只代表「这两张」，不外推为「微信转发一律干净」。<br>- <code></code> 用分母位数估精度是已知缺陷，本轮已按源码确认，<strong></strong>；对分母位数 ≥3 的整秒坐标会判成亚秒级。<br>- 工具只读元数据、不改文件、不联网；<code></code> / 部分 PNG 私有块与画面内容不在它管辖内。<br>- 自测 58 条断言全过（<code></code>），只说明实现与设计一致，不说明判据本身没有缺陷。<br>- 本文只讲检查口径与工具边界，不构成任何收入承诺。</div>
-<div class="pager"><a href="/fix/essay-review-pick-not-decide-20261206/">← AI 批改孩子英语作文：它挑错准，但三处要人来收尾</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/essay-review-pick-not-decide-20261206/">← AI 批改孩子英语作文：它挑错准，但三处要人来收尾</a><a href="/fix/csv-dirty-six-checks-pk-first-20261214/" style="text-align:right">CSV 脏数据六条判据：空值必须单开一条，塞进格式判据就会被静默放过 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-13 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-14 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

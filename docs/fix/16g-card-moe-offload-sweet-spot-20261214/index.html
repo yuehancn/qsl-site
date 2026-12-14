@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16G 卡跑 35B 先算三个数：权重 / 可用显存 / 切几层，缺一个都白调 · 丘山录实测库</title>
+<meta name="description" content="RTX 5060 Ti 16G 跑 Qwen4-35B-A3B（UD-IQ4_XS，32.04 GB）：`-ngl 99` 直接 OOM，要分配 **18,655.56 MiB**，卡上只有 **15,938 MiB**，差 **2,717.56 MiB**。">
+<link rel="canonical" href="https://88918888.xyz/fix/16g-card-moe-offload-sweet-spot-20261214/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"16G 卡跑 35B 先算三个数：权重 / 可用显存 / 切几层，缺一个都白调","datePublished":"2026-12-14","description":"RTX 5060 Ti 16G 跑 Qwen4-35B-A3B（UD-IQ4_XS，32.04 GB）：`-ngl 99` 直接 OOM，要分配 **18,655.56 MiB**，卡上只有 **15,938 MiB**，差 **2,717.56 MiB**。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>16G 卡跑 35B 先算三个数：权重 / 可用显存 / 切几层，缺一个都白调</h1>
+<div class="meta"><span>性能 · 5 档切层 × (pp512 + tg128) / 3 个量化体积 / 1 条 OOM 原文</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-14</span>
+<span>有效期 180d</span></div>
+<p class="lede">RTX 5060 Ti 16G 跑 Qwen4-35B-A3B（UD-IQ4_XS，32.04 GB）：`-ngl 99` 直接 OOM，要分配 **18,655.56 MiB**，卡上只有 **15,938 MiB**，差 **2,717.56 MiB**。改 `--n-cpu-moe 12` 后跑通，生成 **62.05 tok/s**（pp512 635.50 t/s），比纯 CPU 的 9.65 快 **6.43 倍**。切 24/36/48 层分别掉到 45.34 / 32.55 / **34.99**——**后两档不单调**，说明「切得越多越慢」是错的。判据：**切层的目标是「显存刚好够」，不是「够不够」**；跑起来看 nvidia-smi 还剩一大截，就是切多了往回减。</p>
+<span class="tag">本地部署</span><span class="tag">显存</span><span class="tag">MoE</span><span class="tag">llama.cpp</span><span class="tag">RTX5060Ti</span><span class="tag">量化</span><span class="tag">模型选型</span>
+<h2>这条适用于</h2><ul><li>一张显存 &lt; 权重体积的 N 卡（本方案实测 16 GB 档）</li><li>llama.cpp（本方案 b13171，需支持 --n-cpu-moe）与 llama-bench</li><li>愿意先跑一次全上卡，把 OOM 原文留作基线</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-14 | llama.cpp b13171 | 5060Ti 16G | 12 层 62.05 t/s / 纯CPU 9.65 | OOM 差 2717.56 MiB</code></p>
+<h2>具体做法</h2>
+<h3>这篇解决什么</h3>
+<p>16G 显存的卡（5060 Ti / 4060 Ti / 4080 那一档）想跑 35B 级 MoE，网上统一说法是「别想了」。这篇给三个必须先算的数，和一张实测的切层曲线。</p>
+<h3>一、三个数，算完就知道能不能跑</h3>
+<div class="tw"><div class="tw"><table><tr><th>项</th><th>实测值</th><th>怎么来的</th></tr><tr><td>卡总显存（nvidia-smi）</td><td>16,311 MiB</td><td>`--query-gpu=memory.total`</td></tr><tr><td>llama.cpp 可用</td><td>15,938 MiB</td><td>启动行 `CUDA0: ... (15938 MiB, 15650 MiB free)`</td></tr><tr><td>两者差</td><td>**373 MiB**</td><td>驱动 + 上下文，llama.cpp 拿不到</td></tr><tr><td>模型权重（UD-IQ4_XS）</td><td>**32.04 GB**</td><td>20,516,282,464 + 11,520,258,240 B</td></tr><tr><td>倍数</td><td>**2.06×**</td><td>32.04 ÷ 15.58</td></tr></table></div></div>
+<p>同仓三个量化全塞不进 16G（Q4_K_M 35.28 GB / Q4_K_XL 36.24 GB），<strong></strong></p>
+<h3>二、全上卡时到底差多少</h3>
+<pre><code>```
+ggml_backend_cuda_buffer_type_alloc_buffer: allocating 18655.56 MiB on device 0: cudaMalloc failed: out of memory
+ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 19561776000
+llama_model_load: error loading model: unable to allocate CUDA0 buffer
+```</code></pre>
+<p>18,655.56 − 15,938 = <strong></strong>。想全塞进卡里，得换 24G 那一档。</p>
+<h3>三、五档实测曲线（pp512 / tg128，<code></code> 取均值）</h3>
+<div class="tw"><div class="tw"><table><tr><th>配置</th><th>状态</th><th>pp512 (t/s)</th><th>tg128 (t/s)</th></tr><tr><td>`-ngl 99` 全上卡</td><td>OOM</td><td>—</td><td>—</td></tr><tr><td>`--n-cpu-moe 12`</td><td>ok</td><td>635.50 ± 73.10</td><td>**62.05 ± 0.71**</td></tr><tr><td>`--n-cpu-moe 24`</td><td>ok</td><td>403.66 ± 3.21</td><td>45.34 ± 0.34</td></tr><tr><td>`--n-cpu-moe 36`</td><td>ok</td><td>339.49 ± 4.86</td><td>32.55 ± 0.15</td></tr><tr><td>`--n-cpu-moe 48`</td><td>ok</td><td>318.17 ± 5.03</td><td>34.99 ± 0.14</td></tr><tr><td>`-ngl 0` 纯 CPU</td><td>ok</td><td>245.80 ± 3.65</td><td>9.65 ± 0.00</td></tr></table></div></div>
+<p>三件值得单独拎出来的事：</p>
+<p>1. <strong></strong>：62.05 t/s，比纯 CPU 快 6.43 倍。卸一部分到 CPU 不是妥协，是把不能跑变成能用。<br>2. <strong></strong>——非单调。这条我没定位清机理，但你别按线性外推去调。<br>3. <strong></strong>：12→36 层，pp 掉 46.6%、tg 掉 47.5%，几乎等比，说明瓶颈是整体搬运成本，不是某一侧算力。</p>
+<h3>四、两个我走过的弯路</h3>
+<pre><code>弯路一：以为 Ollama 能直接切。 设 `num_gpu=99` 一样 OOM；这个版本不暴露 `--n-cpu-moe`，分层策略是它自己定的，默认倾向全上卡。要控「几层在卡上」只能换 llama.cpp。</code></pre>
+<p><strong></strong> 我从 24 层开始试（45.34 t/s），比 12 层慢 27%，而显存其实还有富余。<strong></strong>，多余层留在卡上更快。</p>
+<h3>五、这条没测，说清楚</h3>
+<p>长上下文。该模型 KV Cache 按第三方核算约 25 KiB/token（FP16），128K 约 3.2 GB。切 12 层后显存已很紧，再塞 3.2 GB 大概率要再往 CPU 挪，<strong></strong>。冲长文档来的，这篇给不了答案。</p>
+<h3>这笔账</h3>
+<p>32.04 GB 权重塞 16G 差 2.65 GB；全塞要换 24G 卡（差价几千到一万多，看具体型号）。<strong></strong> 35B 模型在 16G 卡上不是「能不能跑」，是「切几层」。</p>
+<p>最后一句：本轮只测了速度，没测答得对不对。跑得快不等于答得准。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 机器口径：RTX 5060 Ti 16G / 28 核 / 60 GB / 驱动 615.71.09 / CUDA build 13.5 / llama.cpp b13171。同型号不同机（Windows + 616.56 驱动）不能直接比 tok/s。<br>- <strong></strong>（maxRSS 20.9 GB）；24/36/48 三档只有吞吐没有显存采样，所以「剩下的显存够不够」只能靠自己跑 nvidia-smi 确认。<br>- 36→48 层非单调（32.55 → 34.99）<strong></strong>，本库只如实记录数值，不解释成因。<br>- 长上下文 / KV Cache 场景<strong></strong>，别把 tg128 的数字外推到 128K 对话。<br>- 文中第三方 125 tok/s（Magnitude 0.3.20 + NVFP4 权重）<strong></strong>，未做同机消融，不作能力上限引用。</div>
+<div class="pager"><a href="/fix/ollama-swap-vram-not-released-20261213/">← Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-14 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
