@@ -122,7 +122,7 @@ llama_model_load: error loading model: unable to allocate CUDA0 buffer
 <p>32.04 GB 权重塞 16G 差 2.65 GB；全塞要换 24G 卡（差价几千到一万多，看具体型号）。<strong></strong> 35B 模型在 16G 卡上不是「能不能跑」，是「切几层」。</p>
 <p>最后一句：本轮只测了速度，没测答得对不对。跑得快不等于答得准。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 机器口径：RTX 5060 Ti 16G / 28 核 / 60 GB / 驱动 615.71.09 / CUDA build 13.5 / llama.cpp b13171。同型号不同机（Windows + 616.56 驱动）不能直接比 tok/s。<br>- <strong></strong>（maxRSS 20.9 GB）；24/36/48 三档只有吞吐没有显存采样，所以「剩下的显存够不够」只能靠自己跑 nvidia-smi 确认。<br>- 36→48 层非单调（32.55 → 34.99）<strong></strong>，本库只如实记录数值，不解释成因。<br>- 长上下文 / KV Cache 场景<strong></strong>，别把 tg128 的数字外推到 128K 对话。<br>- 文中第三方 125 tok/s（Magnitude 0.3.20 + NVFP4 权重）<strong></strong>，未做同机消融，不作能力上限引用。</div>
-<div class="pager"><a href="/fix/ollama-swap-vram-not-released-20261213/">← Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/ollama-swap-vram-not-released-20261213/">← Ollama 换模型显存没卸怎么验：峰值减基线，32b 增量 0 MiB 就是脏的</a><a href="/fix/cpu-upgrade-read-vs-generate-split-20261215/" style="text-align:right">同一张 16G 卡换 CPU：读题快 40%，吐字只快 14% →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

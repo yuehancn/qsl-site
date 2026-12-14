@@ -134,7 +134,7 @@ if amt != &quot;&quot; and not AMT_RE.match(amt):
 <p>第 2、3 条是踩坑后补的；第 4 条最值钱——它会自己列出覆盖不到的地方。</p>
 <p>拿到清单丢给 AI 写脚本后，<strong></strong>。脚本再漂亮，「报了几条」和「该报几条」对不上就是没做完。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 计时口径：<code></code> 外挂掐表、同一文件连跑 3 次，<strong></strong>，本轮 0.473 / 0.565 / 0.446 s。正文推稿版记的是另一轮 0.862 / 1.068 / 1.092 s，两轮同脚本同文件，差值来自机器负载。<br>- 「人工 20 分钟」是<strong></strong>（800×1.5=1200 s），不是掐表实测；正文已标明。<br>- 命中 10 条 ≠ 10 处脏：行 13 的 <code></code> 同时触发千分位与金额格式两条判据，实际脏点 9 处。<br>- 判据依赖列名写死（订单号/客户/金额/期间），列名或列数经常变的表要改脚本，别照抄。<br>- 「零值为脏」是本业务口径（正常订单无 0 元），退款/冲正场景 0 元是合法值，须自行改判据。</div>
-<div class="pager"><a href="/fix/photo-exif-privacy-before-delivery-20261213/">← 照片交付前查元数据：6 张 2 张不能发，涂黑只改像素不改序列号</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/photo-exif-privacy-before-delivery-20261213/">← 照片交付前查元数据：6 张 2 张不能发，涂黑只改像素不改序列号</a><a href="/fix/diff-linecount-three-layer-check-20261215/" style="text-align:right">diff 报 5256 行，文件只有 2627 行：数改动要过三层 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
