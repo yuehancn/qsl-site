@@ -133,7 +133,7 @@ $ diff -w --strip-trailing-cr check_daily_output.py lf.py | wc -l → 0
 <h3>自己复现，两条命令</h3>
 <p>1. 随便拿一份文件，复制成 LF 版再 diff 一次，看是不是报出「总行数 × 2」。<br>2. 加 <code></code> 再跑，看是不是掉到 0。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 单机单次实测（Windows 10 / Python 3.13.12 / Git for Windows 自带 diff），非多平台平均值。<br>- 耗时是 subprocess 三次外挂计时的中位，含进程启动开销，不代表纯 diff 内核耗时。<br>- 165 这个数的权威源是当时本地的 seed 文件条数，会随后续入库变化，不要当固定值引用。<br>- 第④节第三个坑是本文写作过程中发现前稿算错，已如实记录并改为 5256 → 0。<br>- 不构成任何收益承诺。</div>
-<div class="pager"><a href="/fix/csv-dirty-six-checks-pk-first-20261214/">← CSV 脏数据六条判据：空值必须单开一条，塞进格式判据就会被静默放过</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/csv-dirty-six-checks-pk-first-20261214/">← CSV 脏数据六条判据：空值必须单开一条，塞进格式判据就会被静默放过</a><a href="/fix/ai-number-table-audit-three-layers-20261216/" style="text-align:right">让 AI 核一张数字表之前，先定「出处 / 口径 / 可复算」三层判据 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

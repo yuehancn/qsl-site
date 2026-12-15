@@ -133,7 +133,7 @@ Xeon: load_backend: loaded CPU backend from .../libggml-cpu-haswell.so
 <h3>拿这个比值比绝对 tok/s 更有用</h3>
 <pre><code>切 12 层吐字数 ÷ 纯 CPU 吐字数 = 卡参与度：i5 是 5.91，Xeon 是 6.43。它把 CPU 的差异消掉了，只反映「卡分到了多少活」。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>- 单次实测，每档 <code></code> 三次取样均值；不是行业平均值，pp512 标准差最大 125.72。<br>- 1.14× 里 CPU 与内核（alderlake vs haswell）的贡献<strong></strong>，本节已在正文注明。<br>- 只测速度，未测准确性：「跑得动」不等于「答得对」。<br>- 两台权重体积差 10.9 MB（32,036,540,704 vs 32,025,533,952），跨机比存在 0.03% 差异。<br>- 价格段为写作时的大致行情，不构成任何收益承诺；换不换看你自己在哪一头等时间。<br>- 未写任何主机名、内网地址、账号。</div>
-<div class="pager"><a href="/fix/16g-card-moe-offload-sweet-spot-20261214/">← 16G 卡跑 35B 先算三个数：权重 / 可用显存 / 切几层，缺一个都白调</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/16g-card-moe-offload-sweet-spot-20261214/">← 16G 卡跑 35B 先算三个数：权重 / 可用显存 / 切几层，缺一个都白调</a><a href="/fix/16g-card-kvcache-context-ceiling-20261216/" style="text-align:right">16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

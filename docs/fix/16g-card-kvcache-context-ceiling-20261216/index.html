@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB · 丘山录实测库</title>
+<meta name="description" content="16G 卡跑 32GB 权重的 MoE，「装得下」和「能干活」是两道题。第一道：全上卡要 18,655.56 MiB，卡上只有 15,938 MiB，差 2,717.56 MiB；切 12 层能起，吐字 62.919 tok/s，是纯 CPU 的 6.42 倍。">
+<link rel="canonical" href="https://88918888.xyz/fix/16g-card-kvcache-context-ceiling-20261216/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB","datePublished":"2026-12-16","description":"16G 卡跑 32GB 权重的 MoE，「装得下」和「能干活」是两道题。第一道：全上卡要 18,655.56 MiB，卡上只有 15,938 MiB，差 2,717.56 MiB；切 12 层能起，吐字 62.919 tok/s，是纯 CPU 的 6.42 倍。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB</h1>
+<div class="meta"><span>性能 · 切完只剩 3.5–4.2 GiB ｜ 每 token 25 KiB vs 160 KiB</span><span><span class="lv lv-L1">L1</span></span><span>整理于 2026-12-16</span>
+<span>有效期 180d</span></div>
+<p class="lede">16G 卡跑 32GB 权重的 MoE，「装得下」和「能干活」是两道题。第一道：全上卡要 18,655.56 MiB，卡上只有 15,938 MiB，差 2,717.56 MiB；切 12 层能起，吐字 62.919 tok/s，是纯 CPU 的 6.42 倍。第二道：切完只剩约 3.5–4.2 GiB 给缓存，每 token 按公开 config 反算是 160 KiB，3.5–4.0 GiB 只够 2.2–2.6 万 token；按第三方文档的 25 KiB 口径则够 14–16 万 token。两个口径差 6.4 倍，差在「哪些层算 attention 层」没统一。结论：以保守口径排配置，别拿宽松口径承诺长上下文。</p>
+<span class="tag">显存</span><span class="tag">量化</span><span class="tag">本地部署</span><span class="tag">上下文</span><span class="tag">KV Cache</span><span class="tag">MoE</span><span class="tag">选型</span>
+<h2>这条适用于</h2><ul><li>切完只剩 3.5–4.2 GiB 给 KV 缓存，不是 16 GiB 全能用于上下文</li><li>权重是 UD-IQ4_XS（约 32GB 量级），16G 卡必须切专家层才能起</li><li>已经在 llama.cpp 上跑通过至少一次（知道 -ngl / --n-cpu-moe 是什么）</li></ul>
+<h2>版本指纹</h2><p><code>3633108704,1,0 | llama.cpp b13171 | CUDA 13.5 | RTX 5060 Ti 16GB | UD-IQ4_XS | tg128 62.919 tok/s</code></p>
+<h2>具体做法</h2>
+<h3>处境</h3>
+<p>16G 卡跑 32GB 权重的 MoE，最容易混在一起的两个问题：<strong></strong>，和<strong></strong>。全上卡要 18,655.56 MiB，卡上只有 15,938 MiB，差 2,717.56 MiB —— 这一关过不了，谈上下文没意义。切掉 12 层专家层之后能起，但这只是第一关。</p>
+<h3>三行账</h3>
+<div class="tw"><div class="tw"><table><tr><th>项</th><th>数</th><th>从哪来</th></tr><tr><td>全上卡需求</td><td>18,655.56 MiB</td><td>内存不足报错里 allocating 后面那个数</td></tr><tr><td>卡可用总量</td><td>15,938 MiB</td><td>llama-bench --list-devices 自报，非 nvidia-smi</td></tr><tr><td>缺口</td><td>2,717.56 MiB</td><td>前两行相减</td></tr></table></div></div>
+<p>缺口 2,717.56 MiB 意味着<strong></strong>才轮得到谈上下文。专家层切到 CPU 就是干这个的。</p>
+<h3>缓存两个口径</h3>
+<p>切完之后真正决定上下文长度的是剩下那点显存能装多少 KV 缓存。这里有个公开的口径分歧：</p>
+<div class="tw"><div class="tw"><table><tr><th>口径</th><th>每 token</th><th>3.5–4.0 GiB 能装</th></tr><tr><td>按公开 config 反算（40 层 × 2 KV 头 × 256 维 × 2 × 2B）</td><td>160 KiB</td><td>2.2–2.6 万 token</td></tr><tr><td>第三方文档口径</td><td>25 KiB</td><td>14–16 万 token</td></tr></table></div></div>
+<p>两边差 6.4 倍，差在「哪些层算 attention 层」没统一。排配置要用保守那个，别拿宽松口径对外承诺长上下文。</p>
+<h3>速度对照</h3>
+<p>同一台机器、同一个构建、同一份 IQ4_XS 权重，只改切掉的专家层数：</p>
+<div class="tw"><div class="tw"><table><tr><th>切几层</th><th>吐字 tg128</th><th>相对切 12 层</th></tr><tr><td class="num">12</td><td>62.919 tok/s</td><td class="num">1.00×</td></tr><tr><td class="num">14</td><td>59.206 tok/s</td><td class="num">0.94×</td></tr><tr><td class="num">18</td><td>53.243 tok/s</td><td class="num">0.85×</td></tr><tr><td class="num">24</td><td>43.663 tok/s</td><td class="num">0.69×</td></tr><tr><td>纯 CPU</td><td>9.804 tok/s</td><td class="num">0.16×</td></tr></table></div></div>
+<h3>三个坑</h3>
+<p><strong></strong> 用哪个数算余额，结论能差出上万 token 的上下文。记数时固定用 llama.cpp 那一行。</p>
+<pre><code>二、n=3 的冷启动会骗人。 第一次跑切 12 层拿到 27.02±13.20 tok/s，后来重跑同样是切 12 层拿到 62.919±0.390。标准差从 13.20 掉到 0.390，说明第一组样本混进了冷启动。样本数不够时，均值本身就是噪声。</code></pre>
+<p><strong></strong> 测试长度、批大小、量化档三个变量都没消融，不能当成「卡不行」的证据，也不能当成「我测错了」。</p>
+<h3>你照着算</h3>
+<pre><code>```
+# 1. 卡上真实可用量（不要用 nvidia-smi）
+llama-bench --list-devices
+# 2. 全上卡的真实需求：读报错里 allocating 后面那个 MiB
+llama-cli -m model.gguf -ngl 99 -p hi -n 1
+# 3. 切到能起，记下 N
+llama-cli -m model.gguf -ngl 99 --n-cpu-moe 12 -p hi -n 1
+# 4. 每 token 缓存 = num_hidden_layers × num_key_value_heads × head_dim × 4 / 1024  KiB
+```</code></pre>
+<h3>关注理由</h3>
+<p>这个号每周把几台 16G 卡的实测账摊在明面上：哪档能起、切几层、吐字多少、上下文能开多长，全是同一台机器同一个构建量出来的数。<strong></strong></p>
+<h3>转发句</h3>
+<p>16G 卡跑 32GB 模型，先算缺口再谈上下文 —— 全上卡差 2,717.56 MiB，切完只剩 3.5–4.2 GiB 给缓存。</p>
+<h3>免责</h3>
+<p>余额 3.5–4.2 GiB 是报错字节反推的区间（估），不是峰值采样量到的值。每 token 缓存两个口径并列、差 6.4 倍，机理未查清。速度只测了 IQ4_XS 一档，只测吞吐、未测准确性。</p>
+<div class="caveat"><strong>失效边界</strong><br>余额 3.5–4.2 GiB 是报错字节反推的区间（估），不是峰值采样量到的值。每 token 缓存给两个口径并列、差 6.4 倍，机理未查清，任何单口径的「能开 128K」都不要采信。速度只测了 IQ4_XS 一档，只测吞吐、未测准确性。</div>
+<div class="pager"><a href="/fix/cpu-upgrade-read-vs-generate-split-20261215/">← 同一张 16G 卡换 CPU：读题快 40%，吐字只快 14%</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-15 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
