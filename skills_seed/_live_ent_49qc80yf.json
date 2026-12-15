@@ -4,6 +4,252 @@
   "data": {
    "items": [
     {
+     "assetId": "os_8aa3421072e1dbb3",
+     "capabilityType": "skill",
+     "name": "qsl-mobile-plan-overspend",
+     "displayName": {
+      "zh": "手机套餐超套与合约违约金核算",
+      "en": "Mobile Plan Overspend and Contract Penalty Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/510159cb-75c7-43a5-9ac2-368de414a289.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337680,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:19+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_87c95906d8237108",
+     "capabilityType": "skill",
+     "name": "qsl-value-added-deduction",
+     "displayName": {
+      "zh": "增值业务扣费与异常话费核查",
+      "en": "Value-Added Service Deduction and Abnormal Charge Auditor"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/3209d7e5-1e9e-4b71-b3f2-72db2decdac5.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337688,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:15+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c97c9d6d0c20eb65",
+     "capabilityType": "skill",
+     "name": "qsl-telecom-deadline-calendar",
+     "displayName": {
+      "zh": "通信维权时限日历",
+      "en": "Telecom Complaint Deadline Calendar"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9f43c745-bb68-438c-9e1d-9ce1541a91bf.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337690,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:11+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_efbbba060f2cb174",
+     "capabilityType": "skill",
+     "name": "qsl-telecom-fee-audit",
+     "displayName": {
+      "zh": "电信费用纠纷核算",
+      "en": "Telecom Fee Dispute Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/606ed583-36e2-4511-bd9e-fd9af804a15e.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337671,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:06+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c1cc62e02de01285",
+     "capabilityType": "skill",
+     "name": "qsl-courier-loss-claim",
+     "displayName": {
+      "zh": "快递丢失损毁赔偿核定",
+      "en": "Parcel Loss and Damage Claim Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ce50d7e1-5778-407f-969a-6e28012a0271.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337110,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:11:36+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_f129d3ea376cafdb",
+     "capabilityType": "skill",
+     "name": "qsl-used-car-netprice",
+     "displayName": {
+      "zh": "二手车交易到手价自测",
+      "en": "Used Car Deal Path Checker"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/bda4e8a4-7d98-47c2-bba8-565ecaa782d9.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337123,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:11:29+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0bdfb36110ad9379",
+     "capabilityType": "skill",
+     "name": "qsl-rental-deduction",
+     "displayName": {
+      "zh": "退租扣款与押金结算测算",
+      "en": "Rental Deduction and Deposit Settlement Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/cd1cb003-5c47-4a88-8d90-a57625459166.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 335269,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T18:44:18+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_4d991c9f6c643c85",
+     "capabilityType": "skill",
+     "name": "qsl-used-car-tax",
+     "displayName": {
+      "zh": "二手车卖出税费与到手价测算",
+      "en": "Used Car Sale Tax and Net Proceeds"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/6940c4b4-5f72-4e23-89ce-032fa5587f67.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 334813,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T18:24:05+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0e6e044952197ae7",
+     "capabilityType": "skill",
+     "name": "qsl-late-delivery-claim",
+     "displayName": {
+      "zh": "办证逾期与面积误差结算",
+      "en": "Title Delay and Floor Area Settlement Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/878d171a-9b78-490d-95d7-ff284a2a7c76.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 333535,
+      "version": "1.1.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T13:51:38+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_264b0a3dacba635c",
      "capabilityType": "skill",
      "name": "qsl-phone-plan-cost",
@@ -279,35 +525,6 @@
      },
      "status": "published",
      "updatedAt": "2026-12-12T01:00:43+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_1f2679dcc71fbe0e",
-     "capabilityType": "skill",
-     "name": "qsl-courier-loss-claim",
-     "displayName": {
-      "zh": "快递丢失损毁赔偿核定",
-      "en": "Parcel Loss and Damage Claim Assessment"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c04092ba-5e2f-4171-b95d-137992150734.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 323004,
-      "version": "1.0.0",
-      "status": "pending",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-11T23:59:05+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -1457,17 +1674,248 @@
      "needCredential": false
     }
    ],
-   "total": 52,
+   "total": 60,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "2545cbf5-2060-4fc9-9536-30cee4106abe"
+  "requestId": "6ddf44ac-feed-49fc-ab14-03ea91038e02"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_1911893baf4a3f95",
+     "capabilityType": "expert",
+     "name": "qsl-vas-deduction-officer",
+     "displayName": {
+      "zh": "增值业务扣费核查官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "增值业务扣费与举证裁决官",
+      "en": "Value-Added Charge Consent and Refund Officer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_b529e2bd-27d.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 311586,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:33+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_9f9ddb11758b8168",
+     "capabilityType": "expert",
+     "name": "qsl-telecom-deadline-officer",
+     "displayName": {
+      "zh": "通信维权时限调度官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "通信申诉时限与路径调度官",
+      "en": "Telecom Complaint Deadline and Route Scheduler"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_73f95fa0-244.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 311592,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:28+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_66dc902e6fcc83ae",
+     "capabilityType": "expert",
+     "name": "medical-reimburse-auditor",
+     "displayName": {
+      "zh": "医保报销差额复核官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "医保报销差额与异地结算复核官",
+      "en": "Medical Insurance Reimbursement Shortfall and Cross-Region Settlement Auditor"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_0616f726-09c.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 310586,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:11:10+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_fc7cf70822ae10a8",
+     "capabilityType": "expert",
+     "name": "pet-air-transport-claim",
+     "displayName": {
+      "zh": "宠物托运伤亡索赔",
+      "en": ""
+     },
+     "profession": {
+      "zh": "宠物航空托运索赔裁决官",
+      "en": "Air Transport Claim Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_291f0ab7-256.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 310881,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:11:03+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_a3c818fe55d35159",
+     "capabilityType": "expert",
+     "name": "qsl-mobile-plan-officer",
+     "displayName": {
+      "zh": "手机套餐争议核算官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "套餐超套与合约违约金核算官",
+      "en": "Mobile Plan Excess and Contract Penalty Officer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_20b09117-9ce.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 311583,
+      "version": "1.0.0",
+      "status": "draft",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "draft",
+     "updatedAt": "2026-12-14T23:10:49+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_2b75df5a68b0f790",
+     "capabilityType": "expert",
+     "name": "qsl-telecom-fee-officer",
+     "displayName": {
+      "zh": "电信费用争议核算官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "电信费用争议核算官",
+      "en": "Telecom Fee Dispute Computation Officer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_85431401-250.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 311579,
+      "version": "1.0.0",
+      "status": "pending",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-14T22:52:34+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_02e83cd42162f175",
+     "capabilityType": "expert",
+     "name": "auto-insurance-claim-adjudicator",
+     "displayName": {
+      "zh": "车险理赔金额争议裁决官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "车险定损金额与拒赔理由裁决官",
+      "en": "Motor Insurance Claim Amount and Refusal Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_92d5e47b-d8e.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 310526,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T21:03:05+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_dd276bb6f3faec51",
      "capabilityType": "expert",
@@ -1485,7 +1933,7 @@
      "currentVersion": {
       "versionId": 303298,
       "version": "1.0.1",
-      "status": "not_started",
+      "status": "approved",
       "payMode": 1,
       "payDetail": [
        {
@@ -1495,41 +1943,8 @@
       ],
       "needEncrypt": true
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-13T13:53:35+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "oe_fc7cf70822ae10a8",
-     "capabilityType": "expert",
-     "name": "pet-air-transport-claim",
-     "displayName": {
-      "zh": "宠物托运伤亡索赔",
-      "en": ""
-     },
-     "profession": {
-      "zh": "宠物航空托运索赔裁决官",
-      "en": "Air Transport Claim Adjudicator"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_1ecf3137-46c.png",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 303243,
-      "version": "1.0.0",
-      "status": "not_started",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-13T13:38:59+08:00",
+     "status": "published",
+     "updatedAt": "2026-12-14T13:04:46+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -2294,11 +2709,11 @@
      "needCredential": false
     }
    ],
-   "total": 25,
+   "total": 31,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "dd7df02d-9fa0-4bca-bfc0-4a5b1e8a6121"
+  "requestId": "c6b5f0a2-d63f-4d16-a6e3-ed46096351c9"
  }
 }

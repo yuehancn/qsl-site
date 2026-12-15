@@ -4,6 +4,315 @@
   "data": {
    "items": [
     {
+     "assetId": "os_7c62a0b9abd287b1",
+     "capabilityType": "skill",
+     "name": "qsl-telecom-complaint-router",
+     "displayName": {
+      "zh": "通信投诉时限与申诉路径分流",
+      "en": "Telecom Complaint Deadline and Appeal Router"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/55b50655-8d31-459c-909f-bde0315b419f.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 338232,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "approved",
+     "updatedAt": "2026-12-15T07:27:42+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_2540f0c6653c854a",
+     "capabilityType": "skill",
+     "name": "qsl-broadband-install-delay",
+     "displayName": {
+      "zh": "宽带装机拖延与维修超时核算",
+      "en": "Broadband Install and Repair Delay Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/220261cc-62ee-4270-b79b-e5053c451021.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337960,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:43:00+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c368ec26f3417919",
+     "capabilityType": "skill",
+     "name": "qsl-number-port-block-check",
+     "displayName": {
+      "zh": "携号转网受阻核验",
+      "en": "Mobile Number Portability Block Checker"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ca653e24-d403-4d94-b763-28ee04b4aeef.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337895,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:52+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_2c11db3923318e06",
+     "capabilityType": "skill",
+     "name": "qsl-broadband-speed-protest",
+     "displayName": {
+      "zh": "宽带速率不达标维权核算",
+      "en": "Broadband Speed Shortfall Claims Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/567bcc07-2d79-4a2f-89dc-1f947bfe9e8d.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337811,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T06:42:48+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b6cb8e2081d3f82b",
+     "capabilityType": "skill",
+     "name": "qsl-auto-repair-audit",
+     "displayName": {
+      "zh": "汽车维修保养账单核减测算",
+      "en": "Auto Repair Bill Line-by-Line Reduction Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ef6fe611-3868-4a0f-9def-a86861005a84.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 336683,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:10:24+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_94b15e9c1f1c4d85",
+     "capabilityType": "skill",
+     "name": "qsl-property-illegal-fee",
+     "displayName": {
+      "zh": "物业违规收费退还测算",
+      "en": "Property Fee Refund Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f49d101a-faa5-4aaa-b998-fae37364d9b0.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 336992,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:10:20+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_5acc4635174cb59d",
+     "capabilityType": "skill",
+     "name": "qsl-pet-vet-split",
+     "displayName": {
+      "zh": "宠物医疗费与责任分摊测算",
+      "en": "Pet Vet Bill Liability Apportionment Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0e53ec3e-4e9d-4ff3-9941-347ef324deaf.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 336572,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:10:15+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_faed81e27926bae1",
+     "capabilityType": "skill",
+     "name": "qsl-hoa-income-share",
+     "displayName": {
+      "zh": "小区公共收益分摊与追讨测算",
+      "en": "Community Common Income Allocation and Recovery Assessment"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/56e785b6-a63d-495d-b6c5-b8820ff28c2c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 337014,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T23:10:10+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_578184490acd2baa",
+     "capabilityType": "skill",
+     "name": "qsl-care-cost-router",
+     "displayName": {
+      "zh": "老人照护费用该谁出路径分流",
+      "en": "Elder Care Cost Responsibility Router"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/72e92746-9567-4126-93b7-ee4f12715f3f.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 334063,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T18:24:51+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_f809dc779ce09854",
+     "capabilityType": "skill",
+     "name": "qsl-elder-care-split",
+     "displayName": {
+      "zh": "老人护理费兄弟姐妹分摊测算",
+      "en": "Elder Care Cost Split Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e2a27dc0-3a36-4d37-b18c-fdae699b2728.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 334237,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T18:24:47+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_275bf6132648aebc",
+     "capabilityType": "skill",
+     "name": "qsl-medical-reimburse",
+     "displayName": {
+      "zh": "医保自付与二次报销测算",
+      "en": "Medical Insurance Self-Pay and Reimbursement Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/89ddd5f7-69ca-469a-8daf-e56931c7ecf1.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 335063,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T18:24:42+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_92f80c4c145c6f48",
      "capabilityType": "skill",
      "name": "qsl-consumer-channel-router",
@@ -16,14 +325,38 @@
      "currentVersion": {
       "versionId": 332742,
       "version": "1.0.0",
-      "status": "not_started",
+      "status": "approved",
       "payMode": 0,
       "payDetail": null,
       "needEncrypt": false
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-14T07:58:58+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-14T09:59:34+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_fa3928c85ccefe54",
+     "capabilityType": "skill",
+     "name": "qsl-resale-holding-cost",
+     "displayName": {
+      "zh": "二手房持有与出售总成本核算",
+      "en": "Resale Holding Cost Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f0c7d548-88e4-4ec9-abf0-6d5c96ed4027.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 332946,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-14T09:59:29+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -226,64 +559,6 @@
      },
      "status": "published",
      "updatedAt": "2026-12-12T00:59:52+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_d905f2c1088fefe7",
-     "capabilityType": "skill",
-     "name": "qsl-property-illegal-fee",
-     "displayName": {
-      "zh": "物业违规收费退还测算",
-      "en": "Property Fee Refund Assessment"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/dbd8746d-a6d0-4257-ba93-f787de011c73.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 323187,
-      "version": "1.0.0",
-      "status": "pending",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 1900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-12T00:32:35+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_634c9e96e2bf9615",
-     "capabilityType": "skill",
-     "name": "qsl-hoa-income-share",
-     "displayName": {
-      "zh": "小区公共收益分摊与追讨测算",
-      "en": "Community Common Income Allocation and Recovery Assessment"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/fa0f4c5b-f96f-4646-b95a-9b11980447f8.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 323183,
-      "version": "1.0.0",
-      "status": "pending",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-12T00:30:59+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -2516,12 +2791,12 @@
      "needCredential": false
     }
    ],
-   "total": 88,
+   "total": 98,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "a78cbc96-84d1-4677-9132-56d30e22c30c"
+  "requestId": "b6cdd486-afd1-449e-afa1-562f7cba958e"
  },
  "expert": {
   "code": 0,
@@ -4140,6 +4415,6 @@
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "c066b352-efcf-47d9-a19f-48cad47fab21"
+  "requestId": "6bfc876e-ee0c-41ce-a1c6-7905fbc96b16"
  }
 }
