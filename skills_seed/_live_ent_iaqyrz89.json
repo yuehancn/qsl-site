@@ -4,6 +4,296 @@
   "data": {
    "items": [
     {
+     "assetId": "os_d5b142a019da4663",
+     "capabilityType": "skill",
+     "name": "qsl-property-fee-adjust-program-check",
+     "displayName": {
+      "zh": "物业费调整程序合法性自查",
+      "en": "Property Fee Adjustment Legality Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/4dd23b40-aad7-468c-98cd-ad2eac13ee59.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 344496,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "approved",
+     "updatedAt": "2026-12-16T08:02:03+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_f20ca82122d84391",
+     "capabilityType": "skill",
+     "name": "qsl-broadband-device-deposit",
+     "displayName": {
+      "zh": "宽带设备归还与押金结算核对",
+      "en": "Broadband Device Return and Deposit Settlement Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d7f75681-b582-4c72-b6b8-6ac0d45cfa49.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 344468,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "approved",
+     "updatedAt": "2026-12-16T07:07:52+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_2cdb08d6f0ab6b1c",
+     "capabilityType": "skill",
+     "name": "qsl-broadband-contract-buyout",
+     "displayName": {
+      "zh": "宽带合约期提前解约违约金核算",
+      "en": "Broadband Contract Early Termination Buyout Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0918715a-5df1-459e-bc73-6c834b7928ce.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 344453,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "approved",
+     "updatedAt": "2026-12-16T06:37:14+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_2c178c0a7faeec55",
+     "capabilityType": "skill",
+     "name": "qsl-parking-fee-dispute",
+     "displayName": {
+      "zh": "小区临停与月卡停车费争议核算",
+      "en": "Residential Parking Fee Audit - Temporary and Monthly"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a820da21-ced1-4d07-9c82-04ee37f6939c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 343492,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T22:22:44+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_5c5802e6e6bf6351",
+     "capabilityType": "skill",
+     "name": "qsl-tiered-power-recalc",
+     "displayName": {
+      "zh": "居民阶梯电价与峰谷分时重算",
+      "en": "Tiered Residential Power Bill Recalculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/62892193-fc28-4eb1-974c-eb503762d3f0.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 343293,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T22:22:20+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_bb9e4bcb94d71da5",
+     "capabilityType": "skill",
+     "name": "qsl-elevator-outage-comp",
+     "displayName": {
+      "zh": "小区电梯故障停梯补偿测算",
+      "en": "Residential Elevator Outage Fee Reduction Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d22d8071-5cf2-46fe-b1ce-f52bc6352c7c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 343181,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T22:21:49+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_43510bfe5a2ba742",
+     "capabilityType": "skill",
+     "name": "qsl-tour-package-cancel",
+     "displayName": {
+      "zh": "旅游行程取消与旅行社扣费核对",
+      "en": "Tour Package Cancellation Deduction Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d664e517-8fa6-49db-8f07-b97f4bfa9295.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 341216,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T16:16:58+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0ec57508da7680aa",
+     "capabilityType": "skill",
+     "name": "qsl-gym-closure-refund",
+     "displayName": {
+      "zh": "健身房闭店退费核定",
+      "en": "Gym Prepaid Card Refund Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ed9a57bb-7108-4361-a791-f58acee19a14.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 340757,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T15:07:44+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_6dc74d449081102c",
+     "capabilityType": "skill",
+     "name": "qsl-hotel-cancel-refund",
+     "displayName": {
+      "zh": "酒店退订扣费核定",
+      "en": "Hotel Cancellation Charge Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/761d856c-7d1a-40c6-8b02-9dd02631bd71.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 339086,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T12:20:34+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0acefd72f0897c2d",
+     "capabilityType": "skill",
+     "name": "qsl-appliance-warranty-audit",
+     "displayName": {
+      "zh": "家电三包责任与费用核定",
+      "en": "Appliance Warranty Claim and Fee Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/eca593cd-a580-465f-ab82-1919d27f1583.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 338437,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T09:50:21+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_7c62a0b9abd287b1",
      "capabilityType": "skill",
      "name": "qsl-telecom-complaint-router",
@@ -21,9 +311,38 @@
       "payDetail": null,
       "needEncrypt": false
      },
-     "status": "approved",
-     "updatedAt": "2026-12-15T07:27:42+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-15T09:06:03+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_36964d9b3abf4920",
+     "capabilityType": "skill",
+     "name": "qsl-telecom-refund-settlement",
+     "displayName": {
+      "zh": "销号退费与预存款清理",
+      "en": "Account Cancellation Refund and Prepaid Balance Settlement"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/7a7de64d-d7cf-4ce4-843e-339e96a1bfa5.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 338283,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T09:05:56+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -52,7 +371,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-15T06:43:00+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2558,250 +2877,283 @@
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
-    },
-    {
-     "assetId": "os_dcf22b98070ba357",
-     "capabilityType": "skill",
-     "name": "ledger-calc-audit",
-     "displayName": {
-      "zh": "台账表格体检",
-      "en": "Ledger Calculation Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/19be977b-6939-4ffc-a32f-e82ecce37e60.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 228890,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-11-27T16:02:22+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_8267bc090b9c0621",
-     "capabilityType": "skill",
-     "name": "docx-trace-audit",
-     "displayName": {
-      "zh": "文档外发留痕体检",
-      "en": "Word Trace Leak Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/bf2d8fe3-4c47-4105-a550-665a81230d8e.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 224596,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-11-26T13:29:34+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_30bf6f351e26bb67",
-     "capabilityType": "skill",
-     "name": "scan-delivery-audit",
-     "displayName": {
-      "zh": "扫描件交件体检",
-      "en": "Scanned PDF Pre-Submission Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/00ccb4f2-ae24-483e-85fa-47396bc0da83.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 223581,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-11-26T08:49:15+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_08e8a943756e3d5d",
-     "capabilityType": "skill",
-     "name": "pdf-delivery-audit",
-     "displayName": {
-      "zh": "PDF交付体检",
-      "en": "PDF Delivery Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/32a0d54a-62ac-4187-a58e-2ce61d5ed3d6.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 151542,
-      "version": "1.0.2",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-11-10T19:41:44+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_f44375dc24b8fb24",
-     "capabilityType": "skill",
-     "name": "gw-doc-format-check",
-     "displayName": {
-      "zh": "公文格式核对",
-      "en": "Official Document Format Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0920fdfa-dd85-4951-951c-3fb0cfe0bedb.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 151547,
-      "version": "1.0.2",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-11-10T19:41:28+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_68e9e07261e881bd",
-     "capabilityType": "skill",
-     "name": "xlsx-formula-check",
-     "displayName": {
-      "zh": "Excel公式体检",
-      "en": "Excel Formula Audit"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/6760efe2-0d45-4a73-af88-c5315b516199.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 151552,
-      "version": "1.0.2",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-11-10T19:41:12+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_67c51c81e635106c",
-     "capabilityType": "skill",
-     "name": "overlay-link-audit",
-     "displayName": {
-      "zh": "异地组网链路体检",
-      "en": "Overlay Network Link Audit"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ffd47ad8-85c1-4e70-81a1-840bcc50a290.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 151561,
-      "version": "1.0.2",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-11-10T19:41:01+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_1ab8c75465fee1be",
-     "capabilityType": "skill",
-     "name": "photo-privacy-audit",
-     "displayName": {
-      "zh": "图片外发隐私体检",
-      "en": "Photo Privacy Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/cbfd7176-2741-4d19-a1f2-61ca047eb8d8.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 151557,
-      "version": "1.0.2",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-11-10T19:40:50+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_e836ef907ac273a5",
-     "capabilityType": "skill",
-     "name": "qsl-deai-copy-rewrite",
-     "displayName": {
-      "zh": "降AI味改写-文案去机器感",
-      "en": "Humanize Copy - Reduce AI Writing Traces"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/39b73d18-74a1-4bb4-b6c3-113a4dfc651c.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 151568,
-      "version": "1.1.3",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-11-10T19:40:38+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
     }
    ],
-   "total": 98,
+   "total": 109,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "b6cdd486-afd1-449e-afa1-562f7cba958e"
+  "requestId": "da4a5b8d-320c-4e4b-ae8c-a4a5362bb21c"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_7ec21dbe98e6e98b",
+     "capabilityType": "expert",
+     "name": "qsl-broadband-contract-adjudicator",
+     "displayName": {
+      "zh": "宽带合约解约争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "宽带合约解约争议裁决官",
+      "en": "Broadband Contract Buyout Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_e301f568-60b.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 317184,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "approved",
+     "updatedAt": "2026-12-16T08:09:07+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_4b6685f41954bfc3",
+     "capabilityType": "expert",
+     "name": "meter-reading-dispute-reviewer",
+     "displayName": {
+      "zh": "水电气表数争议与阶梯计价复核",
+      "en": ""
+     },
+     "profession": {
+      "zh": "水电气表数争议与阶梯计价复核官",
+      "en": "Meter Reading and Tiered-Tariff Dispute Reviewer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_d3f67452-ddc.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 316465,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T22:40:11+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_dcdd9b6dd4577662",
+     "capabilityType": "expert",
+     "name": "elevator-outage-vmb-adjudicator",
+     "displayName": {
+      "zh": "电梯停梯与维保责任裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "电梯停梯与维保责任裁决官",
+      "en": "Elevator Outage and Maintenance-Liability Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_c7067b6d-c6b.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 316429,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T22:25:26+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_cf1cf49ffb50aa68",
+     "capabilityType": "expert",
+     "name": "insurance-disclosure-duty-reviewer",
+     "displayName": {
+      "zh": "保险告知义务与免责条款效力复核",
+      "en": ""
+     },
+     "profession": {
+      "zh": "保险告知义务与免责条款效力复核官",
+      "en": "Insurance Disclosure-Duty and Clause-Validity Reviewer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_c5f13e4c-ce4.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 316484,
+      "version": "1.0.0",
+      "status": "pending",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-15T22:13:46+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_cff53414e3f71533",
+     "capabilityType": "expert",
+     "name": "appliance-install-dispute-adjudicator",
+     "displayName": {
+      "zh": "家电安装争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "家电安装与售后责任裁决官",
+      "en": "Appliance Installation and After-Sales Liability Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_f656b908-4a3.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 314939,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T19:01:00+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_ef026763473c36c4",
+     "capabilityType": "expert",
+     "name": "early-education-refund-adjudicator",
+     "displayName": {
+      "zh": "早教托育退费裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "早教托育退费与转课争议裁决官",
+      "en": "Early Education and Nursery Refund Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_fd5f33be-266.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 315108,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T19:00:53+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_6642d029c443564a",
+     "capabilityType": "expert",
+     "name": "gym-prepaid-refund-adjudicator",
+     "displayName": {
+      "zh": "预付课包退费争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "预付课包退费与闭店责任裁决官",
+      "en": "Prepaid Course Package Refund and Closure Liability Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_0ab68c8f-f46.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 314832,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T17:04:48+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_77e535684c0dea8a",
+     "capabilityType": "expert",
+     "name": "home-renovation-overrun-adjudicator",
+     "displayName": {
+      "zh": "家装增项争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "家装增项与整装结算争议裁决官",
+      "en": "Home Renovation Overrun Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_621fe068-ae9.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 314613,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-15T16:40:57+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_93350f02836c21cd",
      "capabilityType": "expert",
@@ -2812,14 +3164,14 @@
      },
      "profession": {
       "zh": "夫妻共同债务认定与清偿测算",
-      "en": "Marital Joint Debt Assessment Planner"
+      "en": ""
      },
      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_141d25bd-542.png",
      "visibleScope": "ALL",
      "currentVersion": {
       "versionId": 298310,
       "version": "1.0.1",
-      "status": "pending",
+      "status": "rejected",
       "payMode": 1,
       "payDetail": [
        {
@@ -2829,8 +3181,8 @@
       ],
       "needEncrypt": true
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-12T07:30:30+08:00",
+     "status": "rejected",
+     "updatedAt": "2026-12-15T09:40:21+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -4410,11 +4762,11 @@
      "needCredential": false
     }
    ],
-   "total": 49,
+   "total": 57,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "6bfc876e-ee0c-41ce-a1c6-7905fbc96b16"
+  "requestId": "a4657251-52ee-4455-9968-2c0c92fe48ef"
  }
 }
