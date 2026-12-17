@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一台 Mac mini 跑 4 次，11 GiB 那档从 0.7 到 13.1 GB/s · 丘山录实测库</title>
+<meta name="description" content="一台 16G Mac mini（M6 12 核 / macOS 27.2.1 / 开机 30 天）跑同一段 MLX 代码 4 次，11.0 GiB 档读出来的带宽是 **0.7 / 6.3 / 13.0 / 13.1 GB/s，差 18.7 倍**；">
+<link rel="canonical" href="https://88918888.xyz/fix/mac-16g-bw-rerun-4x-variance-20261218/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"同一台 Mac mini 跑 4 次，11 GiB 那档从 0.7 到 13.1 GB/s","datePublished":"2026-12-18","description":"一台 16G Mac mini（M6 12 核 / macOS 27.2.1 / 开机 30 天）跑同一段 MLX 代码 4 次，11.0 GiB 档读出来的带宽是 **0.7 / 6.3 / 13.0 / 13.1 GB/s，差 18.7 倍**；同一行 `med_ms` 一次 728.17、一次 40.86，中间只隔三个半小时。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>同一台 Mac mini 跑 4 次，11 GiB 那档从 0.7 到 13.1 GB/s</h1>
+<div class="meta"><span>性能 · 4 次复测 / 3 档 / 18.7 倍</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-18</span>
+<span>有效期 30d</span></div>
+<p class="lede">一台 16G Mac mini（M6 12 核 / macOS 27.2.1 / 开机 30 天）跑同一段 MLX 代码 4 次，11.0 GiB 档读出来的带宽是 **0.7 / 6.3 / 13.0 / 13.1 GB/s，差 18.7 倍**；同一行 `med_ms` 一次 728.17、一次 40.86，中间只隔三个半小时。11-21 那天同机同脚本的基准是 76.5 / 13.8 / 13.5 —— 今天最快一次也只有它的 17%。排除了后台进程（无 python/mlx/llama）、开机时长（四次同一个状态）、脚本 md5、swap 已用（1186/959/1037/1004 MB，高的时候不一定慢）——**根因没找到**。它还推翻了我自己的旧结论：那张「11.84 GiB 之外就掉速」的断崖表，当时只跑了一次，**精度远比写的时候低**。</p>
+<span class="tag">Mac</span><span class="tag">Mac mini</span><span class="tag">M6</span><span class="tag">统一内存</span><span class="tag">MLX</span><span class="tag">Metal</span><span class="tag">工作集上限</span><span class="tag">复测</span><span class="tag">带宽</span><span class="tag">方差</span>
+<h2>这条适用于</h2><ul><li>有一台 16G Mac（M6 / 统一内存），手里有 11-21 那段的复测脚本</li><li>机器空闲：没有别的重进程，四次之间不重启</li><li>愿意在 ≥3 个不同时间点各跑一次，并记下 med_ms 与 swap</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-18 | macmini-m6 M6 12C/16G macOS 27.2.1 | 4 次复测 11.0 档 0.7~13.1 GB/s</code></p>
+<h2>具体做法</h2>
+<h3>一句话</h3>
+<p><strong></strong> 同一台机、同一段代码、4 次重跑，11.0 GiB 那档 0.7 → 13.1 GB/s。</p>
+<div class="tw"><div class="tw"><table><tr><th>档位</th><th>09:22</th><th>12:56</th><th>13:00</th><th>13:04</th><th>11-21 基准</th></tr><tr><td>11.0 GiB</td><td class="num">0.7</td><td class="num">6.3</td><td class="num">13.0</td><td class="num">13.1</td><td class="num">76.5</td></tr><tr><td>11.5 GiB</td><td class="num">3.2</td><td class="num">1.5</td><td class="num">12.3</td><td class="num">13.0</td><td class="num">13.8</td></tr><tr><td>12.0 GiB</td><td class="num">0.4</td><td class="num">1.7</td><td class="num">1.5</td><td class="num">2.0</td><td class="num">13.5</td></tr></table></div></div>
+<p>（单位 GB/s；同一台 macmini-m6，Apple M6 12C / 16 GiB / macOS 27.2.1）</p>
+<h3>怎么测的</h3>
+<p>1. <code></code> 把一块内存占住到指定 GiB 数（每块 512 MiB，反复叠）；<br>2. 全部驻留后，逐块做一次 <code></code> 求和，记每块时间；<br>3. 取这一档中位耗时换算带宽。</p>
+<pre><code>它量的不是「能不能分配」（11-21 专门测过，20 GiB 也能全部分配、`memory_error_count=0`），而是「已经占住的内存在那儿，读一遍有多快」。</code></pre>
+<h3>四个数摆在一起</h3>
+<p>- 11.0 档：最快 13.1、最慢 0.7 → <strong></strong><br>- 11.5 档：13.0 对 1.5 → 差 8.7 倍<br>- 12.0 档：2.0 对 0.4 → 差 5 倍</p>
+<p>不只数值抖，<strong></strong>：第一次 11.0（0.7）比 11.5（3.2）还慢，第三次 11.0（13.0）和 11.5（12.3）几乎打平。</p>
+<h3>排除掉的</h3>
+<div class="tw"><div class="tw"><table><tr><th>怀疑的变量</th><th>它的值</th><th>解释得通吗</th></tr><tr><td>swap 已用（11.0 档）</td><td>1186 / 959 / 1037 / 1004 MB</td><td>✘ 最低那档不是最快</td></tr><tr><td>开机时长</td><td>30 天，四次之间没重启</td><td>✘ 四次同一状态</td></tr><tr><td>后台进程</td><td>无 python / mlx / llama</td><td>✘ 排除了</td></tr><tr><td>脚本</td><td>md5 没变</td><td>✘ 排除了</td></tr><tr><td>11-21 的 swap</td><td>914 / 1017 / 1032 MB</td><td>✘ 比今天都低，今天 959 那次也没回到 76.5</td></tr></table></div></div>
+<p><strong></strong> 这不是「我发现了原因」，是「我发现这个数不可靠」。</p>
+<h3>别人怎么测才可信</h3>
+<p>- 至少 3 次，在不同时间点跑（不是连着刷三次）<br>- 报中位数和极差，不只报一个数<br>- 写明机器状态：开机时长、swap 已用、有没有别的进程<br>- 写清「没测到什么」</p>
+<p>按这四条，11-21 那张表一条都不合格。</p>
+<h3>对你意味着什么</h3>
+<p>你要是按 11-21 的表去买 16G Mac，会得到「11.0 GiB 还有 76.5 GB/s」；拿今天 4 次测，会得到「11.0 GiB 是 0.7 到 13.1 之间随便什么数」。<strong></strong></p>
+<p>看到任何人（包括我）贴一张单次带宽表，先问一句「跑了几次」。</p>
+<h3>你照着跑一遍</h3>
+<p>``<code></code>``</p>
+<p>看 <code></code>（中位毫秒数），不是 <code></code>。<code></code> 是换算出来的，<code></code> 是直接量出来的。</p>
+<div class="caveat"><strong>失效边界</strong><br>- 4 次不算多：只说「4 次之间差 18 倍」，不是统计量；要下「方差多大」得几十次。<br>- 根因未定位：swap / 后台 / 开机时长都对不上，不猜。<br>- 11-21 的 76.5 是否也是运气好的抽次，无法回答（那天只跑了一次）。<br>- 跨机推广不成立：这是 M6 这一台的事，没在别的机器上复现。<br>- 只测了带宽（驻留张量求和），没测真实模型推理。<br>- 不构成任何收益承诺。</div>
+<div class="pager"><a href="/fix/model-upgrade-four-gates-1214-20261217/">← 四台 Spark 换模型版本，先过四关再谈快慢</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-17 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>

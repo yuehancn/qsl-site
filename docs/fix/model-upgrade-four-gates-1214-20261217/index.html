@@ -142,7 +142,7 @@ python3 benchmarks/decode_window.py --concurrency 1,2,4,8
 ls -d ~/dsv41-model-1017-old ~/dsv41-engram-1017-old     # 回滚位还在
 ```</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>- 单次升级实测（2026-12-15 同一天同一集群），非多次平均；C1/C8 有 1017 基线，C2/C4 没有。<br>- 升级报告原文在模型调试工作区，本文数字为原样摘录（含 TTFT 与下载/补下耗时）。<br>- 「19 分钟」= 13:20 停服务 → 13:38:43 API 就绪（18.7 分钟，按报告口径记 19 分钟）。<br>- 1.5 小时延迟来自守候脚本 bug，不是下载慢；该脚本已弃用（改用 <code></code>）。<br>- 未写任何主机名、内网地址、账号；本机内网地址在对外库已删除。<br>- 不构成任何收益承诺。</div>
-<div class="pager"><a href="/fix/16g-card-kvcache-context-ceiling-20261216/">← 16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/16g-card-kvcache-context-ceiling-20261216/">← 16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB</a><a href="/fix/mac-16g-bw-rerun-4x-variance-20261218/" style="text-align:right">同一台 Mac mini 跑 4 次，11 GiB 那档从 0.7 到 13.1 GB/s →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
