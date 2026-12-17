@@ -4,17 +4,17 @@
   "data": {
    "items": [
     {
-     "assetId": "os_fea531223e42807d",
+     "assetId": "os_267caf1f921385cd",
      "capabilityType": "skill",
-     "name": "qsl-fitout-deposit-deduction",
+     "name": "qsl-flight-delay-compensation",
      "displayName": {
-      "zh": "装修保证金退还扣款逐项核减",
-      "en": "Fit-out Deposit Deduction Review"
+      "zh": "航班延误超售行李赔偿测算",
+      "en": "Flight Delay Overbooking Baggage Compensation Calculator"
      },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f698d6a5-c8d7-40e2-bb9b-152d3694b7df.jpg",
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ca56df2e-e596-48dc-87b8-22b362ae7d08.jpg",
      "visibleScope": "ALL",
      "currentVersion": {
-      "versionId": 344485,
+      "versionId": 349923,
       "version": "1.0.0",
       "status": "approved",
       "payMode": 1,
@@ -26,9 +26,289 @@
       ],
       "needEncrypt": true
      },
-     "status": "approved",
-     "updatedAt": "2026-12-16T07:46:11+08:00",
+     "status": "published",
+     "updatedAt": "2026-12-17T07:02:53+08:00",
      "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_a0ca3a176432aa0b",
+     "capabilityType": "skill",
+     "name": "qsl-usedcar-fraud-compensation",
+     "displayName": {
+      "zh": "二手车调表事故车退一赔三测算",
+      "en": "Used Car Odometer Fraud Treble Damages Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0b5d5349-ca08-458d-97f3-8b09328ba8d3.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 349916,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T07:02:43+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_46fa02110657ca67",
+     "capabilityType": "skill",
+     "name": "qsl-concert-ticket-refund",
+     "displayName": {
+      "zh": "演出票退票扣费核算",
+      "en": "Concert and Show Ticket Refund Fee Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8f7fa369-5152-416b-98c6-d9c0ce239031.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 349929,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T07:02:37+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_6760e0e4ab2311dd",
+     "capabilityType": "skill",
+     "name": "qsl-minor-livestream-refund",
+     "displayName": {
+      "zh": "未成年人直播打赏退款测算",
+      "en": "Minor Livestream Tipping Refund Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a5aedd49-b00c-42b2-914e-8a6e38b26df0.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 348918,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T21:48:31+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_6c90d4edfe3b4fee",
+     "capabilityType": "skill",
+     "name": "qsl-freight-commission-calc",
+     "displayName": {
+      "zh": "网络货运平台抽成与到手核算",
+      "en": "Freight Platform Commission and Net Pay Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c86d05db-5d84-49fb-ae01-9e5a890aea16.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 348756,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T20:25:46+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_8735e85a4281616a",
+     "capabilityType": "skill",
+     "name": "qsl-gas-heater-install-audit",
+     "displayName": {
+      "zh": "燃气热水器安装收费逐项核减",
+      "en": "Gas Water Heater Installation Fee Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0215dcb0-7331-4db4-bec2-ae3b47a1297e.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 348682,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T19:49:36+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_147f7325ef27e9f6",
+     "capabilityType": "skill",
+     "name": "qsl-sanbao-heating-deadline-calendar",
+     "displayName": {
+      "zh": "汽车三包与用暖维权时限日历",
+      "en": "Car Sanbao and Heating Rights Deadline Calendar"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ada592d1-79b3-495e-b180-01748c741cc0.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 346901,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T17:11:26+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_87de833ca83953ed",
+     "capabilityType": "skill",
+     "name": "qsl-power-arrears-audit",
+     "displayName": {
+      "zh": "电费违约金与停电程序核查",
+      "en": "Electricity Late Fee and Cutoff Procedure Checker"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/fff980f9-d971-4d5d-b8d3-98c304354861.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 345786,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:53+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_fb9e484fc3b8c173",
+     "capabilityType": "skill",
+     "name": "qsl-return7-refund",
+     "displayName": {
+      "zh": "网购七日无理由退货与退货运费核算",
+      "en": "Online 7-Day No-Reason Return and Shipping Refund Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b42a75fc-3520-4d4d-9715-38ec8990954c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 345988,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:48+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_e47f70b819593aa5",
+     "capabilityType": "skill",
+     "name": "qsl-train-refund-calc",
+     "displayName": {
+      "zh": "火车票退票改签费核算",
+      "en": "Train Ticket Refund and Change Fee Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8cd66ea6-ef78-4324-a78f-7bad9e64d889.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 345620,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T12:08:57+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_71a4dad6cf0514fb",
+     "capabilityType": "skill",
+     "name": "qsl-dispute-deadline-calendar",
+     "displayName": {
+      "zh": "宽带与物业争议时限日历",
+      "en": "Broadband and Property Dispute Deadline Calendar"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5dfbcdff-108c-4438-97ee-b551e91878f5.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 344632,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T09:45:37+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -55,9 +335,38 @@
       ],
       "needEncrypt": true
      },
-     "status": "approved",
-     "updatedAt": "2026-12-16T07:23:43+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-16T08:14:53+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_fea531223e42807d",
+     "capabilityType": "skill",
+     "name": "qsl-fitout-deposit-deduction",
+     "displayName": {
+      "zh": "装修保证金退还扣款逐项核减",
+      "en": "Fit-out Deposit Deduction Review"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f698d6a5-c8d7-40e2-bb9b-152d3694b7df.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 344485,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T08:14:05+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -84,9 +393,9 @@
       ],
       "needEncrypt": true
      },
-     "status": "approved",
-     "updatedAt": "2026-12-16T06:54:54+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-16T08:12:43+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2012,35 +2321,35 @@
      "needCredential": false
     }
    ],
-   "total": 72,
+   "total": 83,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "54016eba-5e7f-451c-ba2f-a5c87ea12151"
+  "requestId": "4917f1d2-dee7-47e6-bb58-56ab1c25fc75"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
     {
-     "assetId": "oe_132e34da11a2452c",
+     "assetId": "oe_fd488db0ae9a5d01",
      "capabilityType": "expert",
-     "name": "qsl-vacant-fee-adjudicator",
+     "name": "qsl-flight-delay-adjudicator",
      "displayName": {
-      "zh": "空置房物业费核减裁决",
+      "zh": "航班延误与超售争议裁决",
       "en": ""
      },
      "profession": {
-      "zh": "空置房物业费核减裁决官",
-      "en": "Vacant Property Fee Reduction Adjudicator"
+      "zh": "航班延误与超售争议裁决官",
+      "en": "Flight Delay and Overbooking Dispute Adjudicator"
      },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_49d45013-322.png",
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_954e9e21-cc9.png",
      "visibleScope": "ALL",
      "currentVersion": {
-      "versionId": 317206,
+      "versionId": 321900,
       "version": "1.0.0",
-      "status": "not_started",
+      "status": "approved",
       "payMode": 1,
       "payDetail": [
        {
@@ -2050,9 +2359,339 @@
       ],
       "needEncrypt": true
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-16T08:09:44+08:00",
+     "status": "published",
+     "updatedAt": "2026-12-17T07:03:29+08:00",
      "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_4215c091c28e80a5",
+     "capabilityType": "expert",
+     "name": "qsl-usedcar-fraud-adjudicator",
+     "displayName": {
+      "zh": "二手车调表欺诈认定与赔偿裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "二手车调表欺诈认定与赔偿裁决官",
+      "en": "Used Car Fraud Compensation Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_a6b61534-5fc.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 321895,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T07:03:19+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_c9307e0ac881c8af",
+     "capabilityType": "expert",
+     "name": "qsl-ticket-refund-adjudicator",
+     "displayName": {
+      "zh": "演出票退票扣费争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "演出票退票扣费争议裁决官",
+      "en": "Show Ticket Refund Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_b49ac692-b97.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 321904,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T07:03:11+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_db1cca0d4fc2dd25",
+     "capabilityType": "expert",
+     "name": "qsl-livestream-refund-adjudicator",
+     "displayName": {
+      "zh": "直播打赏退款争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "直播打赏退款争议裁决官",
+      "en": "Minor Livestream Tipping Refund Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_a72a7ff2-05c.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 321277,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T02:54:36+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_8e1f23f7c9305715",
+     "capabilityType": "expert",
+     "name": "qsl-freight-commission-adjudicator",
+     "displayName": {
+      "zh": "网络货运平台抽成争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "网络货运平台抽成争议裁决官",
+      "en": "Freight Platform Commission Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_5ae7af8b-ec0.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 321274,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T02:54:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_a7cedb897b21f6a0",
+     "capabilityType": "expert",
+     "name": "qsl-gas-install-fee-adjudicator",
+     "displayName": {
+      "zh": "燃气安装收费逐项核减裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "燃气安装收费争议裁决官",
+      "en": "Gas Installation Fee Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_01d90d7d-9e4.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 321268,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T02:53:30+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_a3c818fe55d35159",
+     "capabilityType": "expert",
+     "name": "qsl-mobile-plan-officer",
+     "displayName": {
+      "zh": "手机套餐争议核算官",
+      "en": ""
+     },
+     "profession": {
+      "zh": "套餐超套与合约违约金核算官",
+      "en": "Mobile Plan Excess and Contract Penalty Officer"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_20b09117-9ce.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 311583,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T19:50:04+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_bf2d8dedf42f4308",
+     "capabilityType": "expert",
+     "name": "used-car-inspection-dispute-adjudicator",
+     "displayName": {
+      "zh": "二手车调表事故车损失核算",
+      "en": ""
+     },
+     "profession": {
+      "zh": "二手车调表事故车损失核算",
+      "en": "Used Car Hidden-Condition Loss Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_01d17eb2-b5c.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 320126,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T18:04:04+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_68c04679ccba4de9",
+     "capabilityType": "expert",
+     "name": "qsl-elder-support-mediator",
+     "displayName": {
+      "zh": "赡养费义务人与分摊测算",
+      "en": ""
+     },
+     "profession": {
+      "zh": "赡养费义务人与分摊测算",
+      "en": "Elder Support Obligor and Share Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_ad74cbcf-cf6.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 320161,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T18:03:59+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_c09cdb2e9129d6e8",
+     "capabilityType": "expert",
+     "name": "qsl-bank-fee-adjudicator",
+     "displayName": {
+      "zh": "银行账户收费与知情权裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "银行账户收费与知情权裁决官",
+      "en": "Bank Account Charge and Disclosure Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_7803ed26-91a.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 319047,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T15:12:03+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_8f99da25047c39ab",
+     "capabilityType": "expert",
+     "name": "qsl-car-sanbao-adjudicator",
+     "displayName": {
+      "zh": "汽车三包退换争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "汽车三包退换争议裁决官",
+      "en": "Car Sanbao Return and Replacement Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_18f801bf-997.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 318878,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:31+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2073,7 +2712,7 @@
      "currentVersion": {
       "versionId": 317198,
       "version": "1.0.0",
-      "status": "not_started",
+      "status": "approved",
       "payMode": 1,
       "payDetail": [
        {
@@ -2083,9 +2722,75 @@
       ],
       "needEncrypt": true
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-16T08:02:07+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:26+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_ede0ec1b51e795db",
+     "capabilityType": "expert",
+     "name": "qsl-utility-connection-adjudicator",
+     "displayName": {
+      "zh": "水电气暖接入收费合规裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "水电气暖接入收费合规裁决官",
+      "en": "Utility Connection Charge Compliance Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_a53afebf-f55.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 318952,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:21+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_132e34da11a2452c",
+     "capabilityType": "expert",
+     "name": "qsl-vacant-fee-adjudicator",
+     "displayName": {
+      "zh": "空置房物业费核减裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "空置房物业费核减裁决官",
+      "en": "Vacant Property Fee Reduction Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_49d45013-322.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 317206,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:13+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2106,7 +2811,7 @@
      "currentVersion": {
       "versionId": 317192,
       "version": "1.0.0",
-      "status": "not_started",
+      "status": "approved",
       "payMode": 1,
       "payDetail": [
        {
@@ -2116,9 +2821,42 @@
       ],
       "needEncrypt": true
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-16T07:55:05+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-16T14:23:09+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_f21a298f58a85d86",
+     "capabilityType": "expert",
+     "name": "qsl-broadband-equipment-deposit-adjudicator",
+     "displayName": {
+      "zh": "宽带设备押金与退还争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "宽带设备押金与退还争议裁决官",
+      "en": "Broadband Equipment Deposit Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_deee2880-149.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 317258,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-16T09:01:18+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2288,39 +3026,6 @@
      "needCredential": false
     },
     {
-     "assetId": "oe_bf2d8dedf42f4308",
-     "capabilityType": "expert",
-     "name": "used-car-inspection-dispute-adjudicator",
-     "displayName": {
-      "zh": "二手车车况披露裁决",
-      "en": ""
-     },
-     "profession": {
-      "zh": "二手车车况披露争议裁决官",
-      "en": "Used Car Condition Disclosure Dispute Adjudicator"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_0c13aecd-cf9.png",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 315045,
-      "version": "1.0.0",
-      "status": "pending",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 4900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-15T16:53:44+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
      "assetId": "oe_2b75df5a68b0f790",
      "capabilityType": "expert",
      "name": "qsl-telecom-fee-officer",
@@ -2481,39 +3186,6 @@
      },
      "status": "published",
      "updatedAt": "2026-12-14T23:11:03+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "oe_a3c818fe55d35159",
-     "capabilityType": "expert",
-     "name": "qsl-mobile-plan-officer",
-     "displayName": {
-      "zh": "手机套餐争议核算官",
-      "en": ""
-     },
-     "profession": {
-      "zh": "套餐超套与合约违约金核算官",
-      "en": "Mobile Plan Excess and Contract Penalty Officer"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_20b09117-9ce.png",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 311583,
-      "version": "1.0.0",
-      "status": "draft",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "draft",
-     "updatedAt": "2026-12-14T23:10:49+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -2981,39 +3653,6 @@
      "needCredential": false
     },
     {
-     "assetId": "oe_68c04679ccba4de9",
-     "capabilityType": "expert",
-     "name": "qsl-elder-support-mediator",
-     "displayName": {
-      "zh": "赡养费分摊与义务人裁决官",
-      "en": ""
-     },
-     "profession": {
-      "zh": "赡养义务人与分摊裁决官",
-      "en": "Elder Support Obligor and Share Adjudicator"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_d18cbd26-c24.png",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 291047,
-      "version": "1.0.0",
-      "status": "pending",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-10T17:39:34+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
      "assetId": "oe_6029a7b9fd796f78",
      "capabilityType": "expert",
      "name": "divorce-agreement-arbiter",
@@ -3344,11 +3983,11 @@
      "needCredential": false
     }
    ],
-   "total": 40,
+   "total": 50,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "fd0b436b-954d-46d8-bad1-442fad40b184"
+  "requestId": "423a99aa-a22e-4c3d-9166-db8047ca5e80"
  }
 }

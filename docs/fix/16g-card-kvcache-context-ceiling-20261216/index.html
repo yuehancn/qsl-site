@@ -130,14 +130,14 @@ llama-cli -m model.gguf -ngl 99 --n-cpu-moe 12 -p hi -n 1
 <h3>免责</h3>
 <p>余额 3.5–4.2 GiB 是报错字节反推的区间（估），不是峰值采样量到的值。每 token 缓存两个口径并列、差 6.4 倍，机理未查清。速度只测了 IQ4_XS 一档，只测吞吐、未测准确性。</p>
 <div class="caveat"><strong>失效边界</strong><br>余额 3.5–4.2 GiB 是报错字节反推的区间（估），不是峰值采样量到的值。每 token 缓存给两个口径并列、差 6.4 倍，机理未查清，任何单口径的「能开 128K」都不要采信。速度只测了 IQ4_XS 一档，只测吞吐、未测准确性。</div>
-<div class="pager"><a href="/fix/cpu-upgrade-read-vs-generate-split-20261215/">← 同一张 16G 卡换 CPU：读题快 40%，吐字只快 14%</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/cpu-upgrade-read-vs-generate-split-20261215/">← 同一张 16G 卡换 CPU：读题快 40%，吐字只快 14%</a><a href="/fix/model-upgrade-four-gates-1214-20261217/" style="text-align:right">四台 Spark 换模型版本，先过四关再谈快慢 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-16 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-17 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

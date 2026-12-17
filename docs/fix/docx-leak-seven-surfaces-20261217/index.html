@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>发报价单之前，先扫 7 类泄露面：0 分 / 100 分 · 丘山录实测库</title>
+<meta name="description" content="一份改过价的 `报价单_待发.docx` 跑 Office文档外发前的泄露自查，**0 分，结论「不要外发」，7 条问题**：修订痕迹未接受（-30）、占位符未替换（-22）、批注未删除（-18）、内嵌了原文件（-12）、隐藏文字（-10）、存在外部链接（-10）、文档属性泄露（-8）…">
+<link rel="canonical" href="https://88918888.xyz/fix/docx-leak-seven-surfaces-20261217/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"发报价单之前，先扫 7 类泄露面：0 分 / 100 分","datePublished":"2026-12-17","description":"一份改过价的 `报价单_待发.docx` 跑 Office文档外发前的泄露自查，**0 分，结论「不要外发」，7 条问题**：修订痕迹未接受（-30）、占位符未替换（-22）、批注未删除（-18）、内嵌了原文件（-12）、隐藏文字（-10）、存在外部链接（-10）、文档属性泄露（-8），扣分合计 -110 按 100 封顶。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>发报价单之前，先扫 7 类泄露面：0 分 / 100 分</h1>
+<div class="meta"><span>工程习惯 · 2 份 docx / 7 条判据 / 3 次计时</span><span><span class="lv lv-none">未标注</span></span><span>整理于 2026-12-17</span>
+<span>有效期 180d</span></div>
+<p class="lede">一份改过价的 `报价单_待发.docx` 跑 Office文档外发前的泄露自查，**0 分，结论「不要外发」，7 条问题**：修订痕迹未接受（-30）、占位符未替换（-22）、批注未删除（-18）、内嵌了原文件（-12）、隐藏文字（-10）、存在外部链接（-10）、文档属性泄露（-8），扣分合计 -110 按 100 封顶。同一目录里干净对照 `合同终稿_干净.docx` 是 **100 分「可以发」** —— 一脏一净，它真的分得开。**最要命的一条是修订**：改价时开了修订模式没点「接受所有修订」，对方打开点「显示标记」就能看到原价。**这些没有一样会显示在打印稿上，但它们全在 docx 包里**（解压看 XML 就看得到）。扫描耗时三次 536 / 512 / 549 ms，中位 **536 ms**；工具自带 45 项自检全过。</p>
+<span class="tag">AI办公</span><span class="tag">文档外发</span><span class="tag">泄露自查</span><span class="tag">docx</span><span class="tag">办公自动化</span><span class="tag">交付前校验</span>
+<h2>这条适用于</h2><ul><li>手上有要外发的 docx（或整个目录），准备发之前跑</li><li>知道「0 分 &gt; 100 分」是按泄露面分档的分数，不是质量分</li><li>愿意自己判断哪条修订该留、这份文件能不能发</li></ul>
+<h2>版本指纹</h2><p><code>2026-12-17 | doc_audit.py | 七类泄露面 | 0/100 与 100/100 | 536 ms 中位</code></p>
+<h2>具体做法</h2>
+<h3>一句话</h3>
+<p><strong></strong> 对方拿到文件，解压、翻一眼 XML，或直接在 Word 里点「显示标记」，全都看得见。</p>
+<div class="tw"><div class="tw"><table><tr><th>判据</th><th>档位</th><th>为什么必须抓</th></tr><tr><td>修订痕迹未接受</td><td>阻断</td><td>对方打开就能看到改动前后的两个价</td></tr><tr><td>占位符未替换</td><td>阻断</td><td>`[待填写]`、`TODO` 留在正文里，客户一眼看到</td></tr><tr><td>批注未删除</td><td>待确认</td><td>批注里常写着「这里要不要问下法务」</td></tr><tr><td>内嵌了原文件</td><td>待确认</td><td>对方能把嵌进去的原件抠出来</td></tr><tr><td>隐藏文字</td><td>待确认</td><td>打印看不见，文件里是明文</td></tr><tr><td>存在外部链接</td><td>待确认</td><td>链接暴露你的局域网路径和内部地址</td></tr><tr><td>文档属性泄露</td><td>提示</td><td>作者、最后保存者、公司名</td></tr></table></div></div>
+<h3>脏的文件：0 分，7 条</h3>
+<p>工具自带 45 项自检：<code></code>。然后拿 <code></code> 跑：</p>
+<pre><code>```
+  评分：0 / 100　　结论：不要外发</code></pre>
+<pre><code>1) [阻断] 修订痕迹未接受（-30）
+     插入修订 1 处、删除修订 1 处（未接受/拒绝）
+     位置：word/document.xml
+  2) [阻断] 占位符未替换（-22）
+     第 1 段 [待填写]；第 2 段 【待确认】；第 3 段 TODO
+```</code></pre>
+<p>七条扣分 <strong></strong>，合计 -110，按 100 封顶为 0。</p>
+<p>第 4 条值得单独说：「内嵌对象 1 个（<code></code>）—— 对方可从文件里把原件抠出来」。<strong></strong></p>
+<h3>干净的文件：100 分，可以发</h3>
+<p>``<code></code>``</p>
+<p><strong></strong></p>
+<h3>计时：中位 536 毫秒</h3>
+<div class="tw"><div class="tw"><table><tr><th>次</th><th>耗时</th></tr><tr><td class="num">1</td><td>536 ms</td></tr><tr><td class="num">2</td><td>512 ms</td></tr><tr><td class="num">3</td><td>549 ms</td></tr><tr><td>中位</td><td>**536 ms**</td></tr></table></div></div>
+<p>以前手工翻「审阅 → 显示标记」那 7 处大概要 3 分钟——省下来的不是翻的时间，是<strong></strong>（批注、修订、隐藏文字是三个不同的地方，还有内嵌对象和文档属性）。</p>
+<h3>三个坑</h3>
+<p><strong></strong> 改价用的是修订模式，改完以为「接受」过了，报告里那句「插入修订 1 处、删除修订 1 处（未接受/拒绝）」说明<strong></strong>。</p>
+<pre><code>坑二：文档属性会带出你没注意的人名和公司名。 报告第 7 条：`作者=张三、最后保存者=李四、标题=内部版、单位=某某科技有限公司、主管=王五`。这些字段在「文件 → 信息」里，不在正文里。</code></pre>
+<p><strong></strong> <code></code> 这一行既是链接，也是本机目录结构。</p>
+<h3>AI 干不了的部分</h3>
+<p><strong></strong> 把 docx 拆开，按七类泄露面报到文件名和 XML 节点，一次全扫出来，0.5 秒。</p>
+<p><strong></strong> 它只能告诉你「有插入修订 1 处」，判断不了这个改动是不是客户该看到的那一版。<strong></strong></p>
+<p><strong></strong> 报价单里数字算没算对、条款是不是漏了——它不检查。</p>
+<p><strong></strong>「0 分」不是「不能发」，是「有七处你要自己看一眼」。</p>
+<p><strong></strong>：不解决内容质量问题；不联网（外链在对方那儿能不能打开它查不了）；不替你做「能不能发」的决定。</p>
+<h3>入口</h3>
+<p><strong></strong>（免费），指向一份 docx 或整个目录：</p>
+<pre><code>```bash
+python doc_audit.py ./office_demo --recursive --quiet
+```</code></pre>
+<div class="caveat"><strong>失效边界</strong><br>- 样本是本机造的 demo（1848 B 的脏文件 + 638 B 的干净对照），不是真实客户文件；真实文件的命中要看你自己的那份。<br>- 计时是含进程启动的三次读数（536/512/549 ms），非秒表读数。<br>- 「省 3 分钟」是作者手工翻 7 处的估计，不是计时实测。<br>- 该工具不检查内容质量、不联网验证外链、不做最终「能不能发」的判断。<br>- 不构成任何收益承诺。</div>
+<div class="pager"><a href="/fix/ai-number-table-audit-three-layers-20261216/">← 让 AI 核一张数字表之前，先定「出处 / 口径 / 可复算」三层判据</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-17 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
