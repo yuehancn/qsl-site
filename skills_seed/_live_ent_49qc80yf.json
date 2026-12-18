@@ -4,6 +4,441 @@
   "data": {
    "items": [
     {
+     "assetId": "os_151ecec26539f567",
+     "capabilityType": "skill",
+     "name": "qsl-estate-share-calc",
+     "displayName": {
+      "zh": "法定继承份额与代位继承测算",
+      "en": "Statutory Inheritance Share and Subrogation Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a6e8df8b-6d8d-4782-b0fc-7083cbe0f510.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 355529,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-18T08:06:26+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_286f6ff519a41f74",
+     "capabilityType": "skill",
+     "name": "qsl-bride-price-return",
+     "displayName": {
+      "zh": "婚约彩礼返还比例测算",
+      "en": "Betrothal Gift Return Share Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/00477273-5b41-43dc-8541-a875415cf638.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 355534,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-18T08:06:20+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_52240fe6b28de5b2",
+     "capabilityType": "skill",
+     "name": "qsl-cremation-fee-share",
+     "displayName": {
+      "zh": "丧葬费用兄弟姐妹分担测算",
+      "en": "Funeral Expense Sharing Calculator for Siblings"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9440f516-01b2-4b7c-94a4-911b736d9a15.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 355523,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-18T07:33:45+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_cceb4e7094c953a1",
+     "capabilityType": "skill",
+     "name": "qsl-dibao-calc",
+     "displayName": {
+      "zh": "低保差额救助金测算",
+      "en": "Minimum Living Allowance Gap Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/064204e4-05fc-4a0c-b10e-fddee88bca11.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 353096,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T18:18:23+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_9e83db3a805f9cdb",
+     "capabilityType": "skill",
+     "name": "qsl-unemployment-benefit",
+     "displayName": {
+      "zh": "失业保险金领取期限与金额测算",
+      "en": "Unemployment Insurance Duration and Amount Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a94b5368-6510-417c-88e9-6b33d8152ee8.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 351825,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:50:31+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_06325e33e03e7865",
+     "capabilityType": "skill",
+     "name": "qsl-sick-leave-pay",
+     "displayName": {
+      "zh": "病假工资与医疗期测算",
+      "en": "Sick Leave Period and Sick Pay Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b7311c8a-eb26-40f0-917d-28a006629b04.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 351752,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:50:25+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_310ced1156fd46d9",
+     "capabilityType": "skill",
+     "name": "qsl-minimum-wage-gap",
+     "displayName": {
+      "zh": "最低工资标准与工资差额测算",
+      "en": "Minimum Wage Gap and Compensation Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/7ef8da7d-20a3-4110-9d31-aaa56f0f032d.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 352142,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:50:20+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_beb65e080f14c222",
+     "capabilityType": "skill",
+     "name": "qsl-housing-fund-withdrawal",
+     "displayName": {
+      "zh": "公积金提取资格与可提额度测算",
+      "en": "Housing Provident Fund Withdrawal and Amount Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/4dd17b07-db69-402c-8815-6a0024d83d42.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 351972,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:50:15+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0bd9a88b68618159",
+     "capabilityType": "skill",
+     "name": "qsl-consumer-compensation-calc",
+     "displayName": {
+      "zh": "消费欺诈与食品十倍赔偿测算",
+      "en": "Consumer Fraud and Food 10x Compensation Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/eef6db41-4d67-4abf-a7be-803433651d65.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 352506,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:50:11+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_e11c1c55add8c08e",
+     "capabilityType": "skill",
+     "name": "qsl-annual-leave-pay",
+     "displayName": {
+      "zh": "未休年休假工资报酬测算",
+      "en": "Unused Annual Leave Pay Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5a21f9b5-05ff-4060-9817-1d970018a766.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 352332,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:50:04+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_71f3aea36ccac4ea",
+     "capabilityType": "skill",
+     "name": "qsl-maternity-allowance",
+     "displayName": {
+      "zh": "生育津贴与产假待遇测算",
+      "en": "Maternity Leave Benefit and Wage Top-Up Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/1da0cabe-f2cd-43b4-af4e-1eed7050315d.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 352869,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:49:59+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_5c090dce867ec38e",
+     "capabilityType": "skill",
+     "name": "qsl-high-temp-allowance",
+     "displayName": {
+      "zh": "高温津贴与高温作业停工测算",
+      "en": "High-Temperature Allowance and Work-Stop Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e2e13398-f29d-4ab2-9c6d-474cb64a6215.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 352670,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T16:13:37+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0da867636c20dba4",
+     "capabilityType": "skill",
+     "name": "qsl-courier-delay-claim",
+     "displayName": {
+      "zh": "快递延误彻底延误赔偿测算",
+      "en": "Courier Delay and Total-Delay Compensation Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/944d0aa2-9847-468a-ab14-20caa718294a.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 351340,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T12:46:59+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_aef6a38d49ed1614",
+     "capabilityType": "skill",
+     "name": "qsl-house-area-settlement",
+     "displayName": {
+      "zh": "商品房面积误差退补测算",
+      "en": "Commodity House Area Error Settlement Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8f5baee2-75a9-44e3-b165-78c8022cf890.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 350898,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T11:37:07+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_afcc0607fdf5ee33",
+     "capabilityType": "skill",
+     "name": "qsl-heating-refund-calc",
+     "displayName": {
+      "zh": "停暖与低温退费测算",
+      "en": "Heating Outage and Low-Temperature Refund Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/22156cf5-9a38-4512-93e3-e98f86ee46ff.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 350662,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-17T11:36:19+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_267caf1f921385cd",
      "capabilityType": "skill",
      "name": "qsl-flight-delay-compensation",
@@ -28,7 +463,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-17T07:02:53+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -57,7 +492,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-17T07:02:43+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -86,7 +521,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-17T07:02:37+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2321,17 +2756,50 @@
      "needCredential": false
     }
    ],
-   "total": 83,
+   "total": 98,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "4917f1d2-dee7-47e6-bb58-56ab1c25fc75"
+  "requestId": "a89590c5-455e-49bf-aae3-6d51fba83003"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_b334acddc1fc650f",
+     "capabilityType": "expert",
+     "name": "qsl-funeral-share-adjudicator",
+     "displayName": {
+      "zh": "丧葬费用分担争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "丧葬费用分担争议裁决官",
+      "en": "Funeral Expense Sharing Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_d881ba63-f03.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 326958,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 4900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2026-12-18T08:06:48+08:00",
+     "submitCountToday": 1,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_fd488db0ae9a5d01",
      "capabilityType": "expert",
@@ -2361,7 +2829,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-17T07:03:29+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2394,7 +2862,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-17T07:03:19+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2427,7 +2895,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-17T07:03:11+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -3983,11 +4451,11 @@
      "needCredential": false
     }
    ],
-   "total": 50,
+   "total": 51,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "423a99aa-a22e-4c3d-9166-db8047ca5e80"
+  "requestId": "10f0e782-ad70-4a4b-906a-d99c01e0c0ff"
  }
 }
