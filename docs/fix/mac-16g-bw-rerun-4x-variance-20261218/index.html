@@ -120,14 +120,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p>``<code></code>``</p>
 <p>看 <code></code>（中位毫秒数），不是 <code></code>。<code></code> 是换算出来的，<code></code> 是直接量出来的。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 4 次不算多：只说「4 次之间差 18 倍」，不是统计量；要下「方差多大」得几十次。<br>- 根因未定位：swap / 后台 / 开机时长都对不上，不猜。<br>- 11-21 的 76.5 是否也是运气好的抽次，无法回答（那天只跑了一次）。<br>- 跨机推广不成立：这是 M6 这一台的事，没在别的机器上复现。<br>- 只测了带宽（驻留张量求和），没测真实模型推理。<br>- 不构成任何收益承诺。</div>
-<div class="pager"><a href="/fix/model-upgrade-four-gates-1214-20261217/">← 四台 Spark 换模型版本，先过四关再谈快慢</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/model-upgrade-four-gates-1214-20261217/">← 四台 Spark 换模型版本，先过四关再谈快慢</a><a href="/fix/tmpfs-vs-realdisk-dd-20261219/" style="text-align:right">dd 写 /tmp 跑出 6.2 GB/s：那是内存，真盘只有 1.4 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-18 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-19 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
