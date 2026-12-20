@@ -4,6 +4,35 @@
   "data": {
    "items": [
     {
+     "assetId": "os_ce6623cf16a5eeab",
+     "capabilityType": "skill",
+     "name": "qsl-copyright-reapply-window",
+     "displayName": {
+      "zh": "软著补正失权与重新登记窗口",
+      "en": "Software Copyright Correction & Re-filing Window"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/7f6a0d6d-eeb4-49a1-a782-190402818d97.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 361069,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T16:00:08+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_0880df978b0ece46",
      "capabilityType": "skill",
      "name": "qsl-overtime-pay-calc",
@@ -28,7 +57,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T00:57:37+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2833,43 +2862,14 @@
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
-    },
-    {
-     "assetId": "os_b78f6a4eb14db8d9",
-     "capabilityType": "skill",
-     "name": "qsl-prepaid-card-audit",
-     "displayName": {
-      "zh": "预付卡合规体检",
-      "en": "Prepaid Card Compliance Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/263ad923-13fa-40ce-9050-5ec6c0f92741.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 247603,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-12-02T06:11:14+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
     }
    ],
-   "total": 132,
+   "total": 133,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "aaa93622-61ef-4fa2-84b4-7daf363a9d5d"
+  "requestId": "042b6415-aaa6-419a-b728-3535d117354f"
  },
  "expert": {
   "code": 0,
@@ -2904,7 +2904,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T07:16:46+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2937,7 +2937,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T07:16:40+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2970,7 +2970,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T07:16:35+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -5412,6 +5412,6 @@
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "ba02bd45-701c-4d02-a34c-f36352e29d95"
+  "requestId": "a81217c9-54c9-475f-8b3f-23b5ed3840dc"
  }
 }

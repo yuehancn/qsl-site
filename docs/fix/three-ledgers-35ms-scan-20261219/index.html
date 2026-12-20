@@ -133,14 +133,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h3>入口</h3>
 <p>本地大模型部署运维（<code></code>），免费。它不替你记台账，它的活是「先量再判」：<br>- <strong></strong>：你要的是「自动把台账补全」——它不会替你补，缺失字段得回原始记录确认；你手上只有一个 CSV，三本台账的交叉校验根本没意义；你想让它帮你判断「这 119 条里哪几条是付费」，它判不了，只能告诉哪几行缺。</p>
 <div class="caveat"><strong>失效边界</strong><br>- 三本台账是 2026-12-18 磁盘实测读数（维度 51 行 / 发布 141 节 / 形态 196 条），之后新增的条目不在内。<br>- 「手翻 5 分钟」是以前的估计值，未掐表；只有脚本那栏是掐的（三次取中位 34.95 毫秒）。<br>- 「119 条」= 形态映射台账里同时没有「付费」与「是否付费」两个键的条目数，来自 ledger_check.json。<br>- 条目数两边口径不同（草稿 52 vs 形态 196）不硬对，差在视频号子条。<br>- 本机读文件计时受磁盘缓存影响，第三次会偏快，取中位而非最快一次。<br>- 不构成任何收益承诺。</div>
-<div class="pager"><a href="/fix/pdf-hires-dpi-autopick-20261218/">← A4 转图卡 1 MB：自动选到 600 DPI，821 KB</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/pdf-hires-dpi-autopick-20261218/">← A4 转图卡 1 MB：自动选到 600 DPI，821 KB</a><a href="/fix/three-ledgers-date-crosscheck-22ms-20261220/" style="text-align:right">三本台账按日期对一遍：52 个日期只对上 7 天，22.8 毫秒查完 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-19 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-20 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

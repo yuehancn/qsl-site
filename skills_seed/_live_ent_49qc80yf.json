@@ -4,6 +4,175 @@
   "data": {
    "items": [
     {
+     "assetId": "os_f87bcc3611b4bbaf",
+     "capabilityType": "skill",
+     "name": "qsl-pet-boarding-fee-calc",
+     "displayName": {
+      "zh": "宠物寄养与看护费用核定",
+      "en": "Pet Boarding & Care Fee Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/24ada896-2b6a-4f44-9fef-5f1f8c3788ff.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 363351,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-20T07:08:11+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_93d15bfef8aa72a5",
+     "capabilityType": "skill",
+     "name": "qsl-medical-waiting-calc",
+     "displayName": {
+      "zh": "医保断缴补缴等待期测算",
+      "en": "Medical Insurance Waiting-Period Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a8117f72-10db-44cd-a8cb-83b033b87f52.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 363335,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-20T07:08:03+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_239df6273bf87372",
+     "capabilityType": "skill",
+     "name": "qsl-ebike-battery-sanhbao",
+     "displayName": {
+      "zh": "电动车电池衰减与三包换新核定",
+      "en": "E-Bike Battery Capacity Decay and Sanbao Replacement Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9e3b72a4-8878-4f46-98ac-b0c3da2aecdb.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 343108,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-20T07:07:58+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_208cc18c3c834621",
+     "capabilityType": "skill",
+     "name": "qsl-trademark-renew-calc",
+     "displayName": {
+      "zh": "商标续展宽展与失效重算",
+      "en": "Trademark Renewal & Grace Fee Calculator"
+     },
+     "coverUrl": "letter:auto",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 363120,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T18:28:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_78c60db82909c3f0",
+     "capabilityType": "skill",
+     "name": "qsl-ip-renewal-calendar",
+     "displayName": {
+      "zh": "商标续展与专利年费时限日历",
+      "en": "Trademark Renewal & Patent Annuity Deadline Calendar"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c37bedda-df3e-4e8e-8c8b-8ec15fc8a3f0.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 362625,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T17:03:25+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_79998188017fa024",
+     "capabilityType": "skill",
+     "name": "qsl-exam-validity-clock",
+     "displayName": {
+      "zh": "考证报名与成绩有效期管理",
+      "en": "Exam Registration & Score Validity Clock"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c4a7a3d5-21b7-48f6-b129-3beeb62bc4be.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 361706,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T13:54:28+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_dc10dc3f18a19d30",
      "capabilityType": "skill",
      "name": "qsl-litigation-deadline-calendar",
@@ -16,14 +185,43 @@
      "currentVersion": {
       "versionId": 360696,
       "version": "1.0.0",
-      "status": "pending",
+      "status": "approved",
       "payMode": 0,
       "payDetail": null,
       "needEncrypt": false
      },
-     "status": "under_review",
-     "updatedAt": "2026-12-19T02:51:55+08:00",
-     "submitCountToday": 1,
+     "status": "published",
+     "updatedAt": "2026-12-19T11:59:27+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_30f4706913c57d5c",
+     "capabilityType": "skill",
+     "name": "qsl-patent-annuity-late-calc",
+     "displayName": {
+      "zh": "专利年费滞纳金与恢复期重算",
+      "en": "Patent Annuity Late-Payment & Recovery Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ba570e5b-c1ef-4225-8c56-74ff553b68cd.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 361406,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T11:59:23+08:00",
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -1269,35 +1467,6 @@
      },
      "status": "published",
      "updatedAt": "2026-12-15T20:20:10+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_239df6273bf87372",
-     "capabilityType": "skill",
-     "name": "qsl-ebike-battery-sanhbao",
-     "displayName": {
-      "zh": "电动车电池衰减与三包换新核定",
-      "en": "E-Bike Battery Capacity Decay and Sanbao Replacement Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9e3b72a4-8878-4f46-98ac-b0c3da2aecdb.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 343108,
-      "version": "1.0.0",
-      "status": "pending",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 1900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "under_review",
-     "updatedAt": "2026-12-15T19:51:54+08:00",
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
@@ -2643,188 +2812,118 @@
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
-    },
-    {
-     "assetId": "os_227fe37dc37f283f",
-     "capabilityType": "skill",
-     "name": "qsl-rd-superdeduct-calc",
-     "displayName": {
-      "zh": "研发费用加计扣除测算",
-      "en": "R&D Super-Deduction Calculator"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d4f997d3-122a-4a64-b7b6-2a969453de5d.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 282355,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 4900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-12-06T13:01:08+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_ff940e11dbba6573",
-     "capabilityType": "skill",
-     "name": "qsl-expat-allowance-choice",
-     "displayName": {
-      "zh": "外籍津补贴免税与扣除择一",
-      "en": "Expat Allowance Exemption vs Special Deductions"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/197e9038-051d-496e-9c91-adfc3490778f.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 281456,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-12-06T09:36:05+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_5ce777ac00efaedd",
-     "capabilityType": "skill",
-     "name": "qsl-shareholder-loan-tax",
-     "displayName": {
-      "zh": "股东借款视同分红个税测算",
-      "en": "Shareholder Loan Deemed Dividend Tax"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/62a6c60f-3899-4ac4-93b4-15fccae7b4f9.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 281272,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 4900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-12-06T07:53:04+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_e55389badbecfb6a",
-     "capabilityType": "skill",
-     "name": "qsl-retention-money-return",
-     "displayName": {
-      "zh": "QSL质保金返还期测算",
-      "en": "Retention Money Return and Overdue Penalty Calculator"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/01c11769-64e3-443e-a089-56630f41c9f7.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 279623,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-12-06T06:14:20+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_55d42b50ace6ddaa",
-     "capabilityType": "skill",
-     "name": "qsl-maternity-allowance-gap",
-     "displayName": {
-      "zh": "产假津贴差额与补足测算",
-      "en": "Maternity Allowance Gap Calculator"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b7681339-25e1-4224-9445-56e8c7af4ae1.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 279098,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-12-06T06:14:04+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
-     "assetId": "os_8da7ba854a48e857",
-     "capabilityType": "skill",
-     "name": "qsl-penalty-timebar-check",
-     "displayName": {
-      "zh": "行政处罚追责时效自查",
-      "en": "Administrative Penalty Time-Bar Check"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/575ff035-4ec6-4127-a273-dae60884e4da.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 271232,
-      "version": "1.0.1",
-      "status": "approved",
-      "payMode": 0,
-      "payDetail": null,
-      "needEncrypt": false
-     },
-     "status": "published",
-     "updatedAt": "2026-12-05T05:43:20+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
     }
    ],
-   "total": 111,
+   "total": 117,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "9050a524-20c3-4421-96eb-152ddc21d7ec"
+  "requestId": "af8a222f-2653-4d30-a6c6-c25139f33181"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_63486dc80cd192b3",
+     "capabilityType": "expert",
+     "name": "qsl-patent-annuity-adjudicator",
+     "displayName": {
+      "zh": "专利年费与滞纳金争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "专利年费与滞纳金争议裁决师",
+      "en": "Patent Annuity & Surcharge Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_09cf7e53-076.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 333181,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T17:03:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_88873d3f3e3da3f5",
+     "capabilityType": "expert",
+     "name": "qsl-exam-validity-adjudicator",
+     "displayName": {
+      "zh": "考证报名被拒与成绩争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "考证报名被拒与成绩争议裁决师",
+      "en": "Exam Registration & Score Validity Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_7b845f83-f43.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 333239,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T15:58:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_51201bc20af9ee4d",
+     "capabilityType": "expert",
+     "name": "qsl-copyright-reapply-adjudicator",
+     "displayName": {
+      "zh": "软著补正失权与重新登记争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "软著补正失权与重新登记争议裁决师",
+      "en": "Software Copyright Correction & Withdrawal Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_ed54025e-09f.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 332919,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-19T15:57:46+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_9fcfe8eab6c96091",
      "capabilityType": "expert",
@@ -2854,7 +2953,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T07:16:21+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2887,7 +2986,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T07:16:13+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -2920,7 +3019,7 @@
      },
      "status": "published",
      "updatedAt": "2026-12-19T07:16:07+08:00",
-     "submitCountToday": 1,
+     "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
     },
@@ -4773,11 +4872,11 @@
      "needCredential": false
     }
    ],
-   "total": 59,
+   "total": 62,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "7ab6f1fa-2e62-4e38-b2e5-2a5229566283"
+  "requestId": "b4b2ab86-4de2-4c0e-afeb-3e907d2def47"
  }
 }

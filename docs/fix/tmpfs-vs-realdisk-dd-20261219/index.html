@@ -143,14 +143,14 @@ rm -f /var/tmp/t /tmp/t
 - `/dev/shm` 与 `/tmp` 同是 tmpfs：不是独立变量，不能当两个数据点。
 - NAS 只测了 bs=1M 3 次：没做块大小扫描，代表有限。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>- 样本是一台外部 Ubuntu 机器（Ubuntu 26.04.1 / 24 核 / 91G 内存），换了机器 <code></code> 的挂载类型可能不同。<br>- 只测了根分区所在的 <code></code>；另两块未挂载 NVMe 没测（无 sudo，不能做块设备级）。<br>- 没装 fio，iodepth 队列深度曲线缺失。<br>- NAS 那栏只测 bs=1M 3 次，受 cifs 影响，代表性有限。<br>- 「13.6 倍」= 内存盘读 19 GB/s ÷ 真盘读 1.4 GB/s，是中位数之比，不是单次读数之比。<br>- 0.55 元/天 是按 1000 元 / 5 年摊的假设价，不是报价。<br>- 不构成任何收益承诺。</div>
-<div class="pager"><a href="/fix/mac-16g-bw-rerun-4x-variance-20261218/">← 同一台 Mac mini 跑 4 次，11 GiB 那档从 0.7 到 13.1 GB/s</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/mac-16g-bw-rerun-4x-variance-20261218/">← 同一台 Mac mini 跑 4 次，11 GiB 那档从 0.7 到 13.1 GB/s</a><a href="/fix/cpu-llama-thread-scan-t8-beats-t28-20261220/" style="text-align:right">14 核开 28 线程吐字反慢 13.7%：llama-bench 六档线程扫描，-t 不是越大越好 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-19 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-20 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
