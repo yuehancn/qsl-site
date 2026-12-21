@@ -2870,7 +2870,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "042b6415-aaa6-419a-b728-3535d117354f"
+   "requestId": "40e4067b-32d2-47dc-b66b-c1d5cae1dc9f"
   },
   "expert": {
    "code": 0,
@@ -5413,7 +5413,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "a81217c9-54c9-475f-8b3f-23b5ed3840dc"
+   "requestId": "70a299c5-ea61-4ec3-80ba-d55373b73f48"
   }
  },
  "ent_49qc80yf": {
@@ -8237,7 +8237,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "af8a222f-2653-4d30-a6c6-c25139f33181"
+   "requestId": "a4dfab21-4977-47bb-9b16-10c7808716f8"
   },
   "expert": {
    "code": 0,
@@ -10295,7 +10295,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "b4b2ab86-4de2-4c0e-afeb-3e907d2def47"
+   "requestId": "723ce12b-f7e9-4c93-b3a2-7b7463d30fad"
   }
  },
  "psn_ezgkqx68": {
@@ -10303,6 +10303,35 @@
    "code": 0,
    "data": {
     "items": [
+     {
+      "assetId": "os_be3d8332eca6aa71",
+      "capabilityType": "skill",
+      "name": "git-hygiene-audit",
+      "displayName": {
+       "zh": "Git仓库体检-提交前",
+       "en": "Git Repo Hygiene Audit"
+      },
+      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/459c7176-a536-4963-8e1c-191b1a362dd1.jpg",
+      "visibleScope": "ALL",
+      "currentVersion": {
+       "versionId": 87881,
+       "version": "1.0.0",
+       "status": "approved",
+       "payMode": 1,
+       "payDetail": [
+        {
+         "price": 2900,
+         "duration_days": 0
+        }
+       ],
+       "needEncrypt": true
+      },
+      "status": "published",
+      "updatedAt": "2026-12-20T17:43:39+08:00",
+      "submitCountToday": 0,
+      "nextSubmitAt": null,
+      "needCredential": false
+     },
      {
       "assetId": "os_a7e8ed6b54b90449",
       "capabilityType": "skill",
@@ -10782,35 +10811,6 @@
       "needCredential": false
      },
      {
-      "assetId": "os_be3d8332eca6aa71",
-      "capabilityType": "skill",
-      "name": "git-hygiene-audit",
-      "displayName": {
-       "zh": "Git仓库体检-提交前",
-       "en": "Git Repo Hygiene Audit"
-      },
-      "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/459c7176-a536-4963-8e1c-191b1a362dd1.jpg",
-      "visibleScope": "ALL",
-      "currentVersion": {
-       "versionId": 87881,
-       "version": "1.0.0",
-       "status": "approved",
-       "payMode": 1,
-       "payDetail": [
-        {
-         "price": 2900,
-         "duration_days": 0
-        }
-       ],
-       "needEncrypt": true
-      },
-      "status": "published",
-      "updatedAt": "2026-11-08T09:57:46+08:00",
-      "submitCountToday": 0,
-      "nextSubmitAt": null,
-      "needCredential": false
-     },
-     {
       "assetId": "os_53ae782536b85700",
       "capabilityType": "skill",
       "name": "md-knowledge-base-audit",
@@ -10888,7 +10888,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "54a91131-29e2-4b7a-b18b-fb870c6ca5bd"
+   "requestId": "fd1a524c-87bd-4d60-82fb-d9cf2d7e9fc5"
   },
   "expert": {
    "code": 0,
@@ -11281,7 +11281,7 @@
     "pageSize": 100
    },
    "msg": "OK",
-   "requestId": "b411afdb-942c-4915-a477-7a58e4663509"
+   "requestId": "d3ce382e-3edd-4ed4-a06d-d50dea91683a"
   }
  }
 }

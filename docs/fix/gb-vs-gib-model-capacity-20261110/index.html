@@ -107,14 +107,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p>【典型误判】某盘 1463.0 GiB 可用，看到模型标「1.5TB」，算成「还差 37GB，清一下就够」。实际 1454.13 与 1463.0 只差 8.87 GiB 余量，装下去系统还要留 10% 空闲，必爆。</p>
 <p>【加盘 vs 放 NAS 的成本结构】<br>· 加 4TB NVMe：系统内 3725.3 GiB，减 1454.13 剩 2271.2 GiB。一次性约一千五。<br>· 放 NAS：空间 11179.87 GiB 够，但千兆 SMB 顺序读 99.96 MB/s，1454.13 GiB 读一遍 4.34 小时 —— 每次加载都付一次。一个模型一个月重启 1 次，一年 50 小时以上。<br>结论：能用本地盘就不用 NAS，能加盘就别省那一千五。</p>
 <div class="caveat"><strong>失效边界</strong><br>GB→GiB 统一按 ÷1.0737 换算，未区分厂商实际标称差异（不同品牌 2TB 盘在系统内可能是 1862 或 1863 GiB）。NAS 4.34 小时按 99.96 MB/s 线性折算，未计网络波动与 SMB 开销，实际更长。「系统需留 10% 空闲」是经验值，非硬性规范。四个仓库体积取自平台 API 逐文件相加，若仓库后续增删文件需重取。未实测「装完只剩 8.87 GiB 时系统具体表现」，是按经验推断。</div>
-<div class="pager"><a href="/fix/bandwidth-before-toks-ceiling-20261102/">← 算 tok/s 上限之前先量带宽：标称 273 GB/s 的机器，四台实测只到 233.6</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/bandwidth-before-toks-ceiling-20261102/">← 算 tok/s 上限之前先量带宽：标称 273 GB/s 的机器，四台实测只到 233.6</a><a href="/fix/arm-llama-glibc-2-36-blocks-official-b13489-1221/" style="text-align:right">4 核 ARM 装 llama.cpp 差 glibc 2.36，20 核能跑 99.3 tok/s →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-20 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-21 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

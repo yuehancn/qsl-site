@@ -4,6 +4,35 @@
   "data": {
    "items": [
     {
+     "assetId": "os_be3d8332eca6aa71",
+     "capabilityType": "skill",
+     "name": "git-hygiene-audit",
+     "displayName": {
+      "zh": "Git仓库体检-提交前",
+      "en": "Git Repo Hygiene Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/459c7176-a536-4963-8e1c-191b1a362dd1.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 87881,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-20T17:43:39+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_a7e8ed6b54b90449",
      "capabilityType": "skill",
      "name": "qsl-pet-injury-claim",
@@ -482,35 +511,6 @@
      "needCredential": false
     },
     {
-     "assetId": "os_be3d8332eca6aa71",
-     "capabilityType": "skill",
-     "name": "git-hygiene-audit",
-     "displayName": {
-      "zh": "Git仓库体检-提交前",
-      "en": "Git Repo Hygiene Audit"
-     },
-     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/459c7176-a536-4963-8e1c-191b1a362dd1.jpg",
-     "visibleScope": "ALL",
-     "currentVersion": {
-      "versionId": 87881,
-      "version": "1.0.0",
-      "status": "approved",
-      "payMode": 1,
-      "payDetail": [
-       {
-        "price": 2900,
-        "duration_days": 0
-       }
-      ],
-      "needEncrypt": true
-     },
-     "status": "published",
-     "updatedAt": "2026-11-08T09:57:46+08:00",
-     "submitCountToday": 0,
-     "nextSubmitAt": null,
-     "needCredential": false
-    },
-    {
      "assetId": "os_53ae782536b85700",
      "capabilityType": "skill",
      "name": "md-knowledge-base-audit",
@@ -588,7 +588,7 @@
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "54a91131-29e2-4b7a-b18b-fb870c6ca5bd"
+  "requestId": "fd1a524c-87bd-4d60-82fb-d9cf2d7e9fc5"
  },
  "expert": {
   "code": 0,
@@ -981,6 +981,6 @@
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "b411afdb-942c-4915-a477-7a58e4663509"
+  "requestId": "d3ce382e-3edd-4ed4-a06d-d50dea91683a"
  }
 }
