@@ -99,14 +99,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <pre><code>本机实测口径：Xeon E5-2680 v4 14C/28T 机（Ubuntu 26.04.1）· Xeon E5-2680 v4 @ 2.40GHz · 14 核 28 线程 · Broadwell · llama.cpp b13435（CPU 版）· qwen2.5-32b-instruct-q4_k_m · -ngl 0 · -p 32 -n 8 -r 1 · 六档 -t 1/2/4/8/16/28。吐字峰值 1.776016（T=8），T=16 已跌到 1.736400，T=28 1.562274；pp32 峰值 12.055208（T=28）。13.7% = 1.776016 ÷ 1.562274 − 1；T=8→28 的相对落幅是 −12.0%（1 − 1.562274/1.776016）。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>六档各只跑一轮（r=1），stddev_ts 全 0，只报趋势不报方差；只测 -p 32 -n 8 这一组；只有 1 台机器（Xeon E5-2680 v4 14C/28T），未做同型 CPU 重复。</div>
-<div class="pager"><a href="/fix/tmpfs-vs-realdisk-dd-20261219/">← dd 写 /tmp 跑出 6.2 GB/s：那是内存，真盘只有 1.4</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/tmpfs-vs-realdisk-dd-20261219/">← dd 写 /tmp 跑出 6.2 GB/s：那是内存，真盘只有 1.4</a><a href="/fix/nvme-root-odirect-invalid-input-1222/" style="text-align:right">NVMe 读 6.4 GB/s，本地部署根盘报 Invalid input →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-21 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-22 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
