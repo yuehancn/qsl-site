@@ -99,14 +99,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>本机实测口径：Windows 10 / Python 3.13.14，纯 CPU 不联网；复刻 selftest 埋点场景，不是真实账本。clean.xlsx 0.56 秒 100 分 0 发现；dirty9.xlsx 0.62 秒 16 分 9 处（高 6 / 中 2 / 低 1）：D2×1 流水有日记账无、D8×1 方向写反、R1×2 余额断链、R5×1 合计与明细不符、R6×1 期初余额对不上、D5×1 日记账付流水无、D7×1 金额差 40、D9×1 一笔对多笔；其余 6 类未命中。selftest 3 轮 8.92 / 8.96 / 8.69 秒，57/57 通过。</p>
 <div class="caveat"><strong>失效边界</strong><br>只对金额 + 方向 + 日期做配对，不做语义判断（「到期终止」类不看）；它只报格址和动作、不替人给结论；退出码恒 0；脏样本是复刻场景，不是真实客户账本。</div>
-<div class="pager"><a href="/fix/three-ledgers-date-crosscheck-22ms-20261220/">← 三本台账按日期对一遍：52 个日期只对上 7 天，22.8 毫秒查完</a><a href="/fix/keep-failed-env-evidence-20261007/" style="text-align:right">删环境前先导记录：环境是三层不是一整块 →</a></div>
+<div class="pager"><a href="/fix/three-ledgers-date-crosscheck-22ms-20261220/">← 三本台账按日期对一遍：52 个日期只对上 7 天，22.8 毫秒查完</a><a href="/fix/enforcement-deadline-window-check-0-58s-1223/" style="text-align:right">5 份处罚文书，0.58 秒排完 6 个交付窗口 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-22 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-23 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

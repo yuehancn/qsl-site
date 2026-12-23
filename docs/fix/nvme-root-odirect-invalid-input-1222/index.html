@@ -106,14 +106,14 @@ A 机根盘 /var/tmp（ext4）read 1M 1700 / 16M 1800 / 64M 1700。
 同机对照：B 机 /dev/shm、/tmp（tmpfs）iflag=direct 读成功（4.5 / 3.7 GB/s 量级）；A 机根盘同命令成功。
 六倍差：B 机 /mnt/models 1M 读 6400 ÷ A 机 1700 = 3.76 倍；NAS 两台 89 对 89 = 差 1%。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>B 机根盘 EINVAL 根因未定位（已排除块大小/权限/整机不可用）；只测顺序带宽，未测随机读与 fio 队列深度；每档 3 次取中位，未做跨日复测；A 机的 /mnt/disk-nvme2（ZHITAI Ti600）未测。</div>
-<div class="pager"><a href="/fix/cpu-llama-thread-scan-t8-beats-t28-20261220/">← 14 核开 28 线程吐字反慢 13.7%：llama-bench 六档线程扫描，-t 不是越大越好</a><a href="/fix/llm-concurrency-ceiling-20260930/" style="text-align:right">并发加到 16 吞吐反而没涨：找到收益天花板与实用拐点 →</a></div>
+<div class="pager"><a href="/fix/cpu-llama-thread-scan-t8-beats-t28-20261220/">← 14 核开 28 线程吐字反慢 13.7%：llama-bench 六档线程扫描，-t 不是越大越好</a><a href="/fix/docker-stats-vs-nvidia-smi-display-gap-1223/" style="text-align:right">Docker 容器只占 6.6 GiB，显存却差 14,602 倍 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-22 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-23 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
