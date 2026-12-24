@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地部署四口全亮，DGX Spark 只有两个在搬数据 · 丘山录实测库</title>
+<meta name="description" content="4 台 DGX Spark 每台 4 个 200G 口 carrier=1 / speed=200000 / operstate=up，但只有前两个口带 10.">
+<link rel="canonical" href="https://88918888.xyz/fix/spark-ring-2of4-ports-active-1224/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"本地部署四口全亮，DGX Spark 只有两个在搬数据","datePublished":"2026-12-24","description":"4 台 DGX Spark 每台 4 个 200G 口 carrier=1 / speed=200000 / operstate=up，但只有前两个口带 10.x 地址并真在搬数据：rx 99,037,794,931 / 21,300,610,797 对 另两口 106,851,966 / 106,900,468，差约 926 倍。另两口 8 秒增量 rx 只有 0~441 字节（ARP/广播）。","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>本地部署四口全亮，DGX Spark 只有两个在搬数据</h1>
+<div class="meta"><span>性能 · 926× 口间差｜2/4 口在搬｜MTU 9000/1500</span><span><span class="lv lv-L1">L1</span></span><span>整理于 2026-12-24</span>
+<span>有效期 180d</span></div>
+<p class="lede">4 台 DGX Spark 每台 4 个 200G 口 carrier=1 / speed=200000 / operstate=up，但只有前两个口带 10.x 地址并真在搬数据：rx 99,037,794,931 / 21,300,610,797 对 另两口 106,851,966 / 106,900,468，差约 926 倍。另两口 8 秒增量 rx 只有 0~441 字节（ARP/广播）。有流量的口 MTU 9000，没流量的口 MTU 1500；环是四条边的环，对角线不通。亮灯只是物理层，带地址 + 有增量才算通。</p>
+<span class="tag">DGX Spark</span><span class="tag">200G</span><span class="tag">环网</span><span class="tag">RoCE</span><span class="tag">网口</span><span class="tag">MTU</span><span class="tag">本地部署</span><span class="tag">私有化部署</span><span class="tag">验收单</span><span class="tag">实测</span>
+<h2>这条适用于</h2><ul><li>有 4 台多口 GPU 机（Linux，能读 /sys/class/net）</li><li>能逐台只读采集、愿意按四列填验收单</li><li>知道 ping 的 RTT 分不出 200G 和 1G</li></ul>
+<h2>版本指纹</h2><p><code>rx 99,037,794,931 vs 106,851,966（差 926×）| 8 秒增量 1,991~0 | MTU 9000/1500 | 环边 4 条</code></p>
+<h2>具体做法</h2>
+<p>本机实测口径：2026-12-22 09:18 四台逐台只读采集（d7_ring_parsed.json / raw_d7_ring.txt）。4 台 DGX Spark（GB10 / 121.7 GiB 统一内存），200G RoCE 环网 4 条边：<br>rx 字节（4 台）：99,037,794,931 / 21,683,045,622 / 21,300,610,797 / 125,248,880,066（前两口）；106,851,966 / 96,716,005 / 106,900,468 / 96,639,365（后两口）<br>8 秒 rx 增量：1,991 / 1,550 / 441 / 0（第1台）；1,201 / 1,642 / 758 / 1,199（第2台）<br>MTU：9000 / 9000 / 1500 / 1500；RTT 200G 环 0.440 ms 比 1G 管理网 0.288 ms 还高<br>缺口：200G TCP 吞吐没测成（iperf3 未装，nc 打流 20 秒无回显）；25 GB/s 是 200Gbps÷8 理论上限，不是实测；296.29 GB ÷ 125 MB/s 约 39.5 分钟是换算值。</p>
+<div class="caveat"><strong>失效边界</strong><br>200G 吞吐未实测；MTU 边界只测了一条路径；逐口只量了第1台；8 秒增量样本是那 8 秒的瞬时读数，不能代表满载吞吐。</div>
+<div class="pager"><a href="/fix/mac-16g-thread-ceiling-20261128/">← Mac 上加线程：大模型给 2 个就到顶，小模型 4 个封顶</a><a href="/fix/bandwidth-before-toks-ceiling-20261102/" style="text-align:right">算 tok/s 上限之前先量带宽：标称 273 GB/s 的机器，四台实测只到 233.6 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-24 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
