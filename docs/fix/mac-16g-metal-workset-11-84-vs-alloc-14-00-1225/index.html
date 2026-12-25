@@ -105,7 +105,7 @@ swap：before total 2048.00M used 484.88M → at_limit total 4096.00M used 3658.
 缺口：14.0 GiB 是否硬墙未定位；本轮没测 tok/s；llama.cpp 侧没做同口径逼近；越线后带宽引用 12-18 那轮。
 环境约束：系统 Python 3.9.6 装不了 mlx-lm（要 ≥3.11），venv 3.12.16；线程超 4 变慢（4 个 P 核）。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>14.0 GiB 不是硬上限（没跑到报错那档）；与 12-18「越 11.84 后带宽断崖」是两件事（那篇答快不快，这篇答分不分得到、代价是 swap）；买 16GB 前先算模型落在哪一档。</div>
-<div class="pager"><a href="/fix/gb-vs-gib-model-capacity-20261110/">← 下大模型前先算 GB 与 GiB：同一个权重两种口径差一百多 GiB</a><a href="/fix/arm-llama-glibc-2-36-blocks-official-b13489-1221/" style="text-align:right">4 核 ARM 装 llama.cpp 差 glibc 2.36，20 核能跑 99.3 tok/s →</a></div>
+<div class="pager"><a href="/fix/gb-vs-gib-model-capacity-20261110/">← 下大模型前先算 GB 与 GiB：同一个权重两种口径差一百多 GiB</a><a href="/fix/cpu-llama-t-thread-peak-not-nproc-1226/" style="text-align:right">纯 CPU 跑 llama.cpp，-t 峰值不在核数上（i5 4 线程、Xeon 8 线程） →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

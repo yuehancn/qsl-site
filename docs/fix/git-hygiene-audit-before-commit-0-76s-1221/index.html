@@ -99,7 +99,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <pre><code>本机实测口径：Windows 10 / Python 3.13.12；埋点临时仓（.env 先 add 再进 .gitignore、config.js 一行 APP_SECRET、merge.js 冲突标记、big.bin 2 MB、一条多余分支）。audit 0.76 秒 rc=1，输出 {&quot;ignored_but_tracked&quot;:[&quot;.env&quot;],&quot;secrets_n&quot;:1,&quot;conflicts_n&quot;:3,&quot;blocking&quot;:true}；selftest 3 轮 4.64/4.35/4.34 秒 rc=0「✅ 全部通过」；非 git 目录 rc=2（0.44 秒）。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>只报有没有、不报严重程度；大文件只看当前树，历史对象默认不查；只读不改任何文件，改写历史（filter-repo/BFG）要人来定；临时仓是复刻 selftest 埋点场景，不是真实业务仓库。</div>
-<div class="pager"><a href="/fix/rebuild-duplicate-scheduler-20261011/">← 又搭了一遍调度，那台机器上早跑着两个：自建前先查账</a><a href="/fix/vram-zombie-occupancy-20261006/" style="text-align:right">显存没释放不是显卡坏了：先分清「真占用」和「残进程虚占」 →</a></div>
+<div class="pager"><a href="/fix/seal-ledger-audit-0-391s-1226/">← 12 行用印台账，0.391 秒出 15 处问题（高 4 中 7 低 4）</a><a href="/fix/vram-zombie-occupancy-20261006/" style="text-align:right">显存没释放不是显卡坏了：先分清「真占用」和「残进程虚占」 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

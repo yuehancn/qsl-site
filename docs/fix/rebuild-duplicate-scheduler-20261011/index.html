@@ -102,7 +102,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <p>自己准备写的清单 → 对照结果：<br>· 出图节点选择 → 重复<br>· 提交 / 轮询 → 重复<br>· 收图落网盘 → 重复<br>· 出图质检 → 重复<br>· 出图记账 → 重复<br>· 健康巡检 → 重复<br>· 故障告警 → 重复<br>· 掉线自动唤醒 → 重复，且自己原本没规划<br>=&gt; 8 项里 7 项完全重复，1 项是对方做了、自己没打算做的</p>
 <p>改法：<br>· 调度器降级为「桥接」：ssh 调用既有出图脚本，不碰选机/质检/记账/告警<br>· 编排放调度节点，本机只做生产（也不要在本机另起一套编排）<br>· 结果：省掉整整一套调度/质检/记账/告警代码，也省掉日后「两套台账对不上」的麻烦</p>
 <div class="caveat"><strong>失效边界</strong><br>本条目是「查证 + 判断」型经验，不是可直接复制的命令；结论依赖该局域网既有系统的实际部署。若目标机器确实为空，或既有系统已停用/不满足需求，则自建是合理选择，本条不适用。判断「重复/不重复」是主观对照自身实现清单得出，非官方结论。</div>
-<div class="pager"><a href="/fix/realesrgan-weight-tier-20261009/">← 别按文件体积给模型分档：三档差 0.14MB 却差 4 倍输出</a><a href="/fix/git-hygiene-audit-before-commit-0-76s-1221/" style="text-align:right">提交前 0.76 秒扫出 5 项问题：.gitignore 加了 .env 不等于索引里没了 →</a></div>
+<div class="pager"><a href="/fix/realesrgan-weight-tier-20261009/">← 别按文件体积给模型分档：三档差 0.14MB 却差 4 倍输出</a><a href="/fix/seal-ledger-audit-0-391s-1226/" style="text-align:right">12 行用印台账，0.391 秒出 15 处问题（高 4 中 7 低 4） →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
