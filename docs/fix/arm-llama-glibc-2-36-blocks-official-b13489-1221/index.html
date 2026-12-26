@@ -99,14 +99,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <pre><code>本机实测口径：ARM 20 核机（aarch64 · 20C · 124,608 MB · glibc 2.39）/ ARM 4 核机（aarch64 · Cortex-A55 4C · 3,900 MB · glibc 2.36）/ x86 4 核机（x86_64 · Celeron J3455 4C · 7,243 MB · glibc 2.43）；引擎 llama.cpp b13489（b4db4ebf8）；模型 qwen2.5-0.5b-instruct-q4_k_m（491,400,032 B，md5 a24e22d4ea0d9a6b3efd57936ecb127b）；-ngl 0 -p 32 -n 8。20 核机 r=3：T=4 pp 267.12±3.44 / tg 74.94±2.07；T=8 pp 474.10±9.78 / tg 99.26±7.54。20 核机 r=1 六档 tg：48.34 / 95.79 / 151.58 / 185.92 / 153.54 / 29.53（T=1/2/4/8/16/20）。x86 4 核机 r=1：T=1 1.44 / T=2 2.75 / T=4 5.43（tg8）；T=4 pp 6.53。ARM 4 核机：官方包被 glibc 2.36 挡在门外（GLIBC_2.38 not found），无 bench 数；pip 编 llama-cpp-python 0.3.38 约 8 分钟无产物。官方包 20,201,909 B；经 gh-proxy 下载 20 核机 2.6 秒 / 4 核 ARM 机 14.6 秒。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>只测 qwen2.5-0.5b 一个模型（Q4_K_M）；只测纯 CPU（--list-devices 返回 none）；x86 4 核机是 r=1（stddev 全 0）；20 核机 T=20 是抖动值（首轮 29.53，复测 1.05~6.17 跳），不引用；ARM 4 核机无 bench 数；未测 Mac ARM。</div>
-<div class="pager"><a href="/fix/cpu-llama-t-thread-peak-not-nproc-1226/">← 纯 CPU 跑 llama.cpp，-t 峰值不在核数上（i5 4 线程、Xeon 8 线程）</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/cpu-llama-t-thread-peak-not-nproc-1226/">← 纯 CPU 跑 llama.cpp，-t 峰值不在核数上（i5 4 线程、Xeon 8 线程）</a><a href="/fix/apple-m6-mac-mini-t-thread-collapse-1227/" style="text-align:right">Apple M6 Mac mini 16GB，-t 16 线程 llama.cpp 吐字崩到 0.22 tok/s →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-25 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-26 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

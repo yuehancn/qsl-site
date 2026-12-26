@@ -108,14 +108,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 · 再加 IQ3_XXS = 35.47 GiB → 128 分 / 226 分
 · Q4_K_M + Q3_K_M + IQ2_XXS = 43.57 GiB → 157 分 / 277 分</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>三条边界：① 测速是单时单地单次测量，不同地区、不同时段、不同镜像差异很大，不能作为某镜像快慢的评价 ② 本机 GPU 同期有后台任务占满，但下载走的是网络与磁盘，不受影响 ③ 24 档合计体积是文件字节数直接相加，可复现；但下载时间是由测得的速度换算的估算值，不是每一档都真拉过 —— 只有 IQ2_XXS 那一档是实测 31 分 15 秒。</div>
-<div class="pager"><a href="/fix/arm-llama-glibc-2-36-blocks-official-b13489-1221/">← 4 核 ARM 装 llama.cpp 差 glibc 2.36，20 核能跑 99.3 tok/s</a><a href="/fix/ollama-num-parallel-vram-quota-20261026/" style="text-align:right">OLLAMA_NUM_PARALLEL 不是并发开关，是显存配额：一个槽位 6 GiB →</a></div>
+<div class="pager"><a href="/fix/apple-m6-mac-mini-t-thread-collapse-1227/">← Apple M6 Mac mini 16GB，-t 16 线程 llama.cpp 吐字崩到 0.22 tok/s</a><a href="/fix/ollama-num-parallel-vram-quota-20261026/" style="text-align:right">OLLAMA_NUM_PARALLEL 不是并发开关，是显存配额：一个槽位 6 GiB →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-25 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-26 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

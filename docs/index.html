@@ -96,16 +96,16 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 
 <div class="tw"><div class="tw"><table>
 <tr><th>数据</th><th>条数</th><th>说明</th></tr>
-<tr><td>真机实测跑分</td><td class="num">2592</td><td>其中 594 条直接关系「跑不跑得动」，
-1559 条为 L1 级多次复测取中位</td></tr>
-<tr><td>排错方案</td><td class="num">189</td><td>每条含触发条件、版本指纹、失效边界</td></tr>
+<tr><td>真机实测跑分</td><td class="num">2627</td><td>其中 623 条直接关系「跑不跑得动」，
+1594 条为 L1 级多次复测取中位</td></tr>
+<tr><td>排错方案</td><td class="num">191</td><td>每条含触发条件、版本指纹、失效边界</td></tr>
 <tr><td>开源仓库许可证核验</td><td class="num">141</td><td>其中 59 条有传染性/受限风险，
 8 条判定为不整改不能商用</td></tr>
 <tr><td>实测机器</td><td class="num">17</td><td>从 4 卡 DGX 集群到端侧 J3455</td></tr>
 </table></div></div>
 
 <h2>先查你的卡能不能跑</h2>
-<p><a href="/bench/">→ 跑分查询</a>：594 条与选型直接相关的实测，按任务和机器列出，
+<p><a href="/bench/">→ 跑分查询</a>：623 条与选型直接相关的实测，按任务和机器列出，
 每条给数值、单位、验证等级。</p>
 
 <h2>许可证风险榜</h2>
@@ -115,7 +115,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 
 <h2>最近整理的排错方案</h2>
 <div class="card"><h3><a href="/fix/16g-card-kvcache-context-ceiling-20261216/">16G 卡把 35B MoE 切 12 层之后，真正决定能开多长上下文的是那 3.5–4.2 GiB</a></h3><p>16G 卡跑 32GB 权重的 MoE，「装得下」和「能干活」是两道题。第一道：全上卡要 18,655.56 MiB，卡上只有 15,938 MiB，差 2,717.56 MiB；</p><div class="kv">perf · <span class="lv lv-L1">L1</span></div></div><div class="card"><h3><a href="/fix/ai-number-table-audit-three-layers-20261216/">让 AI 核一张数字表之前，先定「出处 / 口径 / 可复算」三层判据</a></h3><p>42 格的实测吞吐表丢给 AI 挑毛病，它回 7 条，只有 3 条成立。最典型两类误报：一是把 6.42 与 6.41836 判成「不一致」，它比的是字符串不是数值；</p><div class="kv">craft · <span class="lv lv-L1">L1</span></div></div><div class="card"><h3><a href="/fix/cpu-llama-thread-scan-t8-beats-t28-20261220/">14 核开 28 线程吐字反慢 13.7%：llama-bench 六档线程扫描，-t 不是越大越好</a></h3><p>同一台 14 核 28 线程 Xeon E5-2680 v4、同一份 19.84 GB 的 qwen2.5-32B Q4_K_M 权重，-ngl 0 纯 CPU：-t 8 吐字 1.</p><div class="kv">perf · <span class="lv lv-L1">L1</span></div></div><div class="card"><h3><a href="/fix/three-ledgers-date-crosscheck-22ms-20261220/">三本台账按日期对一遍：52 个日期只对上 7 天，22.8 毫秒查完</a></h3><p>维度使用台账 52 个日期行、发布台账 143 节（87 个带日期）、形态映射台账 198 条 —— 按日期归类，三本全齐的只有 7 天：50 天维度台账与发布台账都有…</p><div class="kv">craft · <span class="lv lv-L1">L1</span></div></div><div class="card"><h3><a href="/fix/arm-llama-glibc-2-36-blocks-official-b13489-1221/">4 核 ARM 装 llama.cpp 差 glibc 2.36，20 核能跑 99.3 tok/s</a></h3><p>同一份 llama.cpp b13489 官方 arm64 包、同一份 qwen2.5-0.5b-instruct-q4_k_m 权重：20 核 ARM 机 -t 8 tg8 吐字 99.26 tok/s（r=3，±7.</p><div class="kv">perf · <span class="lv lv-L1">L1</span></div></div><div class="card"><h3><a href="/fix/git-hygiene-audit-before-commit-0-76s-1221/">提交前 0.76 秒扫出 5 项问题：.gitignore 加了 .env 不等于索引里没了</a></h3><p>audit_git_hygiene.py 在埋点临时仓里 0.76 秒跑完，报出 .env 仍在索引、1 处硬编码密钥、3 行冲突标记，blocking=true 退出码 1；</p><div class="kv">craft · <span class="lv lv-L1">L1</span></div></div>
-<p><a href="/fix/">→ 全部 189 条排错方案</a></p>
+<p><a href="/fix/">→ 全部 191 条排错方案</a></p>
 <h2>技能与专家 · 能直接用的工具</h2>
 <p class="lede">把「这笔钱到底多少、这个期限到哪天、这份台账哪里不齐」做成一次性算完的工具。用户在平台上装一个，输入自己的数，直接出版由和边界。</p>
 <div class="sk-stats">
@@ -147,7 +147,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-25 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-26 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
