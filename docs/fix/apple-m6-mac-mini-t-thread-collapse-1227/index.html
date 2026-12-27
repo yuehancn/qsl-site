@@ -104,14 +104,14 @@ Metal 侧（-ngl 99）：pp128 9157.36 / 9167.55 / 9119.41 / 9153.73 / 9179.55�
 T=16 复测：pp128 27.936279、tg32 0.221073。同机 -t 1：Metal/CPU 预填充 17.2×、吐字 1.30×。
 缺口：-r 1 单轮无 stddev；只测 0.5B 一个模型、没扫 T=9~15；崩落成因未定位（怀疑 E/S 核调度开销，没做绑核对照）；Ollama 未同口径对比。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>全部读数 -r 1（单轮），不能报误差；T=16 只做了两次独立复测（差 3% / 0.5%）；崩落成因未定位，只能写现象不能当定论。</div>
-<div class="pager"><a href="/fix/arm-llama-glibc-2-36-blocks-official-b13489-1221/">← 4 核 ARM 装 llama.cpp 差 glibc 2.36，20 核能跑 99.3 tok/s</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/arm-llama-glibc-2-36-blocks-official-b13489-1221/">← 4 核 ARM 装 llama.cpp 差 glibc 2.36，20 核能跑 99.3 tok/s</a><a href="/fix/nas-vs-nvme-weight-load-57x-1228/" style="text-align:right">780GB 的 GLM-5.4 放 NAS，读一遍 2.77 小时；放本地 nvme 2.9 分钟 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-26 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-27 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
