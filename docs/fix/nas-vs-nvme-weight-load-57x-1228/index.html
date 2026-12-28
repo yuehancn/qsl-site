@@ -104,14 +104,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 按 76 MB/s 算：GLM-5.4 2.77 小时、Ling-3.3-flash 2.07 小时、Hy4.1-flash 1.61 小时；按 4.5 GB/s 算：2.9 / 2.1 / 1.6 分钟。
 缺口：权重未下载未实跑；第三方 5090D 机 SSH 两次超时；16C 机的 NAS 段未测；本机 Windows 是 QEMU 虚拟盘；16C 机读盘 4.2 vs 9.6 GB/s 离散，只取 4.2 的保守值；仓库没按精度分目录，780.3 GB 是仓库总量。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>dd 各两次读数，无误差棒；16C 机读盘两次差一倍多（疑 page cache），只取保守值；权重未下载未实跑，只做字节 ÷ 读速换算；三个数都是仓库总量不是单一精度。</div>
-<div class="pager"><a href="/fix/apple-m6-mac-mini-t-thread-collapse-1227/">← Apple M6 Mac mini 16GB，-t 16 线程 llama.cpp 吐字崩到 0.22 tok/s</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/apple-m6-mac-mini-t-thread-collapse-1227/">← Apple M6 Mac mini 16GB，-t 16 线程 llama.cpp 吐字崩到 0.22 tok/s</a><a href="/fix/glm54-vram-gap-763gb-1229/" style="text-align:right">780GB 的 GLM-5.4 放 16G 卡差 763GB，32G 卡差 746GB →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-27 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-28 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">

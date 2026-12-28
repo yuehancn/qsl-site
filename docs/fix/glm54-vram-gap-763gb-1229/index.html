@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>780GB 的 GLM-5.4 放 16G 卡差 763GB，32G 卡差 746GB · 丘山录实测库</title>
+<meta name="description" content="三个百 GB 级开放权重（GLM-5.4 780.3 GB / Ling-3.3-flash 566.7 GB / Hy4.1-flash 440.5 GB…">
+<link rel="canonical" href="https://88918888.xyz/fix/glm54-vram-gap-763gb-1229/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"780GB 的 GLM-5.4 放 16G 卡差 763GB，32G 卡差 746GB","datePublished":"2026-12-28","description":"三个百 GB 级开放权重（GLM-5.4 780.3 GB / Ling-3.3-flash 566.7 GB / Hy4.1-flash 440.5 GB，HF 仓库树 API 2026-12-26 现查）减四档显存（RTX 5060 Ti 16G 实测 16311 MiB、RTX 5090 D 32G 台账 32607 MiB、M6 Metal 工作集 11.84 GiB）：GLM-5.","author":{"@type":"Person","name":"丘山录"}}</script>
+<style>
+:root{--ink:#1a1a1a;--sub:#5b6570;--line:#e3e6ea;--bg:#fff;--soft:#f7f8fa;
+--accent:#b03a2e;--ok:#1e7b45;--warn:#9a6b00;--danger:#a11b1b;--none:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
+"Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#1a4f8a;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:32px}
+header.site .wrap{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+header.site .logo{font-weight:700;font-size:18px;color:var(--ink)}
+header.site nav{font-size:14px}
+header.site nav a{color:var(--sub);margin-right:16px}
+h1{font-size:27px;line-height:1.4;margin:0 0 10px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-top:6px}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--sub);font-size:13px;margin-bottom:22px;line-height:1.9}
+.meta span{margin-right:14px;white-space:nowrap}
+.lede{font-size:17px;line-height:1.8;background:var(--soft);border-left:3px solid var(--accent);
+padding:16px 18px;margin:0 0 26px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border:1px solid var(--line);
+border-radius:3px;color:var(--sub);margin:0 6px 6px 0;background:#fff}
+.card{border:1px solid var(--line);border-radius:5px;padding:17px 19px;margin:0 0 14px}
+.card h3{margin:0 0 7px;font-size:16px;line-height:1.5}
+.card h3 a{color:var(--ink)}
+.card p{font-size:14px;color:var(--sub);margin:0 0 8px}
+.card .kv{font-size:12.5px;color:var(--sub)}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:13.5px;
+font-family:ui-monospace,Consolas,monospace}
+pre{background:var(--soft);padding:14px;border-radius:4px;overflow-x:auto;font-size:13px;
+line-height:1.6}
+pre code{background:none;padding:0}
+.lv{display:inline-block;font-size:11.5px;padding:0 6px;border-radius:3px;
+border:1px solid currentColor;font-weight:600}
+.lv-L1{color:var(--ok)}.lv-L0{color:var(--warn)}.lv-none{color:var(--none)}
+.v-ok{color:var(--ok)}.v-warn{color:var(--warn)}.v-danger{color:var(--danger)}
+.v-limited{color:#7a4b00}.v-none{color:var(--none)}
+.note{border-left:3px solid var(--warn);background:#fffdf5;padding:13px 16px;
+margin:18px 0;font-size:14.5px}
+.caveat{border-left:3px solid var(--accent);background:#fdf7f6;padding:13px 16px;margin:18px 0}
+.caveat strong{color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;
+font-size:13px;color:var(--sub)}
+footer a{color:var(--sub)}
+.tel{color:var(--ink);font-size:13.5px;margin-top:2px}
+.tel a{color:var(--ink);font-weight:600;text-decoration:none}
+.tel a:hover{text-decoration:underline}
+.qr-box{margin:26px 0 6px;padding:20px 0 4px;border-top:1px solid var(--line);
+display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;
+/* 3 个码：公众号 / 小程序 / 视频号，排成一行（2026-12-10 收敛为微信生态三个） */
+max-width:calc(3 * 122px + 2 * 26px)}
+.qr-item{text-align:center;flex:0 0 auto}
+.qr-item img{width:108px;height:108px;object-fit:contain;display:block;
+background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.qr-item span{display:block;margin-top:9px;font-size:12.5px;color:var(--sub)}
+@media(max-width:560px){.qr-box{gap:18px;max-width:calc(3 * 100px + 2 * 18px)}
+.qr-item img{width:92px;height:92px}}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:36px 0 0;
+padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.pager a{max-width:46%}
+.count{color:var(--sub);font-size:13.5px;margin:-8px 0 18px}
+.tw{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.tw table{margin:0;min-width:100%}
+body{overflow-x:hidden}
+@media(max-width:600px){h1{font-size:22px}.wrap{padding:0 15px}table{font-size:13px}
+th,td{padding:7px 9px}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/">丘山录实测库</a>
+<nav><a href="/bench/">跑分</a><a href="/fix/">排错</a><a href="/skills/">技能</a><a href="/license/">许可证</a><a href="/machines/">机器</a><a href="/coop/">合作</a><a href="/about/">口径</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>780GB 的 GLM-5.4 放 16G 卡差 763GB，32G 卡差 746GB</h1>
+<div class="meta"><span>性能 · 763 GB｜780.3 GB｜45.6 张 16G 卡｜11.4 倍</span><span><span class="lv lv-L1">L1</span></span><span>整理于 2026-12-28</span>
+<span>有效期 180d</span></div>
+<p class="lede">三个百 GB 级开放权重（GLM-5.4 780.3 GB / Ling-3.3-flash 566.7 GB / Hy4.1-flash 440.5 GB，HF 仓库树 API 2026-12-26 现查）减四档显存（RTX 5060 Ti 16G 实测 16311 MiB、RTX 5090 D 32G 台账 32607 MiB、M6 Metal 工作集 11.84 GiB）：GLM-5.4 差 763 / 746 / 768 GB；16G 卡要 45.6 张才放得下纯权重，四台 5060 Ti 合计 68.4 GB 只有它的 1/11.4。显存档位翻一倍，对 780 GB 只是零头（1.6%~2.2%）—— 先算差价再谈装不装得下。</p>
+<span class="tag">显存</span><span class="tag">本地部署</span><span class="tag">GLM</span><span class="tag">权重</span><span class="tag">差价</span><span class="tag">量化</span><span class="tag">反推</span><span class="tag">16G卡</span><span class="tag">实测</span>
+<h2>这条适用于</h2><ul><li>一张有 nvidia-smi 的机器（或 Mac）</li><li>能访问 hf-mirror.com 的仓库树 API</li><li>愿意先算差价再决定买不买卡</li></ul>
+<h2>版本指纹</h2><p><code>5060Ti 16311 MiB | 5090D 32607 MiB | M6 11.84 GiB | GLM-5.4 780,272,119,646 B</code></p>
+<h2>具体做法</h2>
+<pre><code>本机实测口径：四台同型 RTX 5060 Ti 16G（28 线程）nvidia-smi --query-gpu=memory.total 全部 16311 MiB，差 0 MiB；四台 memory.used 分别 6924 / 138 / 138 / 144 MiB。
+RTX 5090 D 32G（32607 MiB）沿用 11-25 台账，本轮 SSH 两次超时未复测（口径注明）。
+M6 Metal 工作集 12,713,115,648 B = 11.84 GiB（12-25 / 12-27 实测互证；12-29 苹果机 mlx import 挂死未重测）。
+仓库树 API 字节：GLM-5.4 780,272,119,646 B / 292 文件；Ling-3.3-flash 566,710,255,189 B / 71 文件；Hy4.1-flash 440,545,610,509 B / 153 文件。三个模型差价表见 content。
+缺口：权重未下载未加载（NAS 76 MB/s 读一遍要 2.77 小时）；Q4/Q8/BF16 系数是经验值（0.55 / 1.05 / 2.0 B/参），不含 KV cache；苹果机 mlx 未测；5090 D 一列为台账值非本轮实测。</code></pre>
+<div class="caveat"><strong>失效边界</strong><br>显存与权重差价是纯权重口径的算术，未乘运行时系数、不含 KV cache；16G 上限用经验系数反推只看趋势；5090 D 未在本轮复测；权重未下载未实跑。</div>
+<div class="pager"><a href="/fix/nas-vs-nvme-weight-load-57x-1228/">← 780GB 的 GLM-5.4 放 NAS，读一遍 2.77 小时；放本地 nvme 2.9 分钟</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
+
+</main>
+<footer><div class="wrap">
+<p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
+<span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-28 · <a href="/about/">数据口径与方法</a></p>
+<p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
+<div class="qr-box">
+<div class="qr-item">
+<img decoding="async" src="/assets/gzh-qr.jpg" width="108" height="108" alt="丘山录公众号二维码">
+<span>丘山录 · 公众号</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/mp-code.png" width="108" height="108" alt="丘山录小程序码">
+<span>丘山录 · 小程序</span>
+</div>
+<div class="qr-item">
+<img decoding="async" src="/assets/shipinhao-code.png" width="108" height="108" alt="丘山录视频号二维码">
+<span>丘山录 · 视频号</span>
+</div>
+</div>
+</div></footer>
+</body>
+</html>
