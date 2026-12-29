@@ -103,14 +103,14 @@ M6 Metal 工作集 12,713,115,648 B = 11.84 GiB（12-25 / 12-27 实测互证；1
 仓库树 API 字节：GLM-5.4 780,272,119,646 B / 292 文件；Ling-3.3-flash 566,710,255,189 B / 71 文件；Hy4.1-flash 440,545,610,509 B / 153 文件。三个模型差价表见 content。
 缺口：权重未下载未加载（NAS 76 MB/s 读一遍要 2.77 小时）；Q4/Q8/BF16 系数是经验值（0.55 / 1.05 / 2.0 B/参），不含 KV cache；苹果机 mlx 未测；5090 D 一列为台账值非本轮实测。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>显存与权重差价是纯权重口径的算术，未乘运行时系数、不含 KV cache；16G 上限用经验系数反推只看趋势；5090 D 未在本轮复测；权重未下载未实跑。</div>
-<div class="pager"><a href="/fix/nas-vs-nvme-weight-load-57x-1228/">← 780GB 的 GLM-5.4 放 NAS，读一遍 2.77 小时；放本地 nvme 2.9 分钟</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/nas-vs-nvme-weight-load-57x-1228/">← 780GB 的 GLM-5.4 放 NAS，读一遍 2.77 小时；放本地 nvme 2.9 分钟</a><a href="/fix/apple-m6-unified-mem-22gib-1230/" style="text-align:right">16GB Mac mini 一路分到 22 GiB 都不报错，11.84 只是推荐工作集 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-28 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-29 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
