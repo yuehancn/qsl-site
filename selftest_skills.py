@@ -255,9 +255,74 @@ def t_family():
         ok("family_of(%r)==%s" % (nm, want), got == want, got)
 
 
+def t_share_card():
+    """2026-12-29：七项卡片（名称/简介/用法/开发者/版本/分类/二维码）。"""
+    print("[七项卡片]")
+    it = item("离婚房产补偿测算", price=4900)
+    aid = it["assetId"]
+    ch = {"generated_at": "2026-12-29", "items": [
+        {"assetId": aid, "status": "enabled", "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=abc&sig=def",
+         "wxacode": {"imageUrl": "https://usersharestatic.tencentbuddy.com/qr/1.jpg"},
+         "assetDescription": "一段简介", "developerNickname": "丘山录工作室",
+         "developerBio": "开发者的说明", "channelTag": "社群"},
+        {"assetId": aid, "status": "disabled", "shareUrl": "https://old/share?x=1",
+         "wxacode": {"imageUrl": "https://old/qr.jpg"}},
+    ]}
+    us = {"generated_at": "2026-12-29", "items": {aid: {
+        "usage_examples": ["第一个用法", "第二个用法"], "version": "1.2.0",
+        "tags": ["家事", "房产"], "categories": [], "developer_nickname": "丘山录工作室",
+        "description": "resolve 里的描述"}}}
+    chs, uss = {}, {}
+    for c in ch["items"]:
+        if c["status"] != "enabled":
+            continue
+        chs[c["assetId"]] = c          # 只取 enabled（disabled 不覆盖）
+    uss = us["items"]
+
+    rows = sf.norm_live({"ent_iaqyrz89": live_blob(sk=[it])})
+    ok("norm_live 带 asset_id", rows[0].get("asset_id") == aid, rows[0].get("asset_id"))
+    n = sf.attach_share(rows, chs, uss)
+    ok("attach_share 命中 1 行", n == 1, n)
+    r = rows[0]
+    ok("share_url 来自 enabled 渠道", r.get("share_url", "").startswith("https://www.workbuddy.cn/share/"), r.get("share_url"))
+    ok("qr_url 来自 wxacode", "workshare" in r.get("qr_url", "") or "tencentbuddy" in r.get("qr_url", ""), r.get("qr_url"))
+    ok("简介取 resolve description", r.get("desc") == "resolve 里的描述", r.get("desc"))
+    ok("用法 = usage_examples", r.get("usage") == ["第一个用法", "第二个用法"], r.get("usage"))
+    ok("版本", r.get("version") == "1.2.0", r.get("version"))
+    ok("开发者", r.get("dev_name") == "丘山录工作室", r.get("dev_name"))
+    ok("分类 tags", r.get("cats") == ["家事", "房产"], r.get("cats"))
+
+    # 端到端渲染：卡片要生成可展开抽屉 + 七项 + 二维码
+    page = sf.render_skill_page(rows, "2026-12-29", {})
+    ok("卡片含展开抽屉", "sk-detail" in page)
+    ok("卡片含二维码图片", "tencentbuddy.com/qr/1.jpg" in page)
+    ok("卡片含用法文字", "第一个用法" in page)
+    ok("卡片含版本", "1.2.0" in page)
+    ok("卡片含分类", "家事" in page)
+    ok("卡片含分享链接", "shareCode=abc" in page)
+    ok("页面不含 disabled 旧链接", "old/share" not in page)
+
+    # 无 share 数据：不生成空抽屉（退回老行为）
+    rows2 = sf.norm_live({"ent_iaqyrz89": live_blob(sk=[item("普通款", price=2900)])})
+    sf.attach_share(rows2, {}, {})
+    page2 = sf.render_skill_page(rows2, "", {})
+    ok("无分享数据时不生成空抽屉", "sk-detail" not in page2, "sk-detail" in page2)
+    ok("无分享数据时仍有名称", "普通款" in page2)
+
+    # HTML 转义：分享数据里的尖括号不能漏
+    rows3 = sf.norm_live({"ent_iaqyrz89": live_blob(sk=[it])})
+    sf.attach_share(rows3, chs, {aid: dict(us["items"][aid],
+                                            usage_examples=["<script>x</script>"],
+                                            description="<b>d</b>")})
+    page3 = sf.render_skill_page(rows3, "", {})
+    ok("分享字段里的 script 被转义", "<script>x</script>" not in page3)
+    ok("分享字段里的 b 被转义", "<b>d</b>" not in page3)
+
+
 def main():
     for fn in (t_money, t_price, t_published_gate, t_clean_name, t_family,
-               t_no_leak, t_fallback, t_grouping, t_conservation, t_escape):
+               t_no_leak, t_fallback, t_grouping, t_conservation, t_escape,
+               t_share_card):
         try:
             fn()
         except Exception as e:

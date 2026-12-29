@@ -1025,13 +1025,26 @@ Agent 工具调用与流程编排、前端交付（小程序或网页）、后�
 # ---------------------------------------------------------------- skills / experts
 
 def build_skills(feed):
-    """技能与专家宣传页。口径全部由 skills_feed 决定，这里只做落盘。"""
+    """技能与专家宣传页。口径全部由 skills_feed 决定，这里只做落盘。
+
+    2026-12-29：页面改为完整 HTML（此前是裸片段，无 <head>/导航/页脚）。
+    七项卡片需要站点样式变量（--line/--accent/--soft…）与展开态脚本，
+    所以这里走 page() 套外壳，并把 skills_feed 的 CSS_EXTRA 拼进正文里的 <style>。
+    """
     if not feed or not feed.get("ok"):
         return False
     html = feed.get("page_html") or ""
     if not html:
         return False
-    write("skills/index.html", html)
+    css = feed.get("css") or ""
+    # <style> 放在 body 内即可生效；只给本页加，不影响其它页面
+    body = ('<style>%s</style>' % css if css else "") + html
+    write("skills/index.html", page(
+        "技能与专家 · 把条款算成具体金额和具体日期",
+        "三主体（了凡云软件技术工作室 / 青岛了凡网络科技有限公司 / 岳晗）已上架的 "
+        "WorkBuddy 技能与专家，按类型分组；每款可展开看简介、用法、开发者、版本、"
+        "分类与小程序码。",
+        body, "skills/"))
     return True
 
 

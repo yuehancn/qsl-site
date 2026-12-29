@@ -238,8 +238,81 @@ def norm_live(live):
                 rows.append({"type": ctype, "party": pid, "name": shown,
                              "price_kind": kind, "price": txt,
                              "updated": (it.get("updatedAt") or "")[:10],
-                             "family": family_of(shown)})
+                             "family": family_of(shown),
+                             "asset_id": it.get("assetId") or ""})
     return rows
+
+
+# ---- 分享渠道 + 分享页「试试这样用」数据（2026-12-29 新增） -----------------
+# 用途：/skills/ 卡片补齐七项 —— 名称 / 简介 / 用法 / 开发者信息 / 版本 / 分类 / 二维码。
+# 数据来源：
+#   · _share_channels.json —— 开放平台 share/channels/list 全量导出（fetch_share.js /
+#     rebuild_share_qr.js 写），每个 assetId 取一条 enabled 且有 shareUrl 的渠道：
+#     shareUrl（分享链接）、wxacode.imageUrl（小程序码）、assetDescription（简介）、
+#     developerNickname / developerBio（开发者）。
+#   · _share_usage.json —— 分享落地页 resolve 接口抓到的 usage_examples
+#     （「试试这样用」）、version（版本）、tags（分类）。
+# 两个文件都没有时（老环境 / 未采集）返回空，页面退回原来的「名称+价格+分类」卡片，
+# 不崩、不编造。
+
+SHARE_CHANNELS = os.path.join(SEED_DIR, "_share_channels.json")
+SHARE_USAGE = os.path.join(SEED_DIR, "_share_usage.json")
+
+
+def load_share():
+    """→ ({assetId: 渠道}, {assetId: usage})。缺失文件返回 ({}, {})。"""
+    ch, us = {}, {}
+    sh = read_json(SHARE_CHANNELS)
+    if isinstance(sh, dict):
+        for c in (sh.get("items") or []):
+            if not isinstance(c, dict):
+                continue
+            if c.get("status") != "enabled":
+                continue
+            aid = c.get("assetId")
+            if not aid:
+                continue
+            cur = ch.get(aid)
+            # 同一资产只留一条：优先「有分享链接 + 有二维码」的
+            def _score(x):
+                has_link = bool(x.get("shareUrl"))
+                has_qr = bool((x.get("wxacode") or {}).get("imageUrl"))
+                return (has_link and has_qr, has_link, has_qr)
+            if cur is None or _score(c) > _score(cur):
+                ch[aid] = c
+    u = read_json(SHARE_USAGE)
+    if isinstance(u, dict):
+        for aid, v in (u.get("items") or {}).items():
+            if isinstance(v, dict):
+                us[aid] = v
+    return ch, us
+
+
+def attach_share(rows, channels, usage):
+    """把分享渠道 + usage 数据合并进 rows（原地补字段）。返回补了分享数据的行数。"""
+    n = 0
+    for r in rows:
+        aid = r.get("asset_id")
+        if not aid:
+            continue
+        c = channels.get(aid) or {}
+        u = usage.get(aid) or {}
+        r["share_url"] = c.get("shareUrl") or ""
+        r["qr_url"] = ((c.get("wxacode") or {}).get("imageUrl") or "")
+        desc = (u.get("description") or c.get("assetDescription") or "").strip()
+        r["desc"] = desc
+        ex = u.get("usage_examples") or []
+        r["usage"] = [str(x).strip() for x in ex if str(x).strip()]
+        nick = (u.get("developer_nickname") or c.get("developerNickname") or "").strip()
+        bio = (c.get("developerBio") or "").strip()
+        r["dev_name"] = nick
+        r["dev_bio"] = bio
+        r["version"] = (u.get("version") or "").strip()
+        cats = [str(x).strip() for x in (u.get("tags") or []) if str(x).strip()]
+        r["cats"] = cats
+        if any((r["share_url"], r["qr_url"], desc, r["usage"], nick, r["version"], cats)):
+            n += 1
+    return n
 
 
 def norm_market(snap):
@@ -300,7 +373,80 @@ border:1px solid var(--line);color:var(--sub);margin-right:6px}
 .sk-sec{border-top:1px solid var(--line);padding-top:16px;margin-top:26px}
 .sk-warn{border-left:3px solid var(--warn);background:#fffdf5;padding:12px 15px;
 font-size:13.5px;margin:16px 0}
+/* 2026-12-29：卡片可展开（卡内直接展开七项 + 二维码） */
+.sk-item>.t{cursor:pointer;display:flex;align-items:baseline;gap:6px}
+.sk-item>.t:hover{color:var(--accent)}
+.sk-item .sk-caret{font-size:11px;color:var(--sub);flex:0 0 auto;transition:transform .15s}
+.sk-item.open .sk-caret{transform:rotate(90deg)}
+.sk-detail{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.sk-item.open .sk-detail{display:block}
+.sk-detail .k{font-size:11.5px;color:var(--sub);margin:7px 0 2px}
+.sk-detail .v{font-size:13px;line-height:1.65;color:var(--ink);word-break:break-word}
+.sk-detail ul{margin:2px 0;padding-left:18px}
+.sk-detail li{margin:3px 0;font-size:13px;line-height:1.6}
+.sk-cat{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:3px;
+padding:0 6px;margin:0 4px 4px 0;color:var(--sub)}
+.sk-qr{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.sk-qr img{width:96px;height:96px;border:1px solid var(--line);border-radius:6px}
+.sk-qr small{display:block;font-size:11.5px;color:var(--sub);margin-top:3px}
+.sk-share{font-size:12px;word-break:break-all;color:var(--sub);line-height:1.5}
+.sk-share a{color:var(--sub)}
+.sk-more{font-size:11.5px;color:var(--accent);margin-left:6px;font-weight:400}
 """
+
+
+def _sk_card(r):
+    """渲染一张可展开的技能卡片（2026-12-29 改造：卡内直接展开七项 + 二维码）。
+
+    七项：名称 / 简介 / 用法 / 开发者信息 / 版本 / 分类 / 二维码。
+    没有分享数据的卡片（如市场兜底来源）只给名称 + 价格，不生成空抽屉、
+    不出现假二维码 —— 与改造前行为一致，页面绝不出现空字段。
+    """
+    cls = "free" if r["price_kind"] == "free" else (
+        "paid" if r["price_kind"] == "paid" else "")
+    name = esc(r["name"])
+    has_sh = bool(r.get("qr_url") or r.get("share_url") or r.get("desc")
+                  or r.get("usage") or r.get("dev_name") or r.get("version")
+                  or r.get("cats"))
+
+    head = ('<div class="t"><span class="sk-caret">▸</span>%s<span class="sk-more">展开</span></div>'
+            '<div class="m"><span class="sk-pill %s">%s</span>%s</div>'
+            % (name, cls, esc(r["price"]), esc(r["family"])))
+    if not has_sh:
+        return '<div class="sk-item">%s</div>' % head
+
+    d = []
+    if r.get("desc"):
+        d.append('<div class="k">简介</div><div class="v">%s</div>' % esc(r["desc"]))
+    ex = r.get("usage") or []
+    if ex:
+        d.append('<div class="k">试试这样用（用法）</div><ul>%s</ul>'
+                 % "".join('<li>%s</li>' % esc(x) for x in ex))
+    if r.get("dev_name") or r.get("dev_bio"):
+        dev = esc(r.get("dev_name") or "")
+        if r.get("dev_bio"):
+            dev += ' <span style="color:var(--sub)">%s</span>' % esc(r["dev_bio"])
+        d.append('<div class="k">开发者</div><div class="v">%s</div>' % dev)
+    if r.get("version"):
+        d.append('<div class="k">版本</div><div class="v">%s</div>' % esc(r["version"]))
+    cats = r.get("cats") or []
+    if cats:
+        d.append('<div class="k">分类</div><div class="v">%s</div>'
+                 % "".join('<span class="sk-cat">%s</span>' % esc(c) for c in cats))
+    if r.get("qr_url") or r.get("share_url"):
+        qr = ""
+        if r.get("qr_url"):
+            qr += ('<img decoding="async" src="%s" width="96" height="96" alt="%s 小程序码" '
+                   'loading="lazy"><small>小程序码</small>' % (esc(r["qr_url"]), name))
+        if r.get("share_url"):
+            qr += ('<div class="sk-share">分享链接<br><a href="%s" target="_blank" '
+                   'rel="noopener">%s</a></div>'
+                   % (esc(r["share_url"]), esc(r["share_url"])))
+        d.append('<div class="k">二维码 / 分享链接</div><div class="sk-qr">%s</div>' % qr)
+
+    return ('<div class="sk-item"><div class="sk-body">%s'
+            '<div class="sk-detail">%s</div></div></div>'
+            % (head, "".join(d)))
 
 
 def render_skill_block(rows, live_at, market_meta):
@@ -368,7 +514,9 @@ def render_skill_page(rows, live_at, market_meta):
     b = ['<h1>技能与专家：把条款算成具体金额和具体日期</h1>',
          '<div class="sk-hero">这一页列的是已经上架、能直接装的工具，共 <b>%d</b> 款。'
          '每一款只做一件事：给它你手上的条件，它出数字或日期，并把「什么情况下算不出来」'
-         '写清楚。付费款%s，含免费款 %d 款。</div>'
+         '写清楚。付费款%s，含免费款 %d 款。<br>'
+         '每张卡片可点开，展开看它的<b>简介、用法（试试这样用）、开发者、版本、分类、'
+         '小程序码与分享链接</b>。</div>'
          % (pub, ("定价 %s" % rng) if rng else "按市场标价", len(free))]
 
     # 统计表
@@ -399,11 +547,7 @@ def render_skill_page(rows, live_at, market_meta):
                 continue
             b.append('<h3>%s · %d 款</h3><div class="sk-grid">' % (TYPE_LABEL[ctype], len(group)))
             for r in sorted(group, key=lambda x: x["name"]):
-                cls = "free" if r["price_kind"] == "free" else (
-                    "paid" if r["price_kind"] == "paid" else "")
-                b.append('<div class="sk-item"><div class="t">%s</div><div class="m">'
-                         '<span class="sk-pill %s">%s</span>%s</div></div>'
-                         % (esc(r["name"]), cls, esc(r["price"]), esc(r["family"])))
+                b.append(_sk_card(r))
             b.append('</div>')
         b.append('</div>')
 
@@ -416,9 +560,7 @@ def render_skill_page(rows, live_at, market_meta):
                  '只拿到了公开市场数据）。功能与定价以市场页为准。</div>')
         b.append('<div class="sk-grid">')
         for r in sorted(orphan, key=lambda x: x["name"]):
-            b.append('<div class="sk-item"><div class="t">%s</div><div class="m">'
-                     '<span class="sk-pill">%s</span>%s</div></div>'
-                     % (esc(r["name"]), esc(r["price"]), esc(r["family"])))
+            b.append(_sk_card(r))
         b.append('</div></div>')
 
     # 口径与失效边界
@@ -468,6 +610,28 @@ def build(live=None, market=None):
     if not ok and not rows:
         return {"ok": False, "reason": "live 与 market 都为空", "rows": []}
 
+    # 2026-12-29：合并分享渠道 + 分享页 resolve 数据（七项卡片）
+    try:
+        channels, usage = load_share()
+        n_share = attach_share(rows, channels, usage)
+    except Exception:
+        n_share = 0
+
+    # 展开/收起交互：事件委托，只绑一次。页面是无脚本也能递减的 <details> 风格开关，
+    # 这里用 class 切换，脚本缺失时卡片内容仍然完整存在于 DOM（只是默认折叠）。
+    script = (
+        "<script>(function(){"
+        "var g=document.querySelectorAll('.sk-item');"
+        "for(var i=0;i<g.length;i++){(function(it){"
+        "var t=it.querySelector('.t');if(!t)return;"
+        "t.addEventListener('click',function(){"
+        "it.classList.toggle('open');"
+        "var m=it.querySelector('.sk-more');"
+        "if(m)m.textContent=it.classList.contains('open')?'收起':'展开';"
+        "});})(g[i]);}"
+        "})();</script>"
+    )
+
     nav = '<a href="/skills/">技能</a>'
     return {
         "ok": True,
@@ -475,9 +639,10 @@ def build(live=None, market=None):
         "live_at": live_at,
         "market_meta": market_meta,
         "rows": rows,
+        "n_share": n_share,
         "nav": nav,
         "index_html": render_skill_block(rows, live_at, market_meta),
-        "page_html": render_skill_page(rows, live_at, market_meta),
+        "page_html": render_skill_page(rows, live_at, market_meta) + script,
         "css": CSS_EXTRA,
     }
 
