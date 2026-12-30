@@ -99,7 +99,7 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 <h2>具体做法</h2>
 <p>本机实测口径：Windows 10 / Python 3.13.12，纯结构解析、无第三方依赖（不用 fitz/pypdf）；样本是照真实投标扫描件结构造的 6 页练习件（非真实投标文件）。<br>三轮 0.560 / 0.409 / 0.428 秒取中位 0.428 秒；--json 0.519 秒出 2797 字节、score 35、codes P1/P2/P3/P4/P6、pages 6；selftest 19 通过 / 0 失败（0.578 秒）。<br>逐页原样：第 1、2、6 页 4961×7016（600 dpi）；第 3 页 827×1169（100 dpi）；第 4 页 空白；第 5 页横版 296.7×209.9mm（1240×1754，150 dpi）。<br>AI 干不了：不替你判断这一页内容对不对，只报结构；扫描件清糊不替你重扫。</p>
 <div class="caveat"><strong>失效边界</strong><br>样本是造的练习件；只读不改原件；分数只按 P1~P7 判据算，不代表招标平台过审；横版页的 DPI 口径按长边。</div>
-<div class="pager"><a href="/fix/meeting-ledger-audit-0-496s-1229/">← 32 行会议交办台账，0.496 秒查出 23 处（必办 16 / 补填 6 / 留意 1）</a><a href="/fix/vram-zombie-occupancy-20261006/" style="text-align:right">显存没释放不是显卡坏了：先分清「真占用」和「残进程虚占」 →</a></div>
+<div class="pager"><a href="/fix/meeting-ledger-audit-0-496s-1229/">← 32 行会议交办台账，0.496 秒查出 23 处（必办 16 / 补填 6 / 留意 1）</a><a href="/fix/handover-audit-0-585s-1231/" style="text-align:right">离职交接表 9 人 30 行 0.585 秒查出 13 处门没关（HIGH 9 / MEDIUM 3 / LOW 1） →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

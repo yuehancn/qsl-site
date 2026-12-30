@@ -112,7 +112,7 @@ $ kill -9 &lt;pid&gt;                       # 确认后再杀（别盲杀不认�
 $ CUDA_VISIBLE_DEVICES=1 python infer.py
 $ CUDA_VISIBLE_DEVICES=1 vllm serve &lt;model&gt; --port 8001</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>适用边界：本例来自本机 4×DGX Spark 共享集群，任务被中断后显存残留。不同驱动版本对 context 释放的行为不一致，有的驱动在进程退出后 1~2 分钟内会自动回收，表现为「等一会儿就好了」——所以看到占用先别急着重启。多卡机器另有一个高发误判：程序默认只吃第 0 张卡，你以为在跑第 2 张，实际全挤在第 0 张，看起来像「其它卡被占」实则是自己占错了卡。以上均为本机实测口径，换环境请以 nvidia-smi 的真实输出为准。</div>
-<div class="pager"><a href="/fix/scan-delivery-audit-0-428s-1230/">← 6 页投标扫描件 0.428 秒查出 5 条问题（第 3 页 100 dpi / 第 4 页空白 / 第 5 页横版 150 dpi）</a><a href="/fix/ffmpeg-subtitle-line-width-wrap-20261023/" style="text-align:right">ffmpeg 字幕每行几个字是算出来的：12 号字 16 字 705px，第 17 个就折行 →</a></div>
+<div class="pager"><a href="/fix/handover-audit-0-585s-1231/">← 离职交接表 9 人 30 行 0.585 秒查出 13 处门没关（HIGH 9 / MEDIUM 3 / LOW 1）</a><a href="/fix/ffmpeg-subtitle-line-width-wrap-20261023/" style="text-align:right">ffmpeg 字幕每行几个字是算出来的：12 号字 16 字 705px，第 17 个就折行 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>

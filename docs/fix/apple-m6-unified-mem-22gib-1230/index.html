@@ -102,7 +102,7 @@ hw_memsize = 17,179,869,184 B（16.00 GiB）；hw_memsize_usable = 16,565,239,80
 逐档 11.0→22.0 GiB 共 21 档 ok=true（probe2 11 档 + probe3 10 档），first_fail=null；swap 533.38M→11679.56M；memory_pressure 80%→2%。
 缺口：22.0 GiB 是「已验证可达」不是上限，抛错那档未量；带宽表沿用 11-21 同机，本轮未复测。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>22.0 GiB 是已验证可达的上限、不是抛错线；内存压力掉到 2% 机器已很吃力，只测了「分配+eval」不测持续推理；带宽表是 11-21 同机旧测，本轮未复测；r=1 单次，未做多次独立复测。</div>
-<div class="pager"><a href="/fix/glm54-vram-gap-763gb-1229/">← 780GB 的 GLM-5.4 放 16G 卡差 763GB，32G 卡差 746GB</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/glm54-vram-gap-763gb-1229/">← 780GB 的 GLM-5.4 放 16G 卡差 763GB，32G 卡差 746GB</a><a href="/fix/glm54-780gb-card-count-1231/" style="text-align:right">GLM-5.4 权重 780.27 GB：726.69 GiB 全量驻留，16G 卡要 46 张、5090D 要 23 张 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
