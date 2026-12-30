@@ -1,6 +1,789 @@
 {
- "generated_at": "2026-12-29T07:48:50.297Z",
+ "generated_at": "2026-12-29T23:41:37.672Z",
  "items": [
+  {
+   "channelId": "59921",
+   "shareCode": "dT6pfsYhkEgh2E8BI6bm96",
+   "capabilityType": "skill",
+   "assetId": "os_30bf6f351e26bb67",
+   "assetName": "扫描件交件体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/00ccb4f2-ae24-483e-85fa-47396bc0da83.jpg",
+   "assetDescription": "盖章原件扫成 PDF，交出去之前先看这文件本身有没有硬伤：哪页扫得不够清、哪页整页空白像漏扫、页面尺寸是不是被几份文件拼混、体积有没有超平台 50MB 上限。逐页给出有效 DPI 和判定依据，分数与问题一一对应。只判文件够不够格交出去，不管内容对不对。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=dT6pfsYhkEgh2E8BI6bm96&sig=vKFR_xQ2rHq64DMy",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ZTlDT0SHHpEn5zFRZuI0KP.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:35Z",
+   "updatedAt": "2026-12-29T23:08:35Z"
+  },
+  {
+   "channelId": "59920",
+   "shareCode": "lK179zolsd7g5kFBvobmsG",
+   "capabilityType": "skill",
+   "assetId": "os_8267bc090b9c0621",
+   "assetName": "文档外发留痕体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/bf2d8fe3-4c47-4105-a550-665a81230d8e.jpg",
+   "assetDescription": "一份 Word 要发给客户、上级或监管，发之前谁也不知道文件里还留着什么：上一轮删掉的句子、同事之间互相提的意见、你的名字和公司、指向内网盘的链接。逐项查出来并给出去掉的方法，评分与问题一一对应。只看发出去之后对方能看到什么，不管格式和内容。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=lK179zolsd7g5kFBvobmsG&sig=dPuXwnlTVvfGMAUb",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ZX4MKjNc2sMCMPKsQwyjen.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:34Z",
+   "updatedAt": "2026-12-29T23:08:34Z"
+  },
+  {
+   "channelId": "59919",
+   "shareCode": "pcmO3OCUPzltBzWGqxeLUp",
+   "capabilityType": "skill",
+   "assetId": "os_dcf22b98070ba357",
+   "assetName": "台账表格体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/19be977b-6939-4ffc-a32f-e82ecce37e60.jpg",
+   "assetDescription": "台账发出去之前，先看它算的对不对：合计只算了前面几行、底下新增的没进汇总；数字看着没问题其实是文本，求和直接跳过；一格被合并单元格藏住了；整列税率 0.13 只有一行写成 0.06。逐格报出位置和差额，分数与问题一一对应。只判这张表算得对不对，不改一个字。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=pcmO3OCUPzltBzWGqxeLUp&sig=BsAkDzb77S7Ya8t6",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/qjtbtCB9HlcfJLLro0o5tw.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:34Z",
+   "updatedAt": "2026-12-29T23:08:34Z"
+  },
+  {
+   "channelId": "59918",
+   "shareCode": "4DNlAVD5VFSW60pYW1WgiZ",
+   "capabilityType": "skill",
+   "assetId": "os_8118d35aa200b931",
+   "assetName": "证照到期台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/035cea04-4c41-4a15-9ab6-721ff3be9fdb.jpg",
+   "assetDescription": "行政和资质岗每季度都要回答同一个问题：这些证，哪张快到期了。台账里「有效期至」写着「待定」、填了全角空格、状态写「已续期」却没填新日期，提醒就永不触发。本技能逐行报出过期几天、还剩几天、哪一格排不出提醒。只读表，不查工商。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=4DNlAVD5VFSW60pYW1WgiZ&sig=Ljkj_BMNLJIxRF0E",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/8zaKpUTGL5ynPjQW1CLzmd.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:33Z",
+   "updatedAt": "2026-12-29T23:08:33Z"
+  },
+  {
+   "channelId": "59917",
+   "shareCode": "4oKQIK7uDoAqEUxo8y17ZM",
+   "capabilityType": "skill",
+   "assetId": "os_1ef86f7c48cc2058",
+   "assetName": "离职账号交接体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/10565be8-5d82-45cf-97a4-63aa3cec0b8d.jpg",
+   "assetDescription": "人已经离职，账号还开着。表里写着「已停用」，那一格填的其实是全角空格；三个人都拆完了四个系统，只有一个人只写了一行；同一个账号两行状态还互相打架。交接表归档前跑一遍，逐格报出位置、扣分和该改成什么。只读这张表写了什么，不连系统、不改文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=4oKQIK7uDoAqEUxo8y17ZM&sig=aOadhB4AV9qIVfNG",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/4boOdRADUwvb9ntIoVPJMn.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:33Z",
+   "updatedAt": "2026-12-29T23:08:33Z"
+  },
+  {
+   "channelId": "59916",
+   "shareCode": "SRSStL2wfEpvdLWquMVkmx",
+   "capabilityType": "skill",
+   "assetId": "os_ebdbb9a42dd93790",
+   "assetName": "会议交办台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/2f213569-57b3-4caf-9744-bc20820d52ae.jpg",
+   "assetDescription": "会上定了事、散会就没影：台账里「待定」「相关同事」写满一列，截止日期为空或写成「尽快」，状态标着已完成结论却写着待补充。本技能逐行报出哪些事已超期几天、哪几行排不进任何提醒、哪几行根本没人接，每条给一句可直接动手的处理。只读表，不改文件，不评价会议开得好不好。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=SRSStL2wfEpvdLWquMVkmx&sig=7jGdolRvV2144VUu",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/jKC1Xi7ubp5C0I2X4IpCtt.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:33Z",
+   "updatedAt": "2026-12-29T23:08:33Z"
+  },
+  {
+   "channelId": "59915",
+   "shareCode": "g5Gfkbc8C3HIq51EjLK6eH",
+   "capabilityType": "skill",
+   "assetId": "os_d175dd28d69c252f",
+   "assetName": "账号归属台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e1bae45c-3b93-4131-b09d-40a87ad8ad71.jpg",
+   "assetDescription": "账号停用不等于换了主人。注册人写着员工个人姓名、管理人只有一个、归属格填了全角空格，这三件事凑在一起就是「他一走你就进不去」。逐行报出个人注册、离职未收、单人独占、一人全包、归属空白，并给出先加后减的处理顺序。只读表，不试密码、不读凭据。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=g5Gfkbc8C3HIq51EjLK6eH&sig=Fy_nAGVIMnlDE_0s",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/rMrr7YQlPKsAmQMJlEW7PF.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:32Z",
+   "updatedAt": "2026-12-29T23:08:32Z"
+  },
+  {
+   "channelId": "59914",
+   "shareCode": "w8zMHB4TfpswMkHT3hQ6sh",
+   "capabilityType": "skill",
+   "assetId": "os_669b2aa6b7726f86",
+   "assetName": "应收催收台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5cfda8f2-7918-48ab-bec4-469759dd324e.jpg",
+   "assetDescription": "客户答应过哪天付，那天过了你却没打电话，这是催收里最常见的漏。本技能逐笔算出逾期天数、和三年诉讼时效还剩多少天，按「今天必须打」到「可以先放着」排好顺序，同时揪出未收加已收不等于开票、到期早于开票、重复登记这些账本身的问题。只读表，不改文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=w8zMHB4TfpswMkHT3hQ6sh&sig=u2QLDLbrIclcrdBq",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/J2fp2BrrF6D3V0LxanF8Ps.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:31Z",
+   "updatedAt": "2026-12-29T23:08:31Z"
+  },
+  {
+   "channelId": "59913",
+   "shareCode": "2ao3S7xRV3AMqVqkL1JZ7E",
+   "capabilityType": "skill",
+   "assetId": "os_f44d5bfec4cffc59",
+   "assetName": "对账催款函件生成",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9b0d20ea-3442-4ab3-8113-aac6f32fbbee.jpg",
+   "assetDescription": "同一家客户该发对账函还是催款函，取决于逾期多久，不是取决于你有多急。本技能按逾期天数把台账分流成五档，每档给一张措辞不同的正式函件：对账、提醒、催款、催告、续时效，附大写金额和盖章回执。过时效的绝不发催款函，改发确认函把时效接上。只读表，不替你发。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=2ao3S7xRV3AMqVqkL1JZ7E&sig=Gk4Q3Pkgrns8VyWE",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/pVmsL2IXc4ry5wcfiGEe7L.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:31Z",
+   "updatedAt": "2026-12-29T23:08:31Z"
+  },
+  {
+   "channelId": "59912",
+   "shareCode": "k8SuV6XYBTMfVYuKq3Ss6z",
+   "capabilityType": "skill",
+   "assetId": "os_9607dc154b38b1ce",
+   "assetName": "应付账款付款体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/91ff688a-7bb2-44a3-92ec-c0ae1bff5864.jpg",
+   "assetDescription": "一本应付台账要能回答三个问题：这笔付了没有、付给了谁、还欠多少。答不上来就会付重、付错、付多。本技能逐行核对：同一发票是否付了两次、同一供应商是否换了账号、已付是否超过开票、是否过了约定日还没付、预付款是否挂了一年没冲抵。只读表，不读完整账号。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=k8SuV6XYBTMfVYuKq3Ss6z&sig=byLdSCml5EqU8ydx",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/lULILhxcT2mZGUXjCfvX9K.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:30Z",
+   "updatedAt": "2026-12-29T23:08:30Z"
+  },
+  {
+   "channelId": "59911",
+   "shareCode": "e3bmW2KojN8hvMIPmR4SG1",
+   "capabilityType": "skill",
+   "assetId": "os_c6e051b9ee93ba26",
+   "assetName": "借条欠条要素审查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/bf988131-2a28-4a6c-8764-ebf1986ececc.jpg",
+   "assetDescription": "借条输在法庭上，九成不是因为对方赖账，是因为条子本身有洞：金额只有小写、没说钱怎么给的、身份证号没写。本技能按六个要素逐条挑：谁借谁、借多少、怎么给的、什么时候还、谁担保、出了事找谁，每条都告诉你怎么改。粘贴文字就能审，不用改格式。只读，不改你的文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=e3bmW2KojN8hvMIPmR4SG1&sig=mvCIBQ4yB5mb5Cwb",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/UuBMUgiMsYzagF8RRtaklo.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:30Z",
+   "updatedAt": "2026-12-29T23:08:30Z"
+  },
+  {
+   "channelId": "59910",
+   "shareCode": "t4RQxMfZwD8d6UmzzGBSk1",
+   "capabilityType": "skill",
+   "assetId": "os_b0752e3dbe2ab194",
+   "assetName": "用印台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/574cf34d-d0d9-4854-87dd-bfb40df9b172.jpg",
+   "assetDescription": "用印台账最大的坑不是漏登记，是登记了却证明不了什么：没有审批人、没记回收份数、空白件也盖了章。本技能逐行挑出九类硬伤：无审批、自批自用、复印件没收回、空白件盖章、缺日期、强章盖证明、合同没记相对方，每条给可直接照做的处理动作。只读表，不改文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=t4RQxMfZwD8d6UmzzGBSk1&sig=E_1tPMzoA9TuzT6Y",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/2r5kVgkPYMekJOpjR9LgAj.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:30Z",
+   "updatedAt": "2026-12-29T23:08:30Z"
+  },
+  {
+   "channelId": "59909",
+   "shareCode": "O7bW6U8WL45RwsxNZcYFfx",
+   "capabilityType": "skill",
+   "assetId": "os_77215311560dbe91",
+   "assetName": "劳动合同台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/94583c89-5525-495e-9ed9-b95ecea79626.jpg",
+   "assetDescription": "用工风险最贵的两笔，都在台账里算得出来：合同到期没续签，从满一个月次日起可能要付二倍工资；试用期超过法定上限，超期部分要按转正后工资赔。本技能按合同期限分档核试用期、算出距到期还有几天、判断是否该订立无固定期限，并标出期限填反和编号缺失。只读表，不改台账。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=O7bW6U8WL45RwsxNZcYFfx&sig=z741iFh-WuAY-QXK",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/tWXJY9zVs3Tc0zRMSsqCou.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:29Z",
+   "updatedAt": "2026-12-29T23:08:29Z"
+  },
+  {
+   "channelId": "59908",
+   "shareCode": "mx2eilDkIEMPVSGTTKmVE4",
+   "capabilityType": "skill",
+   "assetId": "os_dfb40483529a687f",
+   "assetName": "固定资产台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/be4c74b6-a8b2-4b2c-a2f1-0e7ea663d147.jpg",
+   "assetDescription": "固定资产最容易出的两种事，都在台账里看得见：一件东西两个编号，盘点时永远对不上；报废三年了账面还挂着净值，年末必然对不平。本技能逐行核对编号唯一性、原值减折旧等不等于净值、有没有超龄仍在用、报废件提完没有、归属和地点填了没有。只读表。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=mx2eilDkIEMPVSGTTKmVE4&sig=J5OQA-_HWFoIqWbC",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/3rMTZ6VDX9D6QsvJSWKW1O.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:29Z",
+   "updatedAt": "2026-12-29T23:08:29Z"
+  },
+  {
+   "channelId": "59907",
+   "shareCode": "lRpgNoyrhrRl9KLMCDsTNH",
+   "capabilityType": "skill",
+   "assetId": "os_f738b036d84b2de1",
+   "assetName": "争议解决条款审查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/95be6524-f12f-4a0e-9872-1bca60bd919c.jpg",
+   "assetDescription": "合同写着「协商不成再起诉」，签字人便以为争议路径已定，其实没有。本技能只读正文，只回答一件事：真要打起来，你被送到哪个法院、还能要到什么、有多长时间。抓完全没约定、仲裁诉讼并存、机构不明确、管辖在对方、定金违约金打架、缺送达地址、引用已删条款，只诊断不改稿。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=lRpgNoyrhrRl9KLMCDsTNH&sig=1mAh9cwm6dUz8Dqs",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/GOuy4wwfxa0bSD7UeSqTHF.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:28Z",
+   "updatedAt": "2026-12-29T23:08:28Z"
+  },
+  {
+   "channelId": "59906",
+   "shareCode": "pogdU2Ns9ZJBoHFoerkH8m",
+   "capabilityType": "skill",
+   "assetId": "os_0f5ce396b069e910",
+   "assetName": "会计档案保管期限体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/6a2a2c89-9847-4249-b239-716d1e4f3834.jpg",
+   "assetDescription": "财政部令第79号把会计档案期限钉在16项附表：凭证账簿30年、月报10年、年报与清册永久。台账最常错这几格，永久档案按定期销毁再也拿不回。逐行比对附表，按会计年度算已存年限，抓永久标成定期、期限低于国家标准、过期未鉴定、期满涉未结债权不得销毁，只读不改原件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=pogdU2Ns9ZJBoHFoerkH8m&sig=zcpE-86RcFibHmfH",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/1MnitJ8RGDZGlCfQVagRVz.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:28Z",
+   "updatedAt": "2026-12-29T23:08:28Z"
+  },
+  {
+   "channelId": "59905",
+   "shareCode": "5CLbJ3zZ50cokYjeGfC9px",
+   "capabilityType": "skill",
+   "assetId": "os_c4b0d7d494de50b9",
+   "assetName": "收付款三方勾稽体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/641b2515-be98-43b4-b8d5-3bd81092a725.jpg",
+   "assetDescription": "银行流水上到账了，日记账没录，应收还挂着没销。本技能把流水、日记账、应收应付三边逐笔配对，把哪一边缺了这笔钱、缺在哪一格、该补什么账目直接报出来；同时核对每张表自身：余额链断在哪、流水号是否重复、期初与第一笔对不上。只读表，不改文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=5CLbJ3zZ50cokYjeGfC9px&sig=gn6GKvS1SJgrtyxL",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/Ify6taxIPTV0ZfI9oY44FD.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:27Z",
+   "updatedAt": "2026-12-29T23:08:27Z"
+  },
+  {
+   "channelId": "59904",
+   "shareCode": "znyaB2SR1mimlinaLFQ6dz",
+   "capabilityType": "skill",
+   "assetId": "os_b7a29727638ffc5b",
+   "assetName": "出纳交接清单审查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d0951297-8e08-40a2-80cb-d6300075e4f7.jpg",
+   "assetDescription": "出纳离职，真正交接的是现金、印章、网银介质和空白票据。清单里这几样少写一件，事后就没法主张「他当时没交」。本技能按四件套逐项核对：整类有没有缺、每条有没有接收人签字、现金金额与中文大写是否一致、银行余额有没有未达说明、点交日期是否早于盘点。只读表，不改文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=znyaB2SR1mimlinaLFQ6dz&sig=NwXFKj1Scwe1Jlwz",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/trxPRBRlOjRCfx1qxBOrcF.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:27Z",
+   "updatedAt": "2026-12-29T23:08:27Z"
+  },
+  {
+   "channelId": "59903",
+   "shareCode": "3bOaQaRAaoZVqQ3pVAHLnW",
+   "capabilityType": "skill",
+   "assetId": "os_ef459fd9b8e2f468",
+   "assetName": "储值金余额与赠送金摊销核对",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5783bb53-21be-49f1-bb12-a47b17ff7261.jpg",
+   "assetDescription": "充1000送200，消费600后退卡该退多少？法院口径是500，多数门店按先扣赠送退600、按先扣本金退400。本技能按最高法解释第18条逐卡核对：赠送有没有混进实收、余额链断在哪笔、扣减口径是否混用，并带一个退款试算器。只读表。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=3bOaQaRAaoZVqQ3pVAHLnW&sig=0x-uLVKJKPRIi314",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/mLW2DSjlHO5z4cAPeHmbTl.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:27Z",
+   "updatedAt": "2026-12-29T23:08:27Z"
+  },
+  {
+   "channelId": "59902",
+   "shareCode": "CDV3alDcqcPnB3FsqLGK9Z",
+   "capabilityType": "skill",
+   "assetId": "os_b3efae264e456151",
+   "assetName": "客户投诉台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/4e86989b-7bf4-405b-901e-6f176a8feefa.jpg",
+   "assetDescription": "投诉台账爱自我欺骗：登记了、写着已结案，却没人说该谁管、做了什么。本技能逐行挑十四类硬伤：诉求为空、无责任部门与处理人、结案没写处理结果、超时未闭环、结案后无回访、赔偿无审批痕迹、结案早于投诉日期、同客户九十天内重复投诉。每条给到单元格与今天就能做的动作。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=CDV3alDcqcPnB3FsqLGK9Z&sig=XzK25X2DPps6xA5Z",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/pDtYravJ6tyDD42iJfTclX.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:26Z",
+   "updatedAt": "2026-12-29T23:08:26Z"
+  },
+  {
+   "channelId": "59901",
+   "shareCode": "NwChAmbcwUHEk2DxOBZRsj",
+   "capabilityType": "skill",
+   "assetId": "os_30f4c2302a4d1fab",
+   "assetName": "特种设备档案体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/dbb13ea4-2489-42f3-ba0b-8f3d64ff5456.jpg",
+   "assetDescription": "电梯锅炉叉车过了检验期还在用，罚 3 万到 30 万，但台账最常见的错是把「上次检验日」当成「下次检验日」，结论正好反过来。本技能按特种设备安全法第35、40条逐台核：登记证号、检验是否超期、届满前一个月报检了没有、标着报废的是否还在用。只读表。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=NwChAmbcwUHEk2DxOBZRsj&sig=-XgZEt7yo4F3XQ8M",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/xZydhUtknyDfqZIJz4cvoZ.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:26Z",
+   "updatedAt": "2026-12-29T23:08:26Z"
+  },
+  {
+   "channelId": "59900",
+   "shareCode": "xgCGeY5sW6h8JuBS19U1Ke",
+   "capabilityType": "skill",
+   "assetId": "os_68711d330d40356f",
+   "assetName": "筛查条件转行动清单",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/76419bdd-465c-4400-aa8b-4c110cdfa015.jpg",
+   "assetDescription": "筛表谁都会，难的是把筛出的几十行变成周一早上照着做的一页纸。本技能拿一张台账加一个筛查条件（超期/临期/超预算/无人负责），按负责人出带日期的行动清单，每项有动词、期限、来源单元格和勾选框。不符合的绝不出现；符合但做不了的单独列出并写原因。只读源表。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=xgCGeY5sW6h8JuBS19U1Ke&sig=RNtOIWgHJOluoqRf",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/23H1DWJxAkXEdi2mYYXo5q.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:25Z",
+   "updatedAt": "2026-12-29T23:08:25Z"
+  },
+  {
+   "channelId": "59899",
+   "shareCode": "B0xXU9bgjJ78vGOEtxWNfj",
+   "capabilityType": "skill",
+   "assetId": "os_b2a82d9fbfc52f0b",
+   "assetName": "不符合项整改报告生成",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0e8ddba9-4ea4-4381-a51b-f7b2d5c869e9.jpg",
+   "assetDescription": "整改报告最难的不是措辞，是证明这件事不会再犯。本技能把不符合项清单转成结构化报告：每条必须四层——临时措施、根本原因、纠正措施、可验证的预防措施，加责任人与验证日期。原因写成能被追问的因果链，不写员工疏忽。没填的不代写只标注。按条款排序，只读源清单。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=B0xXU9bgjJ78vGOEtxWNfj&sig=JYOfhqPUag1HXzJn",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/UcugDofpDodB7DPF3pUiR7.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:25Z",
+   "updatedAt": "2026-12-29T23:08:25Z"
+  },
+  {
+   "channelId": "59898",
+   "shareCode": "SJ4tZSsJKZrETmsCizVJxM",
+   "capabilityType": "skill",
+   "assetId": "os_fb4e5663fe5a678c",
+   "assetName": "隐患整改通知单出函",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0d3c28f7-fdcd-452c-9dac-d56a2af16e96.jpg",
+   "assetDescription": "整改通知单不是提意见，是让某人在某天前把事办完的凭证。本技能读检查或隐患台账，按责任单位出函：每条带等级、按等级算出的期限、法规依据、签收栏，末尾附可撕下的回执与复查栏。已闭环和无责任单位的不进函。只读源台账，只写函不代发。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=SJ4tZSsJKZrETmsCizVJxM&sig=MwZjKvohnNXqf_2o",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/cyLUxQpvh3jwRb6lO4nBcb.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:25Z",
+   "updatedAt": "2026-12-29T23:08:25Z"
+  },
+  {
+   "channelId": "59897",
+   "shareCode": "Ru0nL8cIPEm4b26omqjBYn",
+   "capabilityType": "skill",
+   "assetId": "os_af7a0da61c4f7862",
+   "assetName": "冷链与临期食品台账体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5a6e7b5a-d7b6-464a-b7c4-81c8c8ec0309.jpg",
+   "assetDescription": "卖出一件过期食品就是五万起罚，但出事前那张台账往往连「哪批快到期」都算不出来——没有生产日期、保质期三种写法、临期没标识。本技能按生产日期加速度推算真实到期日，揪出已过期仍在架的、算出该预警的临期批次，并按食品安全法第53条核进货查验七要素。只读表。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Ru0nL8cIPEm4b26omqjBYn&sig=Zlg_Lc0i-hyIbYli",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/usD6owWCmR8syAv28hDGCO.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:24Z",
+   "updatedAt": "2026-12-29T23:08:24Z"
+  },
+  {
+   "channelId": "59896",
+   "shareCode": "McJqXyRiM14ZO3Sbn2Mi5j",
+   "capabilityType": "skill",
+   "assetId": "os_60363e358247efce",
+   "assetName": "供应商档案合规体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c794462c-dbe3-4b92-a98d-328ca2740702.jpg",
+   "assetDescription": "合格供方名录最容易在「每行都填满」里蒙混过关：执照早过期两年、判了不合格的还在名录、食品类只有执照没许可证。本技能逐行挑十六类问题：缺名称或信用代码、执照无到期日、执照或资质已过期、临期未预警、重复建档、不合格仍在册、超一年未复评、无采购负责人。只读",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=McJqXyRiM14ZO3Sbn2Mi5j&sig=mz0rLSPfl2WFvG5v",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/0xCVocxun22yX63g9rB6Sz.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:24Z",
+   "updatedAt": "2026-12-29T23:08:24Z"
+  },
+  {
+   "channelId": "59895",
+   "shareCode": "sKEwQFtLqIqM8uM35Uy94K",
+   "capabilityType": "skill",
+   "assetId": "os_b78f6a4eb14db8d9",
+   "assetName": "预付卡合规体检",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/263ad923-13fa-40ce-9050-5ec6c0f92741.jpg",
+   "assetDescription": "记名卡写了有效期、不记名卡只有一年、单卡余额按面额算超没超 —— 这三条最容易让门店在检查里栽。本技能按商务部令第18、19条和最高法2025年解释逐张卡核：限额、有效期、赠送金额是否单列、退款条款是否写成无效条款，每条标条款号。只读表，不改文件。",
+   "partyId": "ent_iaqyrz89",
+   "developerNickname": "丘山录工作室",
+   "developerAvatarUrl": null,
+   "developerBio": "丘山录工作室是了凡云工作室的开发者品牌，聚焦中小企业交出去之前的自查：报销与票据、用印与合同、人事交接、证照许可、食品安全与特种设备。技能翻表、专家判人，全部本地只读、零依赖，装完跑一条命令即可自证。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=sKEwQFtLqIqM8uM35Uy94K&sig=9SBFPPSzoGyjkyhV",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/KZgkIPmzPRBIYMHDFMqRD2.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:23Z",
+   "updatedAt": "2026-12-29T23:08:23Z"
+  },
   {
    "channelId": "59347",
    "shareCode": "r94gRnwCFUq6904wgnl8KV",
@@ -9347,11 +10130,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ffVbVjkejVApjIiqrPu08f&sig=ASO5FXOmSHnR44Ts",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-29T05:38:33Z",
-   "updatedAt": "2026-12-29T05:38:33Z"
+   "updatedAt": "2026-12-29T23:17:17Z"
   },
   {
    "channelId": "57988",
@@ -9371,11 +10154,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=itGrfJUEOXpDNdTGqeGHCZ&sig=ZK_lw-M2bwe0gb1w",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-28T09:35:09Z",
-   "updatedAt": "2026-12-28T09:35:09Z"
+   "updatedAt": "2026-12-29T23:17:15Z"
   },
   {
    "channelId": "57136",
@@ -9395,11 +10178,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=3w3nyJQAluVNH3BOfi7FR9&sig=iPUrDIKKj6snkjSc",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-27T12:00:26Z",
-   "updatedAt": "2026-12-27T12:00:26Z"
+   "updatedAt": "2026-12-29T23:17:16Z"
   },
   {
    "channelId": "56515",
@@ -9419,11 +10202,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=pNPnYcETPGJeq1BFGsJt57&sig=_JxEObKZG_GKrmVw",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-26T11:20:25Z",
-   "updatedAt": "2026-12-26T11:20:25Z"
+   "updatedAt": "2026-12-29T23:17:16Z"
   },
   {
    "channelId": "55659",
@@ -9467,11 +10250,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=h19Bv794D7DOFrM1zIMwod&sig=Csej_znfg6VTSOTl",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-24T06:00:10Z",
-   "updatedAt": "2026-12-24T06:00:10Z"
+   "updatedAt": "2026-12-29T23:17:17Z"
   },
   {
    "channelId": "53141",
@@ -9539,11 +10322,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=vd7RYl1ZTniygM3qu6kejF&sig=91ehrzLkCsg-1Gef",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-21T21:44:24Z",
-   "updatedAt": "2026-12-21T21:44:24Z"
+   "updatedAt": "2026-12-29T23:17:17Z"
   },
   {
    "channelId": "39094",
@@ -9819,6 +10602,2268 @@
    },
    "createdAt": "2026-11-10T14:50:52Z",
    "updatedAt": "2026-11-10T14:50:52Z"
+  },
+  {
+   "channelId": "59999",
+   "shareCode": "fV8OEwb5E563s5rpvtS46M",
+   "capabilityType": "skill",
+   "assetId": "os_648750833f6c4f46",
+   "assetName": "耕地占用税与土地闲置费测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0d8feff3-4a08-4f95-b6df-aec2fc6e7a3f.jpg",
+   "assetDescription": "拿了地算不清先交多少税、闲置罚多少。占地税按省级决定的到区县真实税额乘面积，基本农田加成150%、学校医院免征、公路水利减按2元自动处理；闲置满一年按价款20%计费，满两年无偿收回。随包山东137个县级单位税额。只读离线。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=fV8OEwb5E563s5rpvtS46M&sig=nueK0pGPfdhmkXly",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/u3awkniirLQ92rvCfheyrA.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:09Z",
+   "updatedAt": "2026-12-29T23:09:09Z"
+  },
+  {
+   "channelId": "59998",
+   "shareCode": "NOCbXfhO7CIKxYC02ulzPW",
+   "capabilityType": "skill",
+   "assetId": "os_8b43614a06f1bc83",
+   "assetName": "注册资本出资期限倒排",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b6b0094b-e36b-4a8f-9f9f-f6625c067cbc.jpg",
+   "assetDescription": "2024年6月30日前设立、认缴期限超五年的有限公司，须在2027年6月30日前改成五年内；缴足最晚到2032年6月30日。这两个日期常被混成一个。本技能按成立日与章程期限倒排改章程、缴足、公示三个日期，六种情形分开判。只读离线。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=NOCbXfhO7CIKxYC02ulzPW&sig=eQdIE8E_a51f1DFd",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/VYPK10BBOw7HbwarFUV5xj.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:08Z",
+   "updatedAt": "2026-12-29T23:09:08Z"
+  },
+  {
+   "channelId": "59997",
+   "shareCode": "iYFEQRzd4VJKUhflwHMNUD",
+   "capabilityType": "skill",
+   "assetId": "os_48da3589d5b008c5",
+   "assetName": "开业前许可事项自查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/2a649529-9573-4e3a-9f09-044204e1b164.jpg",
+   "assetDescription": "开店前先弄清哪几本证要办、找谁办。输入「开餐馆」「开药店」这类说法，查出该业态在负面清单（2025年版）下要办的许可证与主管部门，并点明边界：只卖预包装食品只需备案、生活美容不需许可但打针算医美、卖烟要单独办证。含24场景与414条许可全量检索。只读离线。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=iYFEQRzd4VJKUhflwHMNUD&sig=t4KjBYfiMggG8loW",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/1RMrfRREpOCD9pockTGlpK.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:08Z",
+   "updatedAt": "2026-12-29T23:09:08Z"
+  },
+  {
+   "channelId": "59996",
+   "shareCode": "BCibZZhczwqBKHIIGLO944",
+   "capabilityType": "skill",
+   "assetId": "os_a6206a5cae6eb9fc",
+   "assetName": "出资期限自查-免费版",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b1c1e76a-0bc0-48ba-88bb-a9115ce6bf01.jpg",
+   "assetDescription": "新公司法要求五年内缴足，但改不改章程只看一个日期：章程写的出资期限在2032年7月1日及之后就要改，之前不用改，与哪年成立无关。输入主体类型、成立日期和章程期限，一条结论告诉你要不要动章程，再列出下一步做什么。免费自查。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=BCibZZhczwqBKHIIGLO944&sig=7-RkKgi6bbwBhgs2",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/VeaknmerRLPAkVSH6AxpV6.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:07Z",
+   "updatedAt": "2026-12-29T23:09:07Z"
+  },
+  {
+   "channelId": "59995",
+   "shareCode": "RhiaZf3SpGeis8dOJydVX0",
+   "capabilityType": "skill",
+   "assetId": "os_a31c83e769a02b8b",
+   "assetName": "药品行政处罚罚款测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5bc44adf-95d1-4abe-a906-535a1f6d0ebb.jpg",
+   "assetDescription": "药店卖出过期药，货值5000元，罚款十万还是百万？零售最低基数1万元、生产批发10万元，假药15–30倍、劣药10–20倍，同一货值能差二三十倍。按第98条四类假药七类劣药认定，套第115至118条算出区间。只读离线零依赖。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=RhiaZf3SpGeis8dOJydVX0&sig=kuPEV3M4qtTilzuW",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/h5XuTseOiYM1n1ZZkSiTmD.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:07Z",
+   "updatedAt": "2026-12-29T23:09:07Z"
+  },
+  {
+   "channelId": "59994",
+   "shareCode": "v7BFDXTNdxUzFYfOf7XG1J",
+   "capabilityType": "skill",
+   "assetId": "os_6c9790c5e233b960",
+   "assetName": "税费减免与缓缴资格速判",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ddb4d2ff-4544-4447-bfd2-823be6282e56.jpg",
+   "assetDescription": "小型微利所得税、个体户经营所得减半、先进制造业加计抵减、延期缴税、留抵退税，五条政策各有各的硬门槛和到期日。把应纳税所得额、人数、资产填进去，一条一条告诉你符不符合，门槛差 1 元也照实说。判不了的时候只写判不了，不给绿灯。免费自查，离线运行。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=v7BFDXTNdxUzFYfOf7XG1J&sig=BL-4oqSt9p1bKSYg",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/mWAb8XKdnOhwaoKI5iFWQu.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:07Z",
+   "updatedAt": "2026-12-29T23:09:07Z"
+  },
+  {
+   "channelId": "59993",
+   "shareCode": "qikRTXgGOI2aVEnWAhisTt",
+   "capabilityType": "skill",
+   "assetId": "os_34206eafd5069b0a",
+   "assetName": "社保基数与四事项绑定自查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/7c334493-8474-4225-b9a6-963bc417893d.jpg",
+   "assetDescription": "把基本工资当社保缴费基数，是最常见也最贵的错误。奖金津贴补贴都要并进去。四项自查各给一句结论：基数口径对不对、五险齐不齐和谁掏钱、30 日登记有没有超、欠缴要补多少滞纳金和罚款区间。每一项都点出决定结论的那个数字，缺数据只说判不了。免费自查，离线运行。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=qikRTXgGOI2aVEnWAhisTt&sig=pa3fcluS992kEo-6",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/cROiiQilJQMHFF80fAecqK.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:06Z",
+   "updatedAt": "2026-12-29T23:09:06Z"
+  },
+  {
+   "channelId": "59992",
+   "shareCode": "4Su53iosViESNkjiW2lIYL",
+   "capabilityType": "skill",
+   "assetId": "os_8d62dfd09a9ac26a",
+   "assetName": "医疗器械与化妆品处罚金额测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/1fbad1bf-71b7-45e2-907c-77dc6f6bfd36.jpg",
+   "assetDescription": "医疗器械与化妆品处罚金额测算：同一条检查记录，套第 81 条是 5 万起、套第 84 条是 1 万起，差一个数量级。本技能按两部条例的罚则分档，再用药监裁量规则把区间收窄到阶次，给出每条罚多少钱；先责令改正的条款单列、改正期内不计罚款。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=4Su53iosViESNkjiW2lIYL&sig=fCvWjuGcZD1qTDRN",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/5thsgp4svr4meDaZJi24t4.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:06Z",
+   "updatedAt": "2026-12-29T23:09:06Z"
+  },
+  {
+   "channelId": "59991",
+   "shareCode": "AxQoEz8hFTSiwF0t45pX70",
+   "capabilityType": "skill",
+   "assetId": "os_1ec2b4b79db39ce9",
+   "assetName": "旅行社与旅游市场处罚金额测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8d42b1eb-6104-41ca-a0bb-1eac78562741.jpg",
+   "assetDescription": "旅行社与旅游市场处罚金额测算：同样的检查单，第 96 条是 5 千至 5 万，第 98 条是 3 万至 30 万，而第 97 条的分界是违法所得 5 万、不是 10 万。本技能按旅游法第九章分档，再把幅度切成从轻、一般、从重三段，给出每条罚多少钱。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=AxQoEz8hFTSiwF0t45pX70&sig=LPjYqHazpJrzAERv",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/sBrxkiHj3K25OFkggWdIdE.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:05Z",
+   "updatedAt": "2026-12-29T23:09:05Z"
+  },
+  {
+   "channelId": "59990",
+   "shareCode": "uuQBKfMOnjIHwMtfHcJ6Ga",
+   "capabilityType": "skill",
+   "assetId": "os_15e03237d66f9c53",
+   "assetName": "偷税罚款与追征期测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/08836837-3305-4a36-9a5d-bc975d7c6e91.jpg",
+   "assetDescription": "少缴了一笔税，先要判清四件事：税款还能不能追、罚款还能不能罚、滞纳金算多少、罚款区间多宽。偷税不受追征期限制，罚款却卡五年时效——八年前的账税款照追、罚款已不能罚。按九类行为分别套第52/63/64/65/69/86条，附2026一审稿双口径。只读离线零依赖。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=uuQBKfMOnjIHwMtfHcJ6Ga&sig=PqF2KhFbRna3zjzx",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/agoZQkNN9GAec7OR3e2qiL.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:05Z",
+   "updatedAt": "2026-12-29T23:09:05Z"
+  },
+  {
+   "channelId": "59989",
+   "shareCode": "DOXLOHWKzHPxotw0RDFoGV",
+   "capabilityType": "skill",
+   "assetId": "os_19b82673dbfe6fdb",
+   "assetName": "契税与滞纳金测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/522bd886-c265-4b02-8d00-5e4597806a1f.jpg",
+   "assetDescription": "契税交多少，看的是纳税义务发生那天。2021年9月1日前签的合同按暂行条例十天申报，逾期按日万分之五计滞纳金；之后按契税法，登记前缴不产生滞纳金。住房优惠按缴税时点算，2023年网签、2024年12月后缴仍可按1%。按合同日与缴税日分段算。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=DOXLOHWKzHPxotw0RDFoGV&sig=xvdAZ0RTV-i_eP-5",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/LgUDcG3i28e0QmlWiRWOvH.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:05Z",
+   "updatedAt": "2026-12-29T23:09:05Z"
+  },
+  {
+   "channelId": "59988",
+   "shareCode": "XqkiI2rLXAH75qg61k8AUH",
+   "capabilityType": "skill",
+   "assetId": "os_8da7ba854a48e857",
+   "assetName": "行政处罚追责时效自查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/575ff035-4ec6-4127-a273-dae60884e4da.jpg",
+   "assetDescription": "罚多少先放一边。行政处罚法第三十六条：违法行为二年内未被发现，不再给予行政处罚；涉及公民生命健康安全、金融安全且有危害后果的，延长到五年。有连续或继续状态的，从行为终了之日起算，不是从开始那天算。填日期就给结论和具体届满日，缺数据只说判不了。免费离线。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=XqkiI2rLXAH75qg61k8AUH&sig=Fqf8j5m8KTNZOBBM",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/qQGl9vr5BpMzhFxDY7Yr3k.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:04Z",
+   "updatedAt": "2026-12-29T23:09:04Z"
+  },
+  {
+   "channelId": "59987",
+   "shareCode": "mrS8gj1XoBU2SLRKfcmPbo",
+   "capabilityType": "skill",
+   "assetId": "os_55d42b50ace6ddaa",
+   "assetName": "产假津贴差额与补足测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b7681339-25e1-4224-9445-56e8c7af4ae1.jpg",
+   "assetDescription": "产假津贴按单位上年度职工月平均工资计发，不是本人工资。工资高于单位均值的，产假期间会少拿一截。补不补差，国家没有统一条文，各地口径相反。本工具按法定天数逐档算津贴、本人应得、差额与超额，口径待定不替你选边；单位基数拿不到就直说，不给 0 冒充结果",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=mrS8gj1XoBU2SLRKfcmPbo&sig=YBI1_M2grleFX-LK",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/AyDycMus0OgMKTc5l5KhuM.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:04Z",
+   "updatedAt": "2026-12-29T23:09:04Z"
+  },
+  {
+   "channelId": "59986",
+   "shareCode": "C2wI6SXBC7AuCJgm5GjZO7",
+   "capabilityType": "skill",
+   "assetId": "os_e55389badbecfb6a",
+   "assetName": "QSL质保金返还期测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/01c11769-64e3-443e-a089-56630f41c9f7.jpg",
+   "assetDescription": "质保金拿不回来，卡在三个日期和一条比例上。缺陷责任期一般一年、最长两年，因发包人原因不验收的，提交验收报告满九十天自动起算。到期后先提返还申请，十四天核实、核实后十四天返还；催告后仍不答复视同认可。预留比例不得高于结算总额的百分之三，超收部分可主张返还。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=C2wI6SXBC7AuCJgm5GjZO7&sig=d_qogC6s2PIVZj-e",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/QBZXOP4fda03L6iQ9JFznS.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:03Z",
+   "updatedAt": "2026-12-29T23:09:03Z"
+  },
+  {
+   "channelId": "59985",
+   "shareCode": "8c5ujfnK492kJ3uGKJ1XfQ",
+   "capabilityType": "skill",
+   "assetId": "os_5ce777ac00efaedd",
+   "assetName": "股东借款视同分红个税测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/62a6c60f-3899-4ac4-93b4-15fccae7b4f9.jpg",
+   "assetDescription": "股东借款年度终了既不归还又未用于经营，视同红利分配。最容易错的是括号里那六个字：个独与合伙被排除在百分之二十之外，须并入经营所得按五级累进计税，两者差额可达十几万。工具逐要件判定是否构成，对排除主体拒按比例税率，且不全按边际税率乘单笔金额。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=8c5ujfnK492kJ3uGKJ1XfQ&sig=q1Plzcy9oLjCGwhf",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/B9tjy2j4jjAnIzyChwT2vt.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:03Z",
+   "updatedAt": "2026-12-29T23:09:03Z"
+  },
+  {
+   "channelId": "59984",
+   "shareCode": "m2bFPXCIL3nL4AxJdOtqMq",
+   "capabilityType": "skill",
+   "assetId": "os_ff940e11dbba6573",
+   "assetName": "外籍津补贴免税与扣除择一",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/197e9038-051d-496e-9c91-adfc3490778f.jpg",
+   "assetDescription": "外籍个人在津补贴免税与专项附加扣除之间只能二选一，选错一整年多缴上万税，而且一个纳税年度内不得变更。工具按八项补贴逐项判定能否免税，把两条路径的年度税额各算一遍，直接告诉你该选哪条、差多少钱，并给出临界点：补贴少到什么程度就不值得为它放弃扣除。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=m2bFPXCIL3nL4AxJdOtqMq&sig=jOuc0A9X23zUbXZp",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/blIHHRRAp5kIiVipZNVgxL.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:03Z",
+   "updatedAt": "2026-12-29T23:09:03Z"
+  },
+  {
+   "channelId": "59983",
+   "shareCode": "Vog2tVkh0WS41YFUScGKgp",
+   "capabilityType": "skill",
+   "assetId": "os_227fe37dc37f283f",
+   "assetName": "研发费用加计扣除测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d4f997d3-122a-4a64-b7b6-2a969453de5d.jpg",
+   "assetDescription": "研发加计扣除最易错三处：其他相关费用限额的分母是可加计总额本身，直接乘百分之十会算小；委托境外研发先按八成计入，再受境内符合条件费用三分之二限制；所得额不足时加计了也未必节税。工具逐科目归集并逐条给依据，集成电路按一百二十档，超二零二七年底自动回落。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Vog2tVkh0WS41YFUScGKgp&sig=WGWbcNfL7oFEA2oa",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/R9zgP9wt5qZeADQnZKe4Ve.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:02Z",
+   "updatedAt": "2026-12-29T23:09:02Z"
+  },
+  {
+   "channelId": "59982",
+   "shareCode": "2jMma6To2MANHglNXKZY6x",
+   "capabilityType": "skill",
+   "assetId": "os_c1cc62e02de01285",
+   "assetName": "快递丢失损毁赔偿核定",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ce50d7e1-5778-407f-969a-6e28012a0271.jpg",
+   "assetDescription": "快递丢了先分是不是邮政：给据邮件未保价最高按资费三倍赔，12元运费只赔36元。快递企业不受三倍封顶，按实际损失主张但要自己举证价值。已保价按约定，部分损毁按比例。承运人故意、重大过失或未提示保价条款的，无权限额。按承运人类别分路，两口径并列露差额。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=2jMma6To2MANHglNXKZY6x&sig=BbSBFIvesiug4N_4",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ZRgTjKyqoiFUKfQn9XOlPF.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:02Z",
+   "updatedAt": "2026-12-29T23:09:02Z"
+  },
+  {
+   "channelId": "59981",
+   "shareCode": "J8N5HN5dLVyuxdM43r9cBc",
+   "capabilityType": "skill",
+   "assetId": "os_efbbba060f2cb174",
+   "assetName": "电信费用纠纷核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/606ed583-36e2-4511-bd9e-fd9af804a15e.jpg",
+   "assetDescription": "电信账单争议，钱分两笔走反方向。运营商该赔你：装机逾期每日按安装费1%付违约金，障碍城镇48小时农村72小时修不好免收障碍期间月租，施工中断按天减免。你该付运营商：欠费每日3‰。另有巨额费用超5倍的告知义务。四项分开算整数分，绝不混算，给出净额。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=J8N5HN5dLVyuxdM43r9cBc&sig=6gAvnVfCMfFiQ8YP",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/mxKFwsME2mG86YyrQQHIv0.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:01Z",
+   "updatedAt": "2026-12-29T23:09:01Z"
+  },
+  {
+   "channelId": "59980",
+   "shareCode": "J1LMOGbbsEHLDvNd8tLISI",
+   "capabilityType": "skill",
+   "assetId": "os_c97c9d6d0c20eb65",
+   "assetName": "通信维权时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9f43c745-bb68-438c-9e1d-9ce1541a91bf.jpg",
+   "assetDescription": "通信投诉有二十个会过期的时限，其中几组极容易混。两个「五个月」尤其麻烦：一个决定你还能不能申诉，一个决定话费详单纯粹留不留下。本工具逐条算出到期日，工作日真跳周末，月末真按自然月末，再把四组最易混的成对列出。全程不给任何金额。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=J1LMOGbbsEHLDvNd8tLISI&sig=D5t9RH_9AB-ABnBn",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/kn5L7mD5aV39mOI4QvR5WH.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:00Z",
+   "updatedAt": "2026-12-29T23:09:00Z"
+  },
+  {
+   "channelId": "59979",
+   "shareCode": "fCHowAy7zeo4GKZtXLneV2",
+   "capabilityType": "skill",
+   "assetId": "os_87c95906d8237108",
+   "assetName": "增值业务扣费与异常话费核查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/3209d7e5-1e9e-4b71-b3f2-72db2decdac5.jpg",
+   "assetDescription": "手机账单里冒出的增值业务，先判一件事：运营商有没有拿到你的明确同意。现行口径是短信回复、验证码、签字三选一，默认勾选不算。再看办理凭证是否含名称、资费、计费方式、生效时间四项。按未同意部分累计应退金额，并按三倍加五百元下限测算赔偿上限。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=fCHowAy7zeo4GKZtXLneV2&sig=l1mQWal_d1MxJR-i",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/IVz7JJmMwtuklHbDtjkwTY.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:09:00Z",
+   "updatedAt": "2026-12-29T23:09:00Z"
+  },
+  {
+   "channelId": "59978",
+   "shareCode": "xNOSNlPqgwAz3PUKZjYeXN",
+   "capabilityType": "skill",
+   "assetId": "os_8aa3421072e1dbb3",
+   "assetName": "手机套餐超套与合约违约金核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/510159cb-75c7-43a5-9ac2-368de414a289.jpg",
+   "assetDescription": "手机账单争议先分清两笔钱。超套费是超出量乘单价，按KB精确折算到分；合约违约金是已享受补贴按剩余月数摊回，赔付比例必须先看协议原文，没有全国标准。另有一条硬判据：消费提醒记录须留五个月，运营商拿不出记录就难以证明提醒过。附调详单与申诉时限。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=xNOSNlPqgwAz3PUKZjYeXN&sig=EqhuNd2UA0UmM-be",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/qyvhoZK2b4mSAlWFtrYCKL.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:59Z",
+   "updatedAt": "2026-12-29T23:08:59Z"
+  },
+  {
+   "channelId": "59977",
+   "shareCode": "Q2vnHR8cBfJKHgXfNNTHDB",
+   "capabilityType": "skill",
+   "assetId": "os_01c5615908fbb5f6",
+   "assetName": "车检过户费用核对",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/88fbfb68-a213-4da3-ac4d-b111f9167bb0.jpg",
+   "assetDescription": "车检费已市场化，牌证工本费却全国统一。这张单子该分三类看：甲类多收一分都算违规，乙类只能查有没有明码标价与一次收费，丙类不得强制。另算年检周期、二手车经销0.5%增值税（分母是1.005不是1）、个人卖车的财产转让所得税。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Q2vnHR8cBfJKHgXfNNTHDB&sig=OfQust3PEDeojnCL",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ZwHijtFcAWDPi6oO8ULgq2.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:59Z",
+   "updatedAt": "2026-12-29T23:08:59Z"
+  },
+  {
+   "channelId": "59976",
+   "shareCode": "9NZ9lCJOsOJ83w933ErfEY",
+   "capabilityType": "skill",
+   "assetId": "os_b46fbc616e9206bd",
+   "assetName": "婚庆毁约退款核定",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/09ac5707-e999-4897-b390-73c811fb5200.jpg",
+   "assetDescription": "婚庆公司说不做了，定金能不能要双倍、已付的钱能退多少，关键看三件事：合同上写的是定金还是订金、实际付的钱有没有超过合同额的两成、对方能不能拿出不可抗力的证据。本工具按层核验，算出有效定金、应退金额与可另主张的差额，并提示定金与违约金只能择一主张。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=9NZ9lCJOsOJ83w933ErfEY&sig=wdXjHK4GY2694q0R",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/sM12Uyks1ylbIpVX1TqecL.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:59Z",
+   "updatedAt": "2026-12-29T23:08:59Z"
+  },
+  {
+   "channelId": "59975",
+   "shareCode": "uyJePmiFLL1IA2WJZVWa1L",
+   "capabilityType": "skill",
+   "assetId": "os_c4c47044ed288685",
+   "assetName": "手机电脑维修报价与配件真伪核对",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/022a9f9d-bb0e-482e-b378-515963e12471.jpg",
+   "assetDescription": "手机电脑修完，账单比报价高、配件说不清真假，哪些钱可以不付？关键看三点：修之前明码标价没有、换的是不是假冒配件、有没有构成欺诈。本工具按明码标价规定、家电维修管理办法与消保法第五十五条逐层核算，算出可拒付金额、可退配件费和可主张的赔偿，并标明需检测认定的结论。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=uyJePmiFLL1IA2WJZVWa1L&sig=e4onwZQrmwo-SuR1",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/EE9qYNtoEXH3HLXCTt5diY.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:58Z",
+   "updatedAt": "2026-12-29T23:08:58Z"
+  },
+  {
+   "channelId": "59974",
+   "shareCode": "OXkY6pD5JJ1HGTmp6yv0pq",
+   "capabilityType": "skill",
+   "assetId": "os_a954a07d6300de48",
+   "assetName": "医美项目中止退费核对",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5b127cce-06a7-4146-8339-5a0f24d9c562.jpg",
+   "assetDescription": "医美项目做到一半不想做了，或者机构不做了，剩下的钱能退多少，关键看三点：中止是不是消费者的原因、已做次数按折扣价还是原价折算、按原价算出的金额超过预付款时怎么办。本工具只核对退款金额与未做次数，按法释〔2025〕4 号逐层核算，不做效果评价与医疗建议。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=OXkY6pD5JJ1HGTmp6yv0pq&sig=U09sqJR6yDdL4nRC",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/gWiNF9vZheVAdITuSWjQ4b.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:58Z",
+   "updatedAt": "2026-12-29T23:08:58Z"
+  },
+  {
+   "channelId": "59973",
+   "shareCode": "nIh6Uwk6hUmLGYGtNelzPW",
+   "capabilityType": "skill",
+   "assetId": "os_70dfff825258230d",
+   "assetName": "居家消费纠纷该找谁·路径分流",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b7025d83-6141-4b99-979a-951c3f0bcc09.jpg",
+   "assetDescription": "家里遇上消费纠纷不知道该找谁：水电燃气、宽带通信、物业小区、快递配送、家政服务、家用商品退换六类，一次给出该走哪条路、什么期限到期、要备哪些材料。本工具只做路径分流与时效提醒，不算金额、不给法律意见、不代写文书，具体退多少请用对应的算钱工具。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=nIh6Uwk6hUmLGYGtNelzPW&sig=n3Ang4e6ZDlvcUk6",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/144QeDwFUwm6iseBHXuZVC.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:58Z",
+   "updatedAt": "2026-12-29T23:08:58Z"
+  },
+  {
+   "channelId": "59972",
+   "shareCode": "huHAW70jf5NKFshFE0nOAp",
+   "capabilityType": "skill",
+   "assetId": "os_178ddb5e6a626402",
+   "assetName": "家装保修与维权时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/34091ea2-7159-4596-94e5-c6fb702b6488.jpg",
+   "assetDescription": "家装纠纷最常见的失败不是算错钱，是把期限拖过了。本工具逐条算出十一个法定期限的到期日：二年一般保修、五年防水、六个月举证责任、三年诉讼时效、12315 六十日调解，月份按真实月末收敛、工作日真跳周末，并标出四组最易混的成对期限。全程不出现金额、不给法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=huHAW70jf5NKFshFE0nOAp&sig=u2i3yzEQex463eQE",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/gf2xENRnC1DPdr3xizuHGN.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:57Z",
+   "updatedAt": "2026-12-29T23:08:57Z"
+  },
+  {
+   "channelId": "59971",
+   "shareCode": "kWubnTGq1s5PmbhlUdJ8zQ",
+   "capabilityType": "skill",
+   "assetId": "os_9e8c7a255d96f18a",
+   "assetName": "空调家电安装收费逐项核减",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ad33332c-fda3-407a-a2a9-4843aaf47e69.jpg",
+   "assetDescription": "装空调师傅列出一串费用：打孔、高空、加长铜管、支架。本工具拿官方公开的空调安装「最高入围价格」逐项比对，超出基准的每一项标出差额、未在施工前标明的项目按明码标价规定标为可拒付、同一项目收两次标为重复收费，全部算到分。只做比价核减，不判能不能收、不预测投诉结果。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=kWubnTGq1s5PmbhlUdJ8zQ&sig=z8B5XNmqKnnqlaK2",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/fHP8zs8Rev5U6hJVQ0LEDL.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:57Z",
+   "updatedAt": "2026-12-29T23:08:57Z"
+  },
+  {
+   "channelId": "59970",
+   "shareCode": "fuFI0yXteG8YH4NU5wbE3Z",
+   "capabilityType": "skill",
+   "assetId": "os_f1ef3c5fc108b410",
+   "assetName": "家装保修期与工期违约金精算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/fcb6ec43-c15c-4d1c-999b-7590fad3d505.jpg",
+   "assetDescription": "装修扯皮卡在两个数字上：保修二年、防水五年，都从竣工验收合格之日起算；逾期完工违约金按日标准乘逾期天数。本工具逐项算到分，月末按真实月份收敛，支持按日标准、按日万分比、固定总额三种口径，并标注「过分高于损失可请求适当减少」这项权利存在，但不替你判断能减多少。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=fuFI0yXteG8YH4NU5wbE3Z&sig=JB1elqL-yE6QuRFi",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/3lXIEnqHNUWXx2fkEr6nwE.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:56Z",
+   "updatedAt": "2026-12-29T23:08:56Z"
+  },
+  {
+   "channelId": "59969",
+   "shareCode": "3p9B4le5iVwnkbqKeayeS8",
+   "capabilityType": "skill",
+   "assetId": "os_327abc32e24c65df",
+   "assetName": "物业费欠费滞纳金与诉讼时效核查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5301908e-72ab-4a42-b43e-e17c4e9a0048.jpg",
+   "assetDescription": "物业费欠了几个月，滞纳金按每日千分之三算到底合不合规？填月费、欠费月数、逾期天数和合同日比例，算欠费本金、滞纳金、折年化利率、超没超实际损失 30% 的调减线，再逐期切出三年时效。不内置任何城市标准，全按你的合同填，只算账。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=3p9B4le5iVwnkbqKeayeS8&sig=6MBHwLHo6rJv8Oyv",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/zN4lYReLxjiNNYF9fwdvfI.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:56Z",
+   "updatedAt": "2026-12-29T23:08:56Z"
+  },
+  {
+   "channelId": "59968",
+   "shareCode": "9yFukTj1NtRl99Hrk8XQHX",
+   "capabilityType": "skill",
+   "assetId": "os_fea531223e42807d",
+   "assetName": "装修保证金退还扣款逐项核减",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/f698d6a5-c8d7-40e2-bb9b-152d3694b7df.jpg",
+   "assetDescription": "装修完了物业扣押金，扣的哪些能扣、哪些不能扣？填押金和扣款项（损坏修复、违规整改、冲抵物业费、装修管理服务费、电梯使用费、罚款），标有没有证据、有没有书面通知，逐项判可扣或不能扣，汇总可扣与不能扣金额，算出应退押金。不内置任何物业扣款标准，只算账不评条款效力。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=9yFukTj1NtRl99Hrk8XQHX&sig=CZDpLcefCz3Wm4eH",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/AtRxZkbEJwvTcMW8d6t5K6.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:56Z",
+   "updatedAt": "2026-12-29T23:08:56Z"
+  },
+  {
+   "channelId": "59967",
+   "shareCode": "6DnwSUqq3xOYi8ys4oVIFq",
+   "capabilityType": "skill",
+   "assetId": "os_49016afca53906c9",
+   "assetName": "空置房物业费核减与减免申请测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c5338e42-bb0f-47b2-800e-b8162c868cc9.jpg",
+   "assetDescription": "房子空着没住，物业费能不能打折、能减多少？填月费、空置月数、合同或当地政策给的折扣，算全额与折后差额，查空置满没满 6 个月、水电用量够不够低、书面申请材料齐没齐。不内置任何城市比例，按你的合同与政策填，只算账不评条款效力。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=6DnwSUqq3xOYi8ys4oVIFq&sig=EgMMxTfZ0aZh_rrj",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/YUOJEiXM7JSYAgagmRXDdL.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:55Z",
+   "updatedAt": "2026-12-29T23:08:55Z"
+  },
+  {
+   "channelId": "59966",
+   "shareCode": "4Ln1NTw2RMo2opdoPZrRor",
+   "capabilityType": "skill",
+   "assetId": "os_71a4dad6cf0514fb",
+   "assetName": "宽带与物业争议时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5dfbcdff-108c-4438-97ee-b551e91878f5.jpg",
+   "assetDescription": "宽带与物业争议到底什么时候到期？填事项和起算日，自动算截止日、剩余或逾期天数，并附法条依据。覆盖电信申诉 30 日、物业费三年时效、押金退还主张、12315 七个工作日受理、调解组织受理、行政复议等 12 个常用事项，工作日自动跳过周末。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=4Ln1NTw2RMo2opdoPZrRor&sig=jNTvzZlg1A35USe5",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/6SUI8GUqub6QdZAeBjvJno.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:55Z",
+   "updatedAt": "2026-12-29T23:08:55Z"
+  },
+  {
+   "channelId": "59965",
+   "shareCode": "ZMaAsdm9U70VvX0eOdHwdW",
+   "capabilityType": "skill",
+   "assetId": "os_e47f70b819593aa5",
+   "assetName": "火车票退票改签费核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8cd66ea6-ef78-4324-a78f-7bad9e64d889.jpg",
+   "assetDescription": "火车票退票改签到底扣多少钱？填票价、距开车小时数和受理日期，按国铁集团客运价格规则算退票费与改签费。覆盖开车前8天免退、48小时/24小时三档费率、改签5%/15%/40%、春运与开车后退改等特殊情形，并对照2026年12月28日新规前后的尾数规则差异。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ZMaAsdm9U70VvX0eOdHwdW&sig=VLcqK11lePfHLoqm",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/qMgQ8SnpgRToUhBysDYA0O.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:55Z",
+   "updatedAt": "2026-12-29T23:08:55Z"
+  },
+  {
+   "channelId": "59964",
+   "shareCode": "Hjjxwh89PpVv6n6AsplGTm",
+   "capabilityType": "skill",
+   "assetId": "os_fb9e484fc3b8c173",
+   "assetName": "网购七日无理由退货与退货运费核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b42a75fc-3520-4d4d-9715-38ec8990954c.jpg",
+   "assetDescription": "网购七天无理由从哪天起算？拆封查验算不算完好？填签收日、退货通知日、商品排除情形与完好标记，按消保法第二十五条和七日无理由退货暂行办法逐条判定能不能退、哪些情形不得拒绝，再算扣除退货运费、赠品款与满免活动运费后的应退货款，给出应退金额。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Hjjxwh89PpVv6n6AsplGTm&sig=bj5To3Kcq-JS3sCY",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/EUP12IIm55KxTj8pcf0YsE.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:54Z",
+   "updatedAt": "2026-12-29T23:08:54Z"
+  },
+  {
+   "channelId": "59963",
+   "shareCode": "7IOyBTkWSrsvMLFns5tJ9B",
+   "capabilityType": "skill",
+   "assetId": "os_87de833ca83953ed",
+   "assetName": "电费违约金与停电程序核查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/fff980f9-d971-4d5d-b8d3-98c304354861.jpg",
+   "assetDescription": "被停电了程序合规吗？欠电费违约金怎么算？填欠费额、用户类型、逾期日与交纳日，按供电营业规则第一百条日千分之一、千分之二、千分之三分段按日累加算违约金；再按第六十九至七十二条核查停电条件、三至七日停电通知书、提前三十分钟再通知、二十四小时恢复供电。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=7IOyBTkWSrsvMLFns5tJ9B&sig=HgrNzJ4E8hI1hpj3",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/PgynUa2bLutXgBa6JFCV9k.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:54Z",
+   "updatedAt": "2026-12-29T23:08:54Z"
+  },
+  {
+   "channelId": "59962",
+   "shareCode": "nOyHxHQ2HK1zz9Pyat5sLz",
+   "capabilityType": "skill",
+   "assetId": "os_147f7325ef27e9f6",
+   "assetName": "汽车三包与用暖维权时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ada592d1-79b3-495e-b180-01748c741cc0.jpg",
+   "assetDescription": "汽车三包与暖气维权最怕过期：提车7日退换、60日窗口、三包2年、包修3年、答复10工作日与完成20工作日、测温24小时、停热提前2日、暂停供热提前30日、12315受理7工作日与调解60日。填事项和起算日，算到期日与剩余或逾期天数，倒推型给最晚办理日。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=nOyHxHQ2HK1zz9Pyat5sLz&sig=9IOdw94oRuguUr0U",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/Vau9JIb7QNoVb2vVv6qFMh.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:53Z",
+   "updatedAt": "2026-12-29T23:08:53Z"
+  },
+  {
+   "channelId": "59961",
+   "shareCode": "Qd0qS3CwlTqlLYJ1zOsX26",
+   "capabilityType": "skill",
+   "assetId": "os_8735e85a4281616a",
+   "assetName": "燃气热水器安装收费逐项核减",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0215dcb0-7331-4db4-bec2-ae3b47a1297e.jpg",
+   "assetDescription": "装燃气热水器被收了点火费、开口费、燃气表具费？填一张收费单，逐项对照发改价格〔2019〕1131号、市场监管总局价格行为合规指南和《城镇燃气管理条例》，标出本就不得收的名目、算出必退合计与扣除应退后实际应付；清单外的列人工复核，不混入退款。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Qd0qS3CwlTqlLYJ1zOsX26&sig=U3tX_UP4QhPGVRjz",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/qjpgSTTeDmlemcD319LeNg.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:53Z",
+   "updatedAt": "2026-12-29T23:08:53Z"
+  },
+  {
+   "channelId": "59960",
+   "shareCode": "UFkpdL6e4Rzw22fAD0JMmx",
+   "capabilityType": "skill",
+   "assetId": "os_6c90d4edfe3b4fee",
+   "assetName": "网络货运平台抽成与到手核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c86d05db-5d84-49fb-ae01-9e5a890aea16.jpg",
+   "assetDescription": "一单500元运费，平台抽成15%，再扣209元月费，司机到手还剩多少？填运费、抽成率、月费与当月跑单数，算表面抽成率、含会员费的综合抽成率、到手金额和超上限差额。全国没有法定抽成上限，按平台公开承诺填上限对照，只算钱不判违法。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=UFkpdL6e4Rzw22fAD0JMmx&sig=k9DnU81oQoYuU1H1",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/SCF6lfxcTkK1kfBV4NNvQc.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:52Z",
+   "updatedAt": "2026-12-29T23:08:52Z"
+  },
+  {
+   "channelId": "59959",
+   "shareCode": "MZA0rHatIPhRTp7egsfuWs",
+   "capabilityType": "skill",
+   "assetId": "os_6760e0e4ab2311dd",
+   "assetName": "未成年人直播打赏退款测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a5aedd49-b00c-42b2-914e-8a6e38b26df0.jpg",
+   "assetDescription": "孩子偷用家长手机给主播打赏2万元，能退回多少？填打赏总额、孩子周岁、平台与监护人过错，出参考区间与上下限额、按推荐比例能退多少。未满8岁全额退，8岁以上按30%至70%区间随过错上下移。比例是司法实践参考，不是判决预测；不管平台是否违法、不代写投诉。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=MZA0rHatIPhRTp7egsfuWs&sig=rimP8hSLHtwAQVNd",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/D17Ig808ADx6fA1U4USNAH.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:52Z",
+   "updatedAt": "2026-12-29T23:08:52Z"
+  },
+  {
+   "channelId": "59958",
+   "shareCode": "HOuazzlqqII1Mz3GNrLVMz",
+   "capabilityType": "skill",
+   "assetId": "os_46fa02110657ca67",
+   "assetName": "演出票退票扣费核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8f7fa369-5152-416b-98c6-d9c0ce239031.jpg",
+   "assetDescription": "演唱会或演出票去不了、买错了，到底扣多少、能退多少？输入单张票价与距演出小时数，按梯次费率算出扣费与应退金额，核整单整退与实名限购，默认档为通用参考，可按票面规则自定义梯次，金额全走整数分，只算钱，不代替监管部门或法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=HOuazzlqqII1Mz3GNrLVMz&sig=oq7jr2k0X4nKyx9i",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/54D2mqk1eM3u221R2APFk9.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:51Z",
+   "updatedAt": "2026-12-29T23:08:51Z"
+  },
+  {
+   "channelId": "59957",
+   "shareCode": "rAm1htxr2d9FFpTO5FPceJ",
+   "capabilityType": "skill",
+   "assetId": "os_a0ca3a176432aa0b",
+   "assetName": "二手车调表事故车退一赔三测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0b5d5349-ca08-458d-97f3-8b09328ba8d3.jpg",
+   "assetDescription": "二手车调表或隐瞒事故，退一赔三到底赔多少、什么情况不成立？工具逐条核对欺诈五要件，区分经营者与个人偶发交易，算出退车款、三倍惩罚赔偿（车价×3、不足500按500）、合理使用补偿抵扣与过户检测等另计费用，金额全走整数分。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=rAm1htxr2d9FFpTO5FPceJ&sig=pN6J_BEzb4wZtk3z",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/e47SRIHShai3FIpcTusgPp.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:51Z",
+   "updatedAt": "2026-12-29T23:08:51Z"
+  },
+  {
+   "channelId": "59956",
+   "shareCode": "T9qdwlv7oYnqiyRMQZ9nAQ",
+   "capabilityType": "skill",
+   "assetId": "os_267caf1f921385cd",
+   "assetName": "航班延误超售行李赔偿测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ca56df2e-e596-48dc-87b8-22b362ae7d08.jpg",
+   "assetDescription": "航班延误、被超售拒载、托运行李丢失损坏，航空公司到底该赔多少？工具算行李赔偿（每公斤100元、随身3000元、取声明价值或实际损失的较小者），核超售是否先征集自愿者，按30分钟通报、2小时供餐、3小时下机判定机上延误义务，金额整数分。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=T9qdwlv7oYnqiyRMQZ9nAQ&sig=WK_aOW2tHcNpDgLP",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/IyRQYjp1hLSanR9iWHRK8X.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:51Z",
+   "updatedAt": "2026-12-29T23:08:51Z"
+  },
+  {
+   "channelId": "59955",
+   "shareCode": "JOi1feUrJ6ztykquPrSa9c",
+   "capabilityType": "skill",
+   "assetId": "os_afcc0607fdf5ee33",
+   "assetName": "停暖与低温退费测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/22156cf5-9a38-4512-93e3-e98f86ee46ff.jpg",
+   "assetDescription": "交了整季暖气费，结果停暖了、屋里不达标，该退多少？按地区分别算：北京用采暖费总额÷121天给日平均热费，停暖按天数退；低温分档40%、60%、100%；报停基本费北京30%、天津20%、山东不得收费。整数分计算，必须选地区，只做测算，不替代主管部门或法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=JOi1feUrJ6ztykquPrSa9c&sig=VHckBOkwNqoTDoNV",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/0hgkpDNl45UzX21EAbGvlS.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:50Z",
+   "updatedAt": "2026-12-29T23:08:50Z"
+  },
+  {
+   "channelId": "59954",
+   "shareCode": "Csc4MgLvtwTJx82VhdMLpU",
+   "capabilityType": "skill",
+   "assetId": "os_aef6a38d49ed1614",
+   "assetName": "商品房面积误差退补测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/8f5baee2-75a9-44e3-b165-78c8022cf890.jpg",
+   "assetDescription": "交房实测面积跟合同不一样，多出来的要不要补钱？少了的退多少、超3%是不是双倍返还？按《商品房销售管理办法》第二十条算清：误差比3%以内据实结算，超3%买受人有权退房，偏小超3%部分双倍返还；面积用平方毫米、金额用整数分，只做测算，不替代主管部门或法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Csc4MgLvtwTJx82VhdMLpU&sig=FWi9GBO1M_HyjFoo",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/pxGGX3HcX09D5vxd9ioj4S.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:50Z",
+   "updatedAt": "2026-12-29T23:08:50Z"
+  },
+  {
+   "channelId": "59953",
+   "shareCode": "tjcKE2n7ENJ2095K8keAJo",
+   "capabilityType": "skill",
+   "assetId": "os_0da867636c20dba4",
+   "assetName": "快递延误彻底延误赔偿测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/944d0aa2-9847-468a-ab14-20caa718294a.jpg",
+   "assetDescription": "快递迟迟不到，晚了几天算彻底延误、能赔多少？按国标分同城3天、省际7天、国际21天，超时即彻底延误；延误免本次服务费，彻底延误按丢失赔偿：保价按保价额与实际损失较低者赔，未保价按约定倍数×运费。整数分计算，只做测算，不替代邮政管理部门或法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=tjcKE2n7ENJ2095K8keAJo&sig=noox_iV70aK00ZNU",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/9hcj05TF4bb7A3mtzKZX5a.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:49Z",
+   "updatedAt": "2026-12-29T23:08:49Z"
+  },
+  {
+   "channelId": "59952",
+   "shareCode": "PXajz6mfDbO7lsXVuRSF37",
+   "capabilityType": "skill",
+   "assetId": "os_5c090dce867ec38e",
+   "assetName": "高温津贴与高温作业停工测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e2e13398-f29d-4ab2-9c6d-474cb64a6215.jpg",
+   "assetDescription": "高温天露天作业能拿多少高温津贴？按《防暑降温措施管理办法》40/37/35℃ 三档判当日作业时长上限与最高时段禁排，核 35℃ 以上室外或工作场所 33℃ 以上应发津贴，按当地月标准或日标准折算并查怀孕女职工、未成年工禁排。只做测算，不替代仲裁或法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=PXajz6mfDbO7lsXVuRSF37&sig=mF639G0DFgylAbcj",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/C9lM4muqMFZK9zAChG2jth.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:49Z",
+   "updatedAt": "2026-12-29T23:08:49Z"
+  },
+  {
+   "channelId": "59951",
+   "shareCode": "W069xG0dURzq856H4WdyWC",
+   "capabilityType": "skill",
+   "assetId": "os_71f3aea36ccac4ea",
+   "assetName": "生育津贴与产假待遇测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/1da0cabe-f2cd-43b4-af4e-1eed7050315d.jpg",
+   "assetDescription": "产假、流产、计生手术各休多少天？津贴按单位上年度职工月平均工资 ÷ 30 × 天数计，再与本人产假前工资比高低，高于本人的余额须付职工、低于的差额由单位补足，另算未参保归单位按产假前工资支付。只做测算，不替代仲裁或医保核定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=W069xG0dURzq856H4WdyWC&sig=XcgCz0gKU9amPGTy",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/lt07couoEXGVJD0DCTNJKh.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:49Z",
+   "updatedAt": "2026-12-29T23:08:49Z"
+  },
+  {
+   "channelId": "59950",
+   "shareCode": "GhCXcCOpZ0bl8RjYDhYr8k",
+   "capabilityType": "skill",
+   "assetId": "os_e11c1c55add8c08e",
+   "assetName": "未休年休假工资报酬测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5a21f9b5-05ff-4060-9817-1d970018a766.jpg",
+   "assetDescription": "年休假没休完能补多少钱？按《职工带薪年休假条例》三档天数（5/10/15 天）与新进单位折算、5 种不享受情形，算日工资（月工资 ÷ 21.75）与未休年休假 300% 工资报酬（额外 200%）及等额赔偿金。只做测算，不替代仲裁或法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=GhCXcCOpZ0bl8RjYDhYr8k&sig=YAcRGW5qILU-ty4v",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/3fsltUAZtoKOtIaHqbvBpP.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:48Z",
+   "updatedAt": "2026-12-29T23:08:48Z"
+  },
+  {
+   "channelId": "59949",
+   "shareCode": "ao2vyEw0sF4EVvNVoF0F9P",
+   "capabilityType": "skill",
+   "assetId": "os_0bd9a88b68618159",
+   "assetName": "消费欺诈与食品十倍赔偿测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/eef6db41-4d67-4abf-a7be-803433651d65.jpg",
+   "assetDescription": "商家欺诈或卖不安全食品，能索赔多少？按《消费者权益保护法》第 55 条算欺诈三倍（不足 500 元按 500）、按《食品安全法》第 148 条算价款十倍或损失三倍（不足 1000 元按 1000），择一取高，另列 7 种明知情形。只做测算，不替代法院认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ao2vyEw0sF4EVvNVoF0F9P&sig=jI5aXyDzbbwxuZCj",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/TyRSgYCbn8kjHYTsJhMb2V.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:48Z",
+   "updatedAt": "2026-12-29T23:08:48Z"
+  },
+  {
+   "channelId": "59948",
+   "shareCode": "38x6S92QRyqryUHvmA79DP",
+   "capabilityType": "skill",
+   "assetId": "os_beb65e080f14c222",
+   "assetName": "公积金提取资格与可提额度测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/4dd17b07-db69-402c-8815-6a0024d83d42.jpg",
+   "assetDescription": "公积金能不能提、能提多少？按 2026 年施行的修订版《住房公积金管理条例》判断：9 种可提情形、3 种可同时注销账户、可提额度 = min(账户余额, 限额)、月缴存额 = 月均工资 × 比例（下限 5%）、3 日决定时限。只做测算，不替代管理中心认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=38x6S92QRyqryUHvmA79DP&sig=dRRYarNPxx6lsCXY",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/Iue0Vn5W33YG8eaVLVTIW7.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:47Z",
+   "updatedAt": "2026-12-29T23:08:47Z"
+  },
+  {
+   "channelId": "59947",
+   "shareCode": "Le9RRE48ER1c4HIbp3LfME",
+   "capabilityType": "skill",
+   "assetId": "os_310ced1156fd46d9",
+   "assetName": "最低工资标准与工资差额测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/7ef8da7d-20a3-4110-9d31-aaa56f0f032d.jpg",
+   "assetDescription": "工资低于最低工资吗？按《最低工资规定》第 12 条先剔除加班费、特殊环境津贴、法定福利 3 项，再与当地月最低工资比出差额；给出第 13 条 1–5 倍赔偿金、逾期不付加付赔偿金与第 16 条 20% 经济损失扣除上限。只做测算，不替代仲裁认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Le9RRE48ER1c4HIbp3LfME&sig=uGrr18Uk-e8yTrQM",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/UsGpGH6fVALIkPvszam7dD.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:47Z",
+   "updatedAt": "2026-12-29T23:08:47Z"
+  },
+  {
+   "channelId": "59946",
+   "shareCode": "xf4GEb1JDiLFO462s06YeF",
+   "capabilityType": "skill",
+   "assetId": "os_06325e33e03e7865",
+   "assetName": "病假工资与医疗期测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b7311c8a-eb26-40f0-917d-28a006629b04.jpg",
+   "assetDescription": "生病请了病假，医疗期有多久、工资最低发多少？实际工作年限和本单位工作年限决定医疗期，3、6、9、12、18、24个月六档；再按累计病休周期核是否还在医疗期；病假工资不得低于当地最低工资标准的80%。整数分计算，只做测算，不替代人社部门或仲裁认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=xf4GEb1JDiLFO462s06YeF&sig=nEI9u8XoxWyrzRYO",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/GQLmxq9CI1h1bVF0vGNUiO.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:46Z",
+   "updatedAt": "2026-12-29T23:08:46Z"
+  },
+  {
+   "channelId": "59945",
+   "shareCode": "a3AGxOAKRI6AvFcnbqF5bX",
+   "capabilityType": "skill",
+   "assetId": "os_9e83db3a805f9cdb",
+   "assetName": "失业保险金领取期限与金额测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a94b5368-6510-417c-88e9-6b33d8152ee8.jpg",
+   "assetDescription": "失业了能领几个月、每月多少、总共能领多少？按《失业保险条例》累计缴费年限定领取期限三档，满1年不足5年12个月、满5年不足10年18个月、10年以上24个月；再次失业合并最长24个月；标准须高于当地低保、低于最低工资。只做测算，不替代社保经办机构认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=a3AGxOAKRI6AvFcnbqF5bX&sig=w8WtgvGsPfJ46_Nr",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/gG7MuWbWYfH3It82OLCV2F.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:46Z",
+   "updatedAt": "2026-12-29T23:08:46Z"
+  },
+  {
+   "channelId": "59944",
+   "shareCode": "XcW4yUtLWV0BjeCfWW76Bc",
+   "capabilityType": "skill",
+   "assetId": "os_cceb4e7094c953a1",
+   "assetName": "低保差额救助金测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/064204e4-05fc-4a0c-b10e-fddee88bca11.jpg",
+   "assetDescription": "全家月收入除以共同生活人口得人均月收入，与当地低保标准比，按「(标准 − 人均)× 人口」算每月低保金与全年合计，另判是否符合低保收入条件，以及无正当理由连续 3 次拒绝介绍工作时是否应停发。只做测算，不替代民政部门认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=XcW4yUtLWV0BjeCfWW76Bc&sig=5i1MWH898WFxTK2d",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/hebO1kHuAgsjIJfdopF4SH.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:46Z",
+   "updatedAt": "2026-12-29T23:08:46Z"
+  },
+  {
+   "channelId": "59943",
+   "shareCode": "GI3B7yyZPsCHJetTgp5ADu",
+   "capabilityType": "skill",
+   "assetId": "os_52240fe6b28de5b2",
+   "assetName": "丧葬费用兄弟姐妹分担测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9440f516-01b2-4b7c-94a4-911b736d9a15.jpg",
+   "assetDescription": "老人去世，丧葬费几万元，兄弟姐妹谁该出多少？本工具按《民法典》继承编算丧葬费分担：支持按人数均等、按扶养权重分摊、先用丧葬补助金或抚恤金冲抵后再分三种口径，金额走整数分、总和守恒、余数前若干人多 1 分；只算钱，不代替法院或调解组织认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=GI3B7yyZPsCHJetTgp5ADu&sig=YvdRyoMHMcHuuB7m",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/wmrKwhhzSLQElykyMWUXV4.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:45Z",
+   "updatedAt": "2026-12-29T23:08:45Z"
+  },
+  {
+   "channelId": "59942",
+   "shareCode": "wetOjP0G6sn66BudgmaZnJ",
+   "capabilityType": "skill",
+   "assetId": "os_286f6ff519a41f74",
+   "assetName": "婚约彩礼返还比例测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/00477273-5b41-43dc-8541-a875415cf638.jpg",
+   "assetDescription": "给了 18.8 万彩礼，婚没结成、或者领证没共同生活就离了，能要回多少？本工具按彩礼司法解释和婚姻家庭编解释（一）算：四种情形对应的法定态度（应当返还 / 法院裁量 / 一般不予支持），按你给的返还比例算金额，可扣嫁妆，金额走整数分；只算钱，不代替法院裁量。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=wetOjP0G6sn66BudgmaZnJ&sig=vlQSkgPQb-2H9JLu",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/2VcSFtiF0O2Ogak8NSbsmR.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:45Z",
+   "updatedAt": "2026-12-29T23:08:45Z"
+  },
+  {
+   "channelId": "59941",
+   "shareCode": "nQcwHpe68nkcApMYJocA0M",
+   "capabilityType": "skill",
+   "assetId": "os_151ecec26539f567",
+   "assetName": "法定继承份额与代位继承测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a6e8df8b-6d8d-4782-b0fc-7083cbe0f510.jpg",
+   "assetDescription": "老人留下一套房 300 万，法定继承人各分多少？大儿子先去世，孙子孙女能不能代位？本工具按《民法典》继承编算：第一顺序、第二顺序继承份额，子女先死其直系晚辈血亲代位，代位人只继承被代位人那一份，名额整数分分配总和守恒；只算份额，不代替法院或公证处认定。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=nQcwHpe68nkcApMYJocA0M&sig=ssrOeFs1ifbHzFoo",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/FoDYK6gwl4D50qGFMJKDBg.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:44Z",
+   "updatedAt": "2026-12-29T23:08:44Z"
+  },
+  {
+   "channelId": "59940",
+   "shareCode": "DryeE4VTG57hBIswOGFP5L",
+   "capabilityType": "skill",
+   "assetId": "os_d9ff6fd44b373fb8",
+   "assetName": "精神损害抚慰金六因素测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e023be54-cad7-4ad6-b23b-be2026537df3.jpg",
+   "assetDescription": "被侵权了精神损害抚慰金能主张多少？按法释〔2020〕17号第五条六因素做加权评分，折出参考指数与参考金额：先判是否成立（法人不赔、未达严重不赔），再算指数与金额。封顶参考额由你输入，全程整数分、四舍五入、合计守恒，只给参考值，不替代法官自由裁量。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=DryeE4VTG57hBIswOGFP5L&sig=viPkOqAZ4attrP6g",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/EIxtPO29t3KTw83aOXe9vG.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:43Z",
+   "updatedAt": "2026-12-29T23:08:43Z"
+  },
+  {
+   "channelId": "59939",
+   "shareCode": "y0xAy9dVWnzy66xJVoQJyg",
+   "capabilityType": "skill",
+   "assetId": "os_a9cd2ac6a111e237",
+   "assetName": "人身侵权维权时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/51d041cd-2364-4ca5-b361-9cf4b5eef13f.jpg",
+   "assetDescription": "被打了，3 年诉讼时效从哪天算到哪天？按民法典第 188 条给出知道之日起算的 3 年届满日、受损起算的 20 年最长保护期届满日，以及中断后重新起算、中止满 6 个月的日期；按自然日算、不扣法定节假日，只算日期，不涉及任何金额。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=y0xAy9dVWnzy66xJVoQJyg&sig=w1Iq_6KqJJglGr-L",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ofbAJeh2bR8ehWI9tEDLPJ.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:43Z",
+   "updatedAt": "2026-12-29T23:08:43Z"
+  },
+  {
+   "channelId": "59938",
+   "shareCode": "EJG4ZLTnDddlfZP9pMNZaw",
+   "capabilityType": "skill",
+   "assetId": "os_0e1e3d9af3172043",
+   "assetName": "受遗赠60日接受期与放弃继承期限测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0d845e11-a7ca-4c39-af44-54bee013935b.jpg",
+   "assetDescription": "老人遗嘱给了外甥一套房，外甥过了两个月才知道——还来得及接受吗？按《民法典》第一千一百二十四条算受遗赠人「知道后六十日内」的起算日、届满日与倒排提醒日，判断是否逾期；还核对继承人放弃继承须在遗产处理前、以书面形式。只算日子，不出法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=EJG4ZLTnDddlfZP9pMNZaw&sig=HVogayEZDcbMVxm0",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/cSzVMUcuzBAofiY7ToRofn.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:42Z",
+   "updatedAt": "2026-12-29T23:08:42Z"
+  },
+  {
+   "channelId": "59937",
+   "shareCode": "tiJnNsMLfe4E8sUurROj93",
+   "capabilityType": "skill",
+   "assetId": "os_e0cb35f0410dc916",
+   "assetName": "遗嘱形式有效性自查",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/20ac6346-51d2-401e-b4ff-f352ad286d2e.jpg",
+   "assetDescription": "老人写了遗嘱，到底算不算数？逐项勾一遍形式、签名、日期与两个以上合格见证人，按《民法典》第一千一百三十四到一千一百四十条给出「形式上可成立 / 存疑 / 无效风险」三态结论与缺失项；还能比对多份遗嘱以最后一份为准。只查形式要件，不判内容，不出法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=tiJnNsMLfe4E8sUurROj93&sig=Iwa2PELZN68dmpG_",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/BWZcyTXeAIbHavTfDKmv3X.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:42Z",
+   "updatedAt": "2026-12-29T23:08:42Z"
+  },
+  {
+   "channelId": "59936",
+   "shareCode": "0GQjCWx1N72FzgY2ldPDWN",
+   "capabilityType": "skill",
+   "assetId": "os_ed516244171624a3",
+   "assetName": "被继承人债务清偿与遗产够还测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0787b989-bba6-4d1d-b971-28deda257a37.jpg",
+   "assetDescription": "人走了，外面的债谁还、还多少？继承人以所得遗产实际价值为限清偿，夫妻共同财产先析一半给配偶，先由法定继承人还、不够再由遗嘱继承人和受遗赠人按比例补，还不起的缺口不构成义务。本工具算可清偿额度、每人该付多少、缺口多少，并给出法条出处；只算钱，不出法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=0GQjCWx1N72FzgY2ldPDWN&sig=4m3MvWepcvTmURHk",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/SwQs2BHvSvyCATueolYEvM.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:42Z",
+   "updatedAt": "2026-12-29T23:08:42Z"
+  },
+  {
+   "channelId": "59935",
+   "shareCode": "Sbk8wJTWTWsjoyulbXXeMw",
+   "capabilityType": "skill",
+   "assetId": "os_0bc9cb1644781248",
+   "assetName": "自动续费扣费提醒时限与退费测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5e0159ba-23e9-4540-b433-cf735813b1fb.jpg",
+   "assetDescription": "每月自动扣费前到底有没有提前提醒？按《消费者权益保护法实施条例》第十条与《网络交易监督管理办法》第十八条，算清扣费日前五日的最迟提醒日，按弹窗、短信、站内信、未提醒四态判定经营者是否履行显著提醒义务，给出可主张退费的金额与后续扣费日；只做测算，不出法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Sbk8wJTWTWsjoyulbXXeMw&sig=cgybWQhsQm_rW65z",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/uJW2ih79j1TOhM93E1xMEJ.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:41Z",
+   "updatedAt": "2026-12-29T23:08:41Z"
+  },
+  {
+   "channelId": "59934",
+   "shareCode": "29AbZOMJnfq1zirKEcamsV",
+   "capabilityType": "skill",
+   "assetId": "os_42eca1e0e7776b2d",
+   "assetName": "延迟退休年龄与缴费年限测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/dc794533-1831-4b7b-acba-ccb07421b94c.jpg",
+   "assetDescription": "1972 年生的男性还要延到几岁退休？延迟退休怎么算、最低缴费年限涨到几年、能提前或延后几年？按国务院渐进式延迟退休办法，按出生年月和身份算改革后的法定退休年月与延迟月数，逐年给出最低缴费年限，划出弹性提前与延迟区间和书面告知最迟时间。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=29AbZOMJnfq1zirKEcamsV&sig=17_9pV7Oyo3jf-Wt",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/eQOJj2XfbTX2m8QlIjjds7.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:41Z",
+   "updatedAt": "2026-12-29T23:08:41Z"
+  },
+  {
+   "channelId": "59933",
+   "shareCode": "suPHsrX7G6fCuuorgPDpAN",
+   "capabilityType": "skill",
+   "assetId": "os_c610db5442825259",
+   "assetName": "消费维权关键时限日历（二）",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a8f4e11f-a1fb-494c-9ebb-8865ab68a19a.jpg",
+   "assetDescription": "行程刚结束的退货期、个税汇算窗口、车本记满 12 分的满分学习期、征信不良记录保存期与异议期、自动续费扣款前提醒、弹性提前退休书面告知——六类关键时限按条文原文顺推、倒推，算出届满日与剩余天数。只算日期，不出现金额，不判事实、不出法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=suPHsrX7G6fCuuorgPDpAN&sig=6Kb5JAk5UtOsKdQq",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/mSMr1zsC9k0ox6tWGdhe7C.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:41Z",
+   "updatedAt": "2026-12-29T23:08:41Z"
+  },
+  {
+   "channelId": "59932",
+   "shareCode": "BxCl8LfcGuAhCwC6qaqKre",
+   "capabilityType": "skill",
+   "assetId": "os_4f581c764c0406e3",
+   "assetName": "迟延履行加倍利息与执行款核算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/038c1abb-08f7-4295-8edb-cd0b3a73b688.jpg",
+   "assetDescription": "判决生效后对方一直不还钱，迟延履行期间的加倍利息到底怎么算？按《民事诉讼法》第二百六十四条与法释〔2014〕8号，以日万分之一点七五乘未清偿金钱债务与实际迟延天数，算出加倍部分债务利息，再按先金钱债务后加倍利息的顺位分出到账分配；只做核算，不出执行意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=BxCl8LfcGuAhCwC6qaqKre&sig=pvJxTZKKU_EA3Oqy",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/xEqbt4VPMmEBPKyfBF515z.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:40Z",
+   "updatedAt": "2026-12-29T23:08:40Z"
+  },
+  {
+   "channelId": "59931",
+   "shareCode": "Ai00OEEm8sqW5mfKYg2L5f",
+   "capabilityType": "skill",
+   "assetId": "os_4c097ccf8b0be3c3",
+   "assetName": "诉讼费与保全费执行费测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/286189a7-42df-449f-a405-659a3029e4a7.jpg",
+   "assetDescription": "打官司要交多少诉讼费、申请保全交多少、执行申请费怎么算？按《诉讼费用交纳办法》第十三条、第十四条逐段累加，算出财产案件受理费、保全费（上限 5000 元）与执行申请费，再套减半、上诉与各类定额档，给出每一段是怎么累加出来的；只做测算，不出裁判意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Ai00OEEm8sqW5mfKYg2L5f&sig=gH4XHT73ExXIwZcu",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/lxfCAetvTR1wrFVGMfHUTd.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:40Z",
+   "updatedAt": "2026-12-29T23:08:40Z"
+  },
+  {
+   "channelId": "59930",
+   "shareCode": "SodoKjYZldXC2R1If2Pmxf",
+   "capabilityType": "skill",
+   "assetId": "os_9876cba6d4cfb639",
+   "assetName": "驾驶证期满换证与逾期恢复测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/628c1309-5a69-431d-ab8f-2c0efde9d4ad.jpg",
+   "assetDescription": "驾照过期几天就注销、要考什么、还能不能恢复？按《机动车驾驶证申领和使用规定》（公安部令第172号）第六十三条、第七十九条，算清九十日换证窗口、逾期三档（可换证/注销可恢复/注销不可恢复）、需考科目与恢复截止日；只做测算，不出办理结论。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=SodoKjYZldXC2R1If2Pmxf&sig=-RqnBXHCX7nt4U8o",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/WEw3mBlPrHbc5I7fBU8W0a.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:39Z",
+   "updatedAt": "2026-12-29T23:08:39Z"
+  },
+  {
+   "channelId": "59929",
+   "shareCode": "ENop1SewEX46CVVTvKSrKr",
+   "capabilityType": "skill",
+   "assetId": "os_30f4706913c57d5c",
+   "assetName": "专利年费滞纳金与恢复期重算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ba570e5b-c1ef-4225-8c56-74ff553b68cd.jpg",
+   "assetDescription": "专利忘缴年费要补多少、落哪档、还能不能补救？按实施细则第一百一十五条与缴费指南，从申请日周年起算，算出缴费期限届满日、6个月补缴期、五档滞纳金（5%-25%）、费减85%/70%、是否已终止与恢复期截止日。只算金额与日期，不代缴费不评质量。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ENop1SewEX46CVVTvKSrKr&sig=6r9K3-ODQXFdnix7",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/z9lD0BMrfWJzz0XsXZk4v5.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:39Z",
+   "updatedAt": "2026-12-29T23:08:39Z"
+  },
+  {
+   "channelId": "59928",
+   "shareCode": "xzPl3K3IJSv0dfS9SMio8V",
+   "capabilityType": "skill",
+   "assetId": "os_dc10dc3f18a19d30",
+   "assetName": "民事诉讼与执行时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b2fbfd5f-e584-46ab-af52-3190a3cd742c.jpg",
+   "assetDescription": "上诉期还剩几天、申请执行 2 年从哪天起算、公告送达何时视为送达、答辩期与二审审限哪天届满——按民诉法与诉讼费用交纳办法逐条顺推，遇法定休假日自动顺延，调休上班日不顺延。只算日期与剩余天数，不出现任何金额，不判输赢，不出法律意见。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=xzPl3K3IJSv0dfS9SMio8V&sig=OCu9iB_lyT_AYgZU",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/OysVb73qbZQHFiBTPTVzBm.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:38Z",
+   "updatedAt": "2026-12-29T23:08:38Z"
+  },
+  {
+   "channelId": "59927",
+   "shareCode": "ufeTO2sm1y3o4fqMx8cbUV",
+   "capabilityType": "skill",
+   "assetId": "os_79998188017fa024",
+   "assetName": "考证报名与成绩有效期管理",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c4a7a3d5-21b7-48f6-b129-3beeb62bc4be.jpg",
+   "assetDescription": "考完试不知道成绩还有多久有效？把公告上的报名起止、考试日、成绩公布日、有效期月数填进去，倒排报名窗口、失效日、剩余天数、滚动年度和退费窗口，一条时间线看清今天处于哪一档、还剩几天。只算日期，不预测是否通过、不认定资格条件。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ufeTO2sm1y3o4fqMx8cbUV&sig=PUj0quHF4tsmQJbk",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/lWd2BFDeum4FFpMs1Q7Wgq.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:38Z",
+   "updatedAt": "2026-12-29T23:08:38Z"
+  },
+  {
+   "channelId": "59926",
+   "shareCode": "AqDwoTUI6qn4JxsGyCbnbw",
+   "capabilityType": "skill",
+   "assetId": "os_78c60db82909c3f0",
+   "assetName": "商标续展与专利年费时限日历",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c37bedda-df3e-4e8e-8c8b-8ec15fc8a3f0.jpg",
+   "assetDescription": "商标什么时候到期续展、宽展期到哪天、过期哪天失效？专利某年度的年费缴费届满日、6 个月补缴止日、终止日是哪天？把核准注册日或专利申请日填进去，倒排两份纯期限日历，一条一条看清今天处于哪一档。只算日期、不含任何金额，不代你缴费、不评材料质量。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=AqDwoTUI6qn4JxsGyCbnbw&sig=gvnq31yyBykQZcDw",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/J44CVlWfjO0pJAqdlDcFOl.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:38Z",
+   "updatedAt": "2026-12-29T23:08:38Z"
+  },
+  {
+   "channelId": "59925",
+   "shareCode": "d2sOg2ggKxnRAa004iqMOo",
+   "capabilityType": "skill",
+   "assetId": "os_208cc18c3c834621",
+   "assetName": "商标续展宽展与失效重算",
+   "assetLogo": "letter:auto",
+   "assetDescription": "商标到期哪天算届满、续展窗口哪天开、宽展期还剩几天、官费多少？按《商标法》第四十四、四十三条与实施条例第十二条，届满日取十年相应日前一日、节假日顺延、宽展止日取届满日加六个月，算出续展窗口、宽展期、注销失效日及续展规费迟延费。只做期限与费用测算，不代办理。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=d2sOg2ggKxnRAa004iqMOo&sig=u1Yk2EihSE5Iif5r",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/XAQecewsD9s5dzU4MzNfiT.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:37Z",
+   "updatedAt": "2026-12-29T23:08:37Z"
+  },
+  {
+   "channelId": "59924",
+   "shareCode": "5se36a91MW3jxzyyYPsJXF",
+   "capabilityType": "skill",
+   "assetId": "os_239df6273bf87372",
+   "assetName": "电动车电池衰减与三包换新核定",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9e3b72a4-8878-4f46-98ac-b0c3da2aecdb.jpg",
+   "assetDescription": "电动车电池不耐用，能不能换新？按国标 GB/T 44676-2024：铅酸 6 月内低于 85%、7–12 月低于 70%；锂电 12 月内低于 80%、13–24 月低于 70%。同时判整车 7 日、15 日、两次修理三包档位。只算到没到阈值，不断人为损坏。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=5se36a91MW3jxzyyYPsJXF&sig=Jq8H6N71r1kkCpCQ",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ySbGoxQ1tJ5sQ9zle64lTZ.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:37Z",
+   "updatedAt": "2026-12-29T23:08:37Z"
+  },
+  {
+   "channelId": "59923",
+   "shareCode": "dnqOj0yGG2VEUbTAwCtLQt",
+   "capabilityType": "skill",
+   "assetId": "os_93d15bfef8aa72a5",
+   "assetName": "医保断缴补缴等待期测算",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/a8117f72-10db-44cd-a8cb-83b033b87f52.jpg",
+   "assetDescription": "医保断缴后再参保，等几个月才能报销？按国办发〔2024〕38号，算固定3个月+变动1个月/断保年数、缴费修复每多缴1年减1个月、断缴4年及以上修复后不少于6个月，给出等待期月数、恢复待遇日与修复缴费额。只算等待期与日期，不代缴费、不判能否报销。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=dnqOj0yGG2VEUbTAwCtLQt&sig=_foSl3RGq_iq93dD",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/IXJ5aaI32ep6Q2atzOUnUJ.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:36Z",
+   "updatedAt": "2026-12-29T23:08:36Z"
+  },
+  {
+   "channelId": "59922",
+   "shareCode": "ISrGiJbTcIL7AryZifGP8F",
+   "capabilityType": "skill",
+   "assetId": "os_f87bcc3611b4bbaf",
+   "assetName": "宠物寄养与看护费用核定",
+   "assetLogo": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/24ada896-2b6a-4f44-9fef-5f1f8c3788ff.jpg",
+   "assetDescription": "寄养了 7 天、超期 2 天、还弄坏了个 300 块的碗，到底该给多少、谁担多少？按民法典保管合同与第 1184 条，逐日算寄养费、超期费、损坏赔偿（市场价×责任比例）、减掉已付，合计到分。只算钱与比例，不代定责、不判协议有效无效。",
+   "partyId": "ent_49qc80yf",
+   "developerNickname": "了凡科技",
+   "developerAvatarUrl": null,
+   "developerBio": "青岛了凡网络科技有限公司是 2014 年成立于青岛的软件企业，做软件开发、系统集成与互联网技术服务。只上架自己每天在用的工具：财务对账、用印合同、人事交接、证照许可与设备台账。技能翻表、专家判人，本地只读，一条命令给出问题定位和条款依据。",
+   "developerContactUrl": null,
+   "partyType": 1,
+   "channelTag": "社群",
+   "shareWays": [
+    "link",
+    "wxacode"
+   ],
+   "status": "enabled",
+   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ISrGiJbTcIL7AryZifGP8F&sig=QkR7oSNkK0qGtmOi",
+   "wxacode": {
+    "status": "ready",
+    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/RxuAvHWiFuLuPWrSlt4r8i.jpg",
+    "errorMessage": null
+   },
+   "createdAt": "2026-12-29T23:08:36Z",
+   "updatedAt": "2026-12-29T23:08:36Z"
   },
   {
    "channelId": "59510",
@@ -12739,15 +15784,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=TiWdMVSIlZvy0As5w9ix0d&sig=fsJ2D8LQJXF3fYfL",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/yO8I3TV2jUyqbYMikQEc9G.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:47Z",
-   "updatedAt": "2026-12-29T07:31:47Z"
+   "updatedAt": "2026-12-29T23:20:51Z"
   },
   {
    "channelId": "59407",
@@ -12768,15 +15809,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Af33ynInwzj0iuP7vDSs3m&sig=drdMJ3TpPOyetwmn",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/M4hUZcva7kzTB1DQNX0YAd.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:46Z",
-   "updatedAt": "2026-12-29T07:31:46Z"
+   "updatedAt": "2026-12-29T23:20:51Z"
   },
   {
    "channelId": "59406",
@@ -12797,15 +15834,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=YcFKItzB0rVvziCVFHFAfK&sig=FaMiy1HsGwOg7dau",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/dRBY1QU0tRopXCfPBd1pp8.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:46Z",
-   "updatedAt": "2026-12-29T07:31:46Z"
+   "updatedAt": "2026-12-29T23:20:51Z"
   },
   {
    "channelId": "59405",
@@ -12826,15 +15859,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=iRaVCtbjRAxMnLM0gUPx67&sig=0prNOaq9WfYeX26J",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/yXqeQO08bT6JUJH8Xtq0v4.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:45Z",
-   "updatedAt": "2026-12-29T07:31:45Z"
+   "updatedAt": "2026-12-29T23:20:51Z"
   },
   {
    "channelId": "59404",
@@ -12855,15 +15884,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=gMP2hOMr8B9RwHLSV4j1xB&sig=ypxpulsbQ-eAD9dW",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/8c7JPNMIjK58NM0japloz5.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:45Z",
-   "updatedAt": "2026-12-29T07:31:45Z"
+   "updatedAt": "2026-12-29T23:20:50Z"
   },
   {
    "channelId": "59403",
@@ -12884,15 +15909,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=vJNdp8MJonOX9AIQymqCbS&sig=DM6ZOsWtNt144ixB",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/1uDagqOcnHzIeTkjSO5ylw.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:45Z",
-   "updatedAt": "2026-12-29T07:31:45Z"
+   "updatedAt": "2026-12-29T23:20:50Z"
   },
   {
    "channelId": "59402",
@@ -12913,15 +15934,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=gHynAGJZsycx8DTNynFNDr&sig=VS4TZfOUi39PaR96",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/dVUofWZ4A5Yv07dSTInD9Z.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:44Z",
-   "updatedAt": "2026-12-29T07:31:44Z"
+   "updatedAt": "2026-12-29T23:20:50Z"
   },
   {
    "channelId": "59401",
@@ -12942,15 +15959,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=bUqTXN7Akemtxaqr1EgWIu&sig=lhDNH-7SpFlgKu9T",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/I5ExbG7yLcHS0EqT5z9Rs8.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:44Z",
-   "updatedAt": "2026-12-29T07:31:44Z"
+   "updatedAt": "2026-12-29T23:20:50Z"
   },
   {
    "channelId": "59400",
@@ -12971,15 +15984,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=X9CyML2rBqOpNZxe9BIzE8&sig=vh7F7022Yoj0unSu",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/bYYGLZ4Zm5gg4Ryq4iut5z.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:43Z",
-   "updatedAt": "2026-12-29T07:31:43Z"
+   "updatedAt": "2026-12-29T23:20:49Z"
   },
   {
    "channelId": "59399",
@@ -13000,15 +16009,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=UkiVkiQNvtSKp6AacmGHnz&sig=fvBAsOXOA4VqhwCN",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/AssjTVEdowKO6dZRCUTSbG.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:43Z",
-   "updatedAt": "2026-12-29T07:31:43Z"
+   "updatedAt": "2026-12-29T23:20:49Z"
   },
   {
    "channelId": "59398",
@@ -13029,15 +16034,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=m0eAmICTm8APSsL6zxWvFZ&sig=yfEpvBsg7yLIG1fi",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/gvAxGoVwRYqs8klQlVh0NL.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:43Z",
-   "updatedAt": "2026-12-29T07:31:43Z"
+   "updatedAt": "2026-12-29T23:20:49Z"
   },
   {
    "channelId": "59397",
@@ -13058,15 +16059,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=QVvqh4kyx3gwdQiclqNUiJ&sig=iQNdzUzD6juGfazI",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/47UJgzdvTcERPxomPLFNjs.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:42Z",
-   "updatedAt": "2026-12-29T07:31:42Z"
+   "updatedAt": "2026-12-29T23:20:48Z"
   },
   {
    "channelId": "59396",
@@ -13087,15 +16084,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Zgy90s8qEtHoNGPBsDFKpt&sig=XycBMaUZ6ZCstSDd",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/WaRo5n4R72MN1mCMkxvAGc.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:42Z",
-   "updatedAt": "2026-12-29T07:31:42Z"
+   "updatedAt": "2026-12-29T23:20:48Z"
   },
   {
    "channelId": "59395",
@@ -13116,15 +16109,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=G6jSTJ1WZthw8ofSBRqQL0&sig=wtAksfV0whMEuyuf",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/UHFkUoF47qAsZWjaM6uonA.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:41Z",
-   "updatedAt": "2026-12-29T07:31:41Z"
+   "updatedAt": "2026-12-29T23:20:48Z"
   },
   {
    "channelId": "59394",
@@ -13145,15 +16134,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=jnhgtFYUkg6sOelwbS43pp&sig=-cE8QLQhxQ9AS3rC",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/P6YmyYzy4e1m6dpBXbhjYM.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:41Z",
-   "updatedAt": "2026-12-29T07:31:41Z"
+   "updatedAt": "2026-12-29T23:20:48Z"
   },
   {
    "channelId": "59393",
@@ -13174,15 +16159,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ill7nDKzYwo0UjMoxu2duV&sig=vLkz91Kl9SO3p7bu",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/0H77rPsYjzAFXIOgBkdr4U.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:41Z",
-   "updatedAt": "2026-12-29T07:31:41Z"
+   "updatedAt": "2026-12-29T23:20:47Z"
   },
   {
    "channelId": "59392",
@@ -13203,15 +16184,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=fxwDcde82gHJ3YBoMfDtX9&sig=xUMAEGhdTbbGueVQ",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/LVglI1EFrk2OOBXa4Usgve.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:40Z",
-   "updatedAt": "2026-12-29T07:31:40Z"
+   "updatedAt": "2026-12-29T23:20:47Z"
   },
   {
    "channelId": "59391",
@@ -13232,15 +16209,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=h7b7y5ubvduxns4uwr0vLf&sig=6M73kMSvGYJVJNZd",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/T9oDHbhZsffD85cDtWKDne.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:40Z",
-   "updatedAt": "2026-12-29T07:31:40Z"
+   "updatedAt": "2026-12-29T23:20:47Z"
   },
   {
    "channelId": "59390",
@@ -13261,15 +16234,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=dNXvy4nSNsqNUy4F0jN6jw&sig=zQuHvnB-azul6aNl",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/TaHbsvixF54VTHqqbhKUOo.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:39Z",
-   "updatedAt": "2026-12-29T07:31:39Z"
+   "updatedAt": "2026-12-29T23:20:47Z"
   },
   {
    "channelId": "59389",
@@ -13290,15 +16259,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=mJkjqmA995diYQ3CrUCKW2&sig=EZ10i9PYc3T2bc9E",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/5Y5UprSYZrfgL23cFUDwjL.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:39Z",
-   "updatedAt": "2026-12-29T07:31:39Z"
+   "updatedAt": "2026-12-29T23:20:46Z"
   },
   {
    "channelId": "59388",
@@ -13319,15 +16284,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=mkCwFZDBQuJc2QeCvjObgE&sig=yPHz0w5eiW3iBZeb",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/IWfsBkD7SMczzsbDW8zSWb.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:38Z",
-   "updatedAt": "2026-12-29T07:31:38Z"
+   "updatedAt": "2026-12-29T23:20:46Z"
   },
   {
    "channelId": "59387",
@@ -13348,15 +16309,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=qLF23L9VnwJsZQkIXLV7Vv&sig=dExbnT64zwQujoYF",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/j5kBe8GzPHoL0TVABZlHk3.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:37Z",
-   "updatedAt": "2026-12-29T07:31:37Z"
+   "updatedAt": "2026-12-29T23:20:46Z"
   },
   {
    "channelId": "59386",
@@ -13377,15 +16334,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=D9rWV6h0SltdIkXVKscHd7&sig=KVjk6FYRICSeB9M3",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/x3fXQOlGacUG5CaGybqM3l.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:37Z",
-   "updatedAt": "2026-12-29T07:31:37Z"
+   "updatedAt": "2026-12-29T23:20:46Z"
   },
   {
    "channelId": "59385",
@@ -13406,15 +16359,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=UevhcO1yT42px72ZIHQpyu&sig=aBi1IOduPuO8L1Lk",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/qoYVuSt4Fo1MAxpKUSxJvK.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:36Z",
-   "updatedAt": "2026-12-29T07:31:36Z"
+   "updatedAt": "2026-12-29T23:20:45Z"
   },
   {
    "channelId": "59384",
@@ -13435,15 +16384,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=oLZK3Ow1MDPyrLM74PfIbd&sig=GTXxz78_nkW_Mm8K",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/xLdKi0B1x0dMJks6SZOmMm.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:36Z",
-   "updatedAt": "2026-12-29T07:31:36Z"
+   "updatedAt": "2026-12-29T23:20:45Z"
   },
   {
    "channelId": "59383",
@@ -13464,15 +16409,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=fpCeCbU86Ij628LpRHF6Rt&sig=bIh4reIq8mm1OYJi",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/ASbSDlegxeEjWjU3lW83TE.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:36Z",
-   "updatedAt": "2026-12-29T07:31:36Z"
+   "updatedAt": "2026-12-29T23:20:45Z"
   },
   {
    "channelId": "59382",
@@ -13493,15 +16434,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=T9ljlqgLuaRWqj7eW3o1JN&sig=Q1W_G1DxyPGyDm9x",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/yt7nfATel0HrFPDqmBhrBS.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:35Z",
-   "updatedAt": "2026-12-29T07:31:35Z"
+   "updatedAt": "2026-12-29T23:20:45Z"
   },
   {
    "channelId": "59381",
@@ -13522,15 +16459,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=7A7yqgaqOfoibX6q8VCPN9&sig=I1zqEu08LD5joWEk",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/LyQJzlDhiCTbF1XTHlDX46.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:35Z",
-   "updatedAt": "2026-12-29T07:31:35Z"
+   "updatedAt": "2026-12-29T23:20:44Z"
   },
   {
    "channelId": "59380",
@@ -13551,15 +16484,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=KKX6jVOA6oFJQbbqnTbc0N&sig=M9c2qhb1GtEAcN-p",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/Mp8tCx9xiYVcwHrNb19oBz.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:34Z",
-   "updatedAt": "2026-12-29T07:31:34Z"
+   "updatedAt": "2026-12-29T23:20:44Z"
   },
   {
    "channelId": "59379",
@@ -13580,15 +16509,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=4EXWYMoly4l9VSee4I8BVi&sig=RqtsFNwObEKsUFUo",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/3Yd6hPxeW5VhPb5DY3kGPw.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:34Z",
-   "updatedAt": "2026-12-29T07:31:34Z"
+   "updatedAt": "2026-12-29T23:20:44Z"
   },
   {
    "channelId": "59378",
@@ -13609,15 +16534,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=kOJgee58Nzv5CrSoazyuFk&sig=z5ysvs-58GzpfSem",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/aJGy22QzeezwudexeHf10T.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:34Z",
-   "updatedAt": "2026-12-29T07:31:34Z"
+   "updatedAt": "2026-12-29T23:20:44Z"
   },
   {
    "channelId": "59377",
@@ -13638,15 +16559,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=x9cwKc2CfeYt2JWEpuMXSX&sig=kJv69bZwkmj9KLD8",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/iKF2qxehtF1GUS9GgDelCp.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:33Z",
-   "updatedAt": "2026-12-29T07:31:33Z"
+   "updatedAt": "2026-12-29T23:20:43Z"
   },
   {
    "channelId": "59376",
@@ -13667,15 +16584,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=6p4F6uunmFIgFiVVnT5cSF&sig=nWWsO-gj76Llale2",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/1oLu6mxFkg7i6bqPlwIfUl.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:33Z",
-   "updatedAt": "2026-12-29T07:31:33Z"
+   "updatedAt": "2026-12-29T23:20:43Z"
   },
   {
    "channelId": "59375",
@@ -13696,15 +16609,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=VsB0a8dmutViNphn9TNddN&sig=TUueMgWQM7qAa56D",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/yGxIRXHagkbSnF0EiOQvq9.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:32Z",
-   "updatedAt": "2026-12-29T07:31:32Z"
+   "updatedAt": "2026-12-29T23:20:43Z"
   },
   {
    "channelId": "59374",
@@ -13725,15 +16634,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=4M7AIlyMSwNOIl7cLqBz8p&sig=el2rOT_DJ5DGsRlz",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/16Rl9y6Iyjh3yIhTd81clb.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:32Z",
-   "updatedAt": "2026-12-29T07:31:32Z"
+   "updatedAt": "2026-12-29T23:20:43Z"
   },
   {
    "channelId": "59373",
@@ -13754,15 +16659,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=M8y5eiQMwa2IMD1aI9GEzV&sig=BvBfHpdqEa6mYgP1",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/hmIkpwlh4WfsJRHytd6Pub.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:31Z",
-   "updatedAt": "2026-12-29T07:31:31Z"
+   "updatedAt": "2026-12-29T23:20:42Z"
   },
   {
    "channelId": "59372",
@@ -13783,15 +16684,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=VDMPTNvdJey2hDfFcHQfw9&sig=sqUQAPQihSWcPaNz",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/AWXJn4P3tRRzKxklClARkv.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:31Z",
-   "updatedAt": "2026-12-29T07:31:31Z"
+   "updatedAt": "2026-12-29T23:20:42Z"
   },
   {
    "channelId": "59371",
@@ -13812,15 +16709,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=WsrnHSaBUEolKFMrpgorrl&sig=oiDbkdb8z_RMRMY7",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/GMDcvKVwyIZZ9bCXel9Ql2.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:31Z",
-   "updatedAt": "2026-12-29T07:31:31Z"
+   "updatedAt": "2026-12-29T23:20:42Z"
   },
   {
    "channelId": "59370",
@@ -13841,15 +16734,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=v1ngIQJQnTAu3PTrdp0dVz&sig=5ME1IacG4tYoMmBI",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/PLmWfFthq8M6RiNFWq5Lgk.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:30Z",
-   "updatedAt": "2026-12-29T07:31:30Z"
+   "updatedAt": "2026-12-29T23:20:41Z"
   },
   {
    "channelId": "59369",
@@ -13870,15 +16759,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=fR49Szl7fRbegTlehkKLOx&sig=GzQaOfdAArX5xLTs",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/U2kVKg7dCtzqiqBhUjAs0F.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:30Z",
-   "updatedAt": "2026-12-29T07:31:30Z"
+   "updatedAt": "2026-12-29T23:20:41Z"
   },
   {
    "channelId": "59368",
@@ -13899,15 +16784,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=M0KQjajrMEiisOyQNAC2Td&sig=mEQXpzpeRsuCDJ7C",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/sMwzAwaMW3MRe5Furm4hGO.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:29Z",
-   "updatedAt": "2026-12-29T07:31:29Z"
+   "updatedAt": "2026-12-29T23:20:41Z"
   },
   {
    "channelId": "59367",
@@ -13928,15 +16809,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=YgvXOrr8SpF13ytLmXi2CT&sig=JShKMh1YhVfZA5zX",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/CWKK3S8hKcNRFMFFBpQ5HE.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:28Z",
-   "updatedAt": "2026-12-29T07:31:28Z"
+   "updatedAt": "2026-12-29T23:20:41Z"
   },
   {
    "channelId": "59366",
@@ -13957,15 +16834,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=3jGlAvUEYgoIwScNHOVvBN&sig=0_diZKacPkOp85D8",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/JsxCxuPUjD61JNGtFeorYw.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:28Z",
-   "updatedAt": "2026-12-29T07:31:28Z"
+   "updatedAt": "2026-12-29T23:20:40Z"
   },
   {
    "channelId": "59365",
@@ -13986,15 +16859,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=68okeIGQTUY40YkdayLo2A&sig=TQ4OIYwjDdmSdV3X",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/5pTs4VDo6fCvahlgzrKlw0.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:27Z",
-   "updatedAt": "2026-12-29T07:31:27Z"
+   "updatedAt": "2026-12-29T23:20:40Z"
   },
   {
    "channelId": "59364",
@@ -14015,15 +16884,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=xT7JmIQQcDXPA7WHbb13gu&sig=-jAtE04JRaNIvl7w",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/2Vtwqp4TvKWxyErPpxyGDl.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:27Z",
-   "updatedAt": "2026-12-29T07:31:27Z"
+   "updatedAt": "2026-12-29T23:20:40Z"
   },
   {
    "channelId": "59363",
@@ -14044,15 +16909,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=sGtFpdCCyV0qiw3FJBbG9e&sig=oERT6f-Pgs3jDQxD",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/iM6RsvND1DiUSUHSAXGZ33.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:26Z",
-   "updatedAt": "2026-12-29T07:31:26Z"
+   "updatedAt": "2026-12-29T23:20:40Z"
   },
   {
    "channelId": "59362",
@@ -14073,15 +16934,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=S8cYdRcmBO53siAYzAENmu&sig=bvWa--yKwYNrbCBD",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/zJQygBuq7yyuJZulOKqJs0.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:26Z",
-   "updatedAt": "2026-12-29T07:31:26Z"
+   "updatedAt": "2026-12-29T23:20:39Z"
   },
   {
    "channelId": "59361",
@@ -14102,15 +16959,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=b7P9IzTX4UHWJwX3pjqE7t&sig=6YZ3W_5qlukKyxGw",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/nIRh45z1FwQSW56QyVAda9.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:25Z",
-   "updatedAt": "2026-12-29T07:31:25Z"
+   "updatedAt": "2026-12-29T23:20:39Z"
   },
   {
    "channelId": "59360",
@@ -14131,15 +16984,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=h5u7Gj2QMta4uD55BtnadC&sig=DmbdStHGUG4IIFcL",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/DSn1Q4pu4Gney58yR2jcPP.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:25Z",
-   "updatedAt": "2026-12-29T07:31:25Z"
+   "updatedAt": "2026-12-29T23:20:39Z"
   },
   {
    "channelId": "59359",
@@ -14160,15 +17009,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=7pYia1mYskxxm3GEq67EPW&sig=raY4RbVqad51iFEb",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/w0yUmhTiZgQ63f8hOLQec1.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:25Z",
-   "updatedAt": "2026-12-29T07:31:25Z"
+   "updatedAt": "2026-12-29T23:20:39Z"
   },
   {
    "channelId": "59358",
@@ -14189,15 +17034,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=iDA92AMFcCmBHn7Urv7UMx&sig=vIMhkjd4ypkbcXAi",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/OhYImRzA9UXhAILrDytL7U.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:24Z",
-   "updatedAt": "2026-12-29T07:31:24Z"
+   "updatedAt": "2026-12-29T23:20:38Z"
   },
   {
    "channelId": "59357",
@@ -14218,15 +17059,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=opBfJyVtkb74EiHnopkzd9&sig=nUJGkGW1vom8A1TO",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/jJnmvGkXY0eYm5SAogrM4E.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:24Z",
-   "updatedAt": "2026-12-29T07:31:24Z"
+   "updatedAt": "2026-12-29T23:20:38Z"
   },
   {
    "channelId": "59356",
@@ -14247,15 +17084,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=8W8Wz4GQnjeCToRc2IfF7x&sig=gWjioR1DcdNmbSw9",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/0NKGBH9eUFjDxULlhGWKKr.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:23Z",
-   "updatedAt": "2026-12-29T07:31:23Z"
+   "updatedAt": "2026-12-29T23:20:38Z"
   },
   {
    "channelId": "59355",
@@ -14276,15 +17109,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=QnOCFeb79Xt8len74zEsWJ&sig=FzqmC4jn91Mdblft",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/nzVY6L97QdtxJaomjxPe1G.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:23Z",
-   "updatedAt": "2026-12-29T07:31:23Z"
+   "updatedAt": "2026-12-29T23:20:38Z"
   },
   {
    "channelId": "59354",
@@ -14305,15 +17134,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ruRPNWVgf51nJi58WdtBe2&sig=qFR7_jVRpo9DFmVF",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/YjOgyP134TtmKd3T7PEAjJ.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:23Z",
-   "updatedAt": "2026-12-29T07:31:23Z"
+   "updatedAt": "2026-12-29T23:20:37Z"
   },
   {
    "channelId": "59353",
@@ -14334,15 +17159,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=P0gwCYcQc8RX7VV37q9j6B&sig=k9tdBnTnldfAFknO",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/yNeI1bxhg5NO9OyLoxKsjA.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:22Z",
-   "updatedAt": "2026-12-29T07:31:22Z"
+   "updatedAt": "2026-12-29T23:20:37Z"
   },
   {
    "channelId": "59352",
@@ -14363,15 +17184,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=5shDw4FJrJVZG5m4puoCNW&sig=-Aa-Z5OjetF7FfsD",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/66mu6PNAfZlDmYHN8EpesP.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:22Z",
-   "updatedAt": "2026-12-29T07:31:22Z"
+   "updatedAt": "2026-12-29T23:20:37Z"
   },
   {
    "channelId": "59351",
@@ -14392,15 +17209,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=Y59tknEkT2faV7J4pQhHNm&sig=z-D_b2SFzw6PA1SV",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/Ug7nIPtdV851LHkXuS1s3A.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:21Z",
-   "updatedAt": "2026-12-29T07:31:21Z"
+   "updatedAt": "2026-12-29T23:20:37Z"
   },
   {
    "channelId": "59350",
@@ -14421,15 +17234,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=oAaluxZOCPy4zGtbd09nIl&sig=KNWcD15WzjXVyvvD",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/6F7iOA2K91Pmk1li7hoog8.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:21Z",
-   "updatedAt": "2026-12-29T07:31:21Z"
+   "updatedAt": "2026-12-29T23:20:36Z"
   },
   {
    "channelId": "59349",
@@ -14450,15 +17259,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=r7WzTKFWdSWx686CuQ8vdy&sig=SYrm2wYcEyz3UHdn",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/6fJrCKJnjtB9m0WzWOPguk.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:20Z",
-   "updatedAt": "2026-12-29T07:31:20Z"
+   "updatedAt": "2026-12-29T23:20:36Z"
   },
   {
    "channelId": "59348",
@@ -14479,15 +17284,11 @@
     "link",
     "wxacode"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=ERKUsyKINcaW1yqjOIxfaj&sig=vJ9uEIhEHABvVLgT",
-   "wxacode": {
-    "status": "ready",
-    "imageUrl": "https://usersharestatic.tencentbuddy.com/workbuddy-mp/propagation/qrcode/2026-12/RWa4lGER0UeRsukOFHXmYa.jpg",
-    "errorMessage": null
-   },
+   "status": "disabled",
+   "shareUrl": null,
+   "wxacode": null,
    "createdAt": "2026-12-29T07:31:20Z",
-   "updatedAt": "2026-12-29T07:31:20Z"
+   "updatedAt": "2026-12-29T23:20:36Z"
   },
   {
    "channelId": "59119",
@@ -18371,11 +21172,11 @@
    "shareWays": [
     "link"
    ],
-   "status": "enabled",
-   "shareUrl": "https://www.workbuddy.cn/share/asset?shareCode=lmj0vkXGDBDno8z4TBYUHC&sig=f725rZKXRtmQjAqZ",
+   "status": "disabled",
+   "shareUrl": null,
    "wxacode": null,
    "createdAt": "2026-12-03T13:17:22Z",
-   "updatedAt": "2026-12-03T13:17:22Z"
+   "updatedAt": "2026-12-29T23:18:11Z"
   },
   {
    "channelId": "59546",

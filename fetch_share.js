@@ -89,9 +89,11 @@ function readJson(p, def) {
   for (const [party, pname] of PARTIES) {
     // 1) 拉当前渠道（pageSize 100 足够；实测单主体最多 19 条）
     // 🔴 pageSize 上限 100（实测：传 200/300 仍只返回 100），必须翻页
+    // 🔴 2026-12-30 修：total 可能为 0/字符串，pageSize 上限 100。
+    //    改为「拿满 total 或本页不足 100 条才停」，上限放到 50 页兜底。
     const listAll = async (party) => {
       const acc = [];
-      for (let page = 1; page <= 20; page++) {
+      for (let page = 1; page <= 50; page++) {
         const r = await p.evaluate(async ({ party, page }) => {
           const res = await fetch('/api/v2/open-platform/share/channels/list', {
             method: 'POST', credentials: 'include',
@@ -99,10 +101,14 @@ function readJson(p, def) {
             body: JSON.stringify({ page, pageSize: 100, filters: [] }),
           });
           const j = await res.json();
-          return { items: (j.data && j.data.items) || [], total: Number(j.data && j.data.total) || 0 };
+          const d = (j && j.data) || {};
+          return { items: d.items || [], total: Number(d.total) || 0 };
         }, { party, page });
+        if (!r.items.length) break;
         acc.push(...r.items);
-        if (acc.length >= r.total || r.items.length === 0) break;
+        if (r.total > 0 && acc.length >= r.total) break;
+        if (r.items.length < 100) break;
+        await p.waitForTimeout(150);
       }
       return acc;
     };
@@ -131,7 +137,8 @@ function readJson(p, def) {
           const res = await fetch('/api/v2/open-platform/share/channels/batch-create', {
             method: 'POST', credentials: 'include',
             headers: { 'Accept': 'application/json', 'Content-Type': 'application/json', 'x-party-id': party },
-            body: JSON.stringify({ channelTag: '社群', shareWays: ['link'], assets: batch }),
+            // 🔴 2026-12-30 修：必须一次带 ['link','wxacode']，只建 link 的话资产没有二维码
+          body: JSON.stringify({ channelTag: '社群', shareWays: ['link', 'wxacode'], assets: batch }),
           });
           const txt = await res.text();
           let j = null;

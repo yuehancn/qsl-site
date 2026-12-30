@@ -48,7 +48,7 @@ const BODY = (t) => JSON.stringify({
     console.error('ERR 找不到登录态文件：' + STATE);
     process.exit(2);
   }
-  const b = await chromium.launch({ headless: true, channel: 'msedge' });
+  const b = await chromium.launch({ headless: false, channel: 'msedge', args: ['--no-proxy-server'] });
   const ctx = await b.newContext({ storageState: STATE });
   const p = await ctx.newPage();
   await p.goto('https://open.workbuddy.cn/skill/all', { waitUntil: 'domcontentloaded' });
@@ -79,26 +79,49 @@ const BODY = (t) => JSON.stringify({
 
   const all = {};
   const summary = [];
+  // 🔴 2026-12-30 修：capabilities/list 的 pageSize 上限 100（传 200 仍只返回 100），
+  //    以前只拉 page:1 → 超过 100 件的技能清单被截断（实测 ent_iaqyrz89 133 件、
+  //    ent_49qc80yf 117 件都只拿到 100 件）。改成翻页拉完，total 按数字比较。
+  const PAGE_SIZE = 100;
   for (const [pid, pname] of PARTIES) {
     const out = {};
     for (const t of ['skill', 'expert']) {
-      const r = await p.evaluate(async ({ pid, t, body }) => {
-        const res = await fetch('/api/v2/open-platform/capabilities/list', {
-          method: 'POST', credentials: 'include',
-          headers: { 'Content-Type': 'application/json', 'x-party-id': pid },
-          body,
+      const acc = [];
+      let total = 0, first = null;
+      for (let page = 1; page <= 50; page++) {
+        const body = JSON.stringify({
+          page, pageSize: PAGE_SIZE,
+          filters: [{ name: 'capability_type', values: [t] }],
+          withTrace: false,
         });
-        const txt = await res.text();
-        try { return JSON.parse(txt); } catch (e) { return { code: -1, msg: '非 JSON', raw: txt.slice(0, 200) }; }
-      }, { pid, t, body: BODY(t) });
-
-      const code = (out[t] = r || {});
-      const items = (r && r.data && r.data.items) || [];
-      const pub = items.filter(x => x.status === 'published').length;
-      summary.push(`${pname} ${t}: total=${r && r.data ? r.data.total : '?'} published=${pub}`);
-      if (!r || r.code !== 0) {
-        console.error(`⚠️ ${pname} ${t} 返回异常 code=${r && r.code} msg=${r && r.msg}`);
+        const r = await p.evaluate(async ({ pid, body }) => {
+          const res = await fetch('/api/v2/open-platform/capabilities/list', {
+            method: 'POST', credentials: 'include',
+            headers: { 'Content-Type': 'application/json', 'x-party-id': pid },
+            body,
+          });
+          const txt = await res.text();
+          try { return JSON.parse(txt); } catch (e) { return { code: -1, msg: '非 JSON', raw: txt.slice(0, 200) }; }
+        }, { pid, body });
+        if (!r || r.code !== 0) {
+          console.error(`⚠️ ${pname} ${t} page=${page} 返回异常 code=${r && r.code} msg=${r && r.msg}`);
+          if (page === 1) first = r || {};
+          break;
+        }
+        if (page === 1) first = r;
+        const items = (r.data && r.data.items) || [];
+        total = Number(r.data && r.data.total) || 0;
+        acc.push(...items);
+        if (items.length === 0 || (total > 0 && acc.length >= total)) break;
+        await p.waitForTimeout(150);
       }
+      // 保留与原先一致的数据结构：data.items 为全量、data.total 为真实总数
+      out[t] = {
+        ...(first || {}),
+        data: { ...((first && first.data) || {}), items: acc, total: total || acc.length },
+      };
+      const pub = acc.filter(x => x.status === 'published').length;
+      summary.push(`${pname} ${t}: total=${total || acc.length} got=${acc.length} published=${pub}`);
     }
     all[pid] = out;
     // 逐主体落盘，避免一个主体失败污染全部

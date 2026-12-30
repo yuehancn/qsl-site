@@ -2862,6 +2862,933 @@
      "submitCountToday": 0,
      "nextSubmitAt": null,
      "needCredential": false
+    },
+    {
+     "assetId": "os_b78f6a4eb14db8d9",
+     "capabilityType": "skill",
+     "name": "qsl-prepaid-card-audit",
+     "displayName": {
+      "zh": "预付卡合规体检",
+      "en": "Prepaid Card Compliance Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/263ad923-13fa-40ce-9050-5ec6c0f92741.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 247603,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-02T06:11:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_60363e358247efce",
+     "capabilityType": "skill",
+     "name": "qsl-supplier-file-audit",
+     "displayName": {
+      "zh": "供应商档案合规体检",
+      "en": "Supplier File Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c794462c-dbe3-4b92-a98d-328ca2740702.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 248416,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-02T06:10:58+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_af7a0da61c4f7862",
+     "capabilityType": "skill",
+     "name": "qsl-coldchain-expiry-audit",
+     "displayName": {
+      "zh": "冷链与临期食品台账体检",
+      "en": "Cold Chain and Expiry Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5a6e7b5a-d7b6-464a-b7c4-81c8c8ec0309.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 248975,
+      "version": "1.0.3",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-02T00:58:41+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_fb4e5663fe5a678c",
+     "capabilityType": "skill",
+     "name": "qsl-correction-notice-letter",
+     "displayName": {
+      "zh": "隐患整改通知单出函",
+      "en": "Correction Notice Generator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0d3c28f7-fdcd-452c-9dac-d56a2af16e96.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 249812,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T18:38:09+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b2a82d9fbfc52f0b",
+     "capabilityType": "skill",
+     "name": "qsl-nonconformity-report",
+     "displayName": {
+      "zh": "不符合项整改报告生成",
+      "en": "Nonconformity Report Generator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0e8ddba9-4ea4-4381-a51b-f7b2d5c869e9.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 249824,
+      "version": "1.0.1",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T18:37:53+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_68711d330d40356f",
+     "capabilityType": "skill",
+     "name": "qsl-screening-checklist",
+     "displayName": {
+      "zh": "筛查条件转行动清单",
+      "en": "Screening to Action Checklist"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/76419bdd-465c-4400-aa8b-4c110cdfa015.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 249528,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T16:11:13+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_30f4c2302a4d1fab",
+     "capabilityType": "skill",
+     "name": "qsl-special-equipment-audit",
+     "displayName": {
+      "zh": "特种设备档案体检",
+      "en": "Special Equipment Records Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/dbb13ea4-2489-42f3-ba0b-8f3d64ff5456.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 248989,
+      "version": "1.0.3",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T13:58:02+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b3efae264e456151",
+     "capabilityType": "skill",
+     "name": "qsl-customer-complaint-audit",
+     "displayName": {
+      "zh": "客户投诉台账体检",
+      "en": "Complaint Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/4e86989b-7bf4-405b-901e-6f176a8feefa.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 248372,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T11:48:59+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_ef459fd9b8e2f468",
+     "capabilityType": "skill",
+     "name": "qsl-stored-value-audit",
+     "displayName": {
+      "zh": "储值金余额与赠送金摊销核对",
+      "en": "Stored Value Balance Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5783bb53-21be-49f1-bb12-a47b17ff7261.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 247607,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T07:18:37+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b7a29727638ffc5b",
+     "capabilityType": "skill",
+     "name": "qsl-cashier-handover-audit",
+     "displayName": {
+      "zh": "出纳交接清单审查",
+      "en": "Cashier Handover Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/d0951297-8e08-40a2-80cb-d6300075e4f7.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 246916,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T06:07:50+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c4b0d7d494de50b9",
+     "capabilityType": "skill",
+     "name": "qsl-three-way-recon-audit",
+     "displayName": {
+      "zh": "收付款三方勾稽体检",
+      "en": "Cash Reconciliation Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/641b2515-be98-43b4-b8d5-3bd81092a725.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 246901,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-12-01T06:07:30+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_0f5ce396b069e910",
+     "capabilityType": "skill",
+     "name": "qsl-archive-retention-audit",
+     "displayName": {
+      "zh": "会计档案保管期限体检",
+      "en": "Archive Retention Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/6a2a2c89-9847-4249-b239-716d1e4f3834.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 245927,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T22:51:35+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_f738b036d84b2de1",
+     "capabilityType": "skill",
+     "name": "qsl-clause-dispute-audit",
+     "displayName": {
+      "zh": "争议解决条款审查",
+      "en": "Dispute Clause Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/95be6524-f12f-4a0e-9872-1bca60bd919c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 245913,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T21:05:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_dfb40483529a687f",
+     "capabilityType": "skill",
+     "name": "qsl-fixed-asset-audit",
+     "displayName": {
+      "zh": "固定资产台账体检",
+      "en": "Fixed Asset Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/be4c74b6-a8b2-4b2c-a2f1-0e7ea663d147.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 244503,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T16:59:33+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_77215311560dbe91",
+     "capabilityType": "skill",
+     "name": "qsl-employee-contract-audit",
+     "displayName": {
+      "zh": "劳动合同台账体检",
+      "en": "Labor Contract Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/94583c89-5525-495e-9ed9-b95ecea79626.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 244581,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T16:59:16+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b0752e3dbe2ab194",
+     "capabilityType": "skill",
+     "name": "qsl-seal-ledger-audit",
+     "displayName": {
+      "zh": "用印台账体检",
+      "en": "Seal Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/574cf34d-d0d9-4854-87dd-bfb40df9b172.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 243393,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T13:03:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_c6e051b9ee93ba26",
+     "capabilityType": "skill",
+     "name": "qsl-iou-check",
+     "displayName": {
+      "zh": "借条欠条要素审查",
+      "en": "IOU Clause Checklist"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/bf988131-2a28-4a6c-8764-ebf1986ececc.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 243339,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T13:02:51+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_9607dc154b38b1ce",
+     "capabilityType": "skill",
+     "name": "qsl-ap-payment-audit",
+     "displayName": {
+      "zh": "应付账款付款体检",
+      "en": "Payables Payment Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/91ff688a-7bb2-44a3-92ec-c0ae1bff5864.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 243536,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T13:02:25+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_f44d5bfec4cffc59",
+     "capabilityType": "skill",
+     "name": "qsl-collection-letter",
+     "displayName": {
+      "zh": "对账催款函件生成",
+      "en": "Dunning Letter Generator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/9b0d20ea-3442-4ab3-8113-aac6f32fbbee.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 243276,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T11:38:59+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_669b2aa6b7726f86",
+     "capabilityType": "skill",
+     "name": "qsl-ar-collection-audit",
+     "displayName": {
+      "zh": "应收催收台账体检",
+      "en": "Receivables Collection Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5cfda8f2-7918-48ab-bec4-469759dd324e.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 243168,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T11:13:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_d175dd28d69c252f",
+     "capabilityType": "skill",
+     "name": "qsl-account-ownership-audit",
+     "displayName": {
+      "zh": "账号归属台账体检",
+      "en": "Account Ownership Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e1bae45c-3b93-4131-b09d-40a87ad8ad71.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 242585,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-30T08:06:34+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_ebdbb9a42dd93790",
+     "capabilityType": "skill",
+     "name": "qsl-meeting-action-audit",
+     "displayName": {
+      "zh": "会议交办台账体检",
+      "en": "Meeting Action Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/2f213569-57b3-4caf-9744-bc20820d52ae.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 232951,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-28T05:14:43+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_1ef86f7c48cc2058",
+     "capabilityType": "skill",
+     "name": "handover-gap-audit",
+     "displayName": {
+      "zh": "离职账号交接体检",
+      "en": "Offboarding Account Handover Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/10565be8-5d82-45cf-97a4-63aa3cec0b8d.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 229045,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-27T22:25:29+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_8118d35aa200b931",
+     "capabilityType": "skill",
+     "name": "iso-cert-ledger-audit",
+     "displayName": {
+      "zh": "证照到期台账体检",
+      "en": "Licence Expiry Ledger Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/035cea04-4c41-4a15-9ab6-721ff3be9fdb.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 229107,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-27T22:25:14+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_dcf22b98070ba357",
+     "capabilityType": "skill",
+     "name": "ledger-calc-audit",
+     "displayName": {
+      "zh": "台账表格体检",
+      "en": "Ledger Calculation Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/19be977b-6939-4ffc-a32f-e82ecce37e60.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 228890,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-27T16:02:22+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_8267bc090b9c0621",
+     "capabilityType": "skill",
+     "name": "docx-trace-audit",
+     "displayName": {
+      "zh": "文档外发留痕体检",
+      "en": "Word Trace Leak Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/bf2d8fe3-4c47-4105-a550-665a81230d8e.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 224596,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-26T13:29:34+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_30bf6f351e26bb67",
+     "capabilityType": "skill",
+     "name": "scan-delivery-audit",
+     "displayName": {
+      "zh": "扫描件交件体检",
+      "en": "Scanned PDF Pre-Submission Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/00ccb4f2-ae24-483e-85fa-47396bc0da83.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 223581,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "published",
+     "updatedAt": "2026-11-26T08:49:15+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_08e8a943756e3d5d",
+     "capabilityType": "skill",
+     "name": "pdf-delivery-audit",
+     "displayName": {
+      "zh": "PDF交付体检",
+      "en": "PDF Delivery Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/32a0d54a-62ac-4187-a58e-2ce61d5ed3d6.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 151542,
+      "version": "1.0.2",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T19:41:44+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_f44375dc24b8fb24",
+     "capabilityType": "skill",
+     "name": "gw-doc-format-check",
+     "displayName": {
+      "zh": "公文格式核对",
+      "en": "Official Document Format Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/0920fdfa-dd85-4951-951c-3fb0cfe0bedb.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 151547,
+      "version": "1.0.2",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T19:41:28+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_68e9e07261e881bd",
+     "capabilityType": "skill",
+     "name": "xlsx-formula-check",
+     "displayName": {
+      "zh": "Excel公式体检",
+      "en": "Excel Formula Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/6760efe2-0d45-4a73-af88-c5315b516199.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 151552,
+      "version": "1.0.2",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T19:41:12+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_67c51c81e635106c",
+     "capabilityType": "skill",
+     "name": "overlay-link-audit",
+     "displayName": {
+      "zh": "异地组网链路体检",
+      "en": "Overlay Network Link Audit"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/ffd47ad8-85c1-4e70-81a1-840bcc50a290.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 151561,
+      "version": "1.0.2",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T19:41:01+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_1ab8c75465fee1be",
+     "capabilityType": "skill",
+     "name": "photo-privacy-audit",
+     "displayName": {
+      "zh": "图片外发隐私体检",
+      "en": "Photo Privacy Check"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/cbfd7176-2741-4d19-a1f2-61ca047eb8d8.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 151557,
+      "version": "1.0.2",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T19:40:50+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_e836ef907ac273a5",
+     "capabilityType": "skill",
+     "name": "qsl-deai-copy-rewrite",
+     "displayName": {
+      "zh": "降AI味改写-文案去机器感",
+      "en": "Humanize Copy - Reduce AI Writing Traces"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/39b73d18-74a1-4bb4-b6c3-113a4dfc651c.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 151568,
+      "version": "1.1.3",
+      "status": "approved",
+      "payMode": 0,
+      "payDetail": null,
+      "needEncrypt": false
+     },
+     "status": "published",
+     "updatedAt": "2026-11-10T19:40:38+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
     }
    ],
    "total": 133,
@@ -2869,7 +3796,7 @@
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "40e4067b-32d2-47dc-b66b-c1d5cae1dc9f"
+  "requestId": "84d72323-3c8d-43e2-9de4-e00fbacb74a1"
  },
  "expert": {
   "code": 0,
@@ -5412,6 +6339,6 @@
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "70a299c5-ea61-4ec3-80ba-d55373b73f48"
+  "requestId": "df65acb7-8fd9-4075-aa48-8ebac70e400e"
  }
 }

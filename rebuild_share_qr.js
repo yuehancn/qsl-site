@@ -31,18 +31,24 @@ const BATCH = 20;
   const live = JSON.parse(fs.readFileSync(LIVE_FILE,'utf8'));
   let createdTotal = 0, disabledTotal = 0, failed = 0;
 
+  // 🔴 2026-12-30 修：total 可能是 0/字符串，pageSize 上限 100。
+  //    改成「本页不足 100 条、或拿满 total 才停」，上限 50 页兜底。
   const listAll = async (party) => {
     const acc = [];
-    for (let page=1; page<=20; page++) {
+    for (let page=1; page<=50; page++) {
       const r = await p.evaluate(async ({party,page}) => {
         const res = await fetch('/api/v2/open-platform/share/channels/list', { method:'POST', credentials:'include',
           headers:{'Accept':'application/json','Content-Type':'application/json','x-party-id':party},
           body: JSON.stringify({page, pageSize:100, filters:[]}) });
         const j = await res.json();
-        return { items:(j.data&&j.data.items)||[], total:Number(j.data&&j.data.total)||0 };
+        const d = (j && j.data) || {};
+        return { items:d.items||[], total:Number(d.total)||0 };
       }, {party, page});
+      if (!r.items.length) break;
       acc.push(...r.items);
-      if (acc.length>=r.total || r.items.length===0) break;
+      if (r.total > 0 && acc.length >= r.total) break;
+      if (r.items.length < 100) break;
+      await p.waitForTimeout(150);
     }
     return acc;
   };
@@ -63,6 +69,29 @@ const BATCH = 20;
       const arr = byAsset[a.assetId] || [];
       return !arr.some(c => c.status==='enabled' && c.shareWays && c.shareWays.includes('wxacode') && c.wxacode && c.wxacode.imageUrl);
     });
+
+    // 🔴 2026-12-30 修：一资产多码去重 —— 同一资产若有多条 enabled+wxacode，
+    //    只保留 channelId 最新的一条，其余 disable（防止留一堆重复码）。
+    //    只在「该资产已有可用带码渠道」时做，不影响上面的新建流程。
+    const hasQr = (c) => c.status==='enabled' && c.shareWays && c.shareWays.includes('wxacode') && c.wxacode && c.wxacode.imageUrl;
+    for (const a of pubAssets) {
+      const qrs = (byAsset[a.assetId] || []).filter(hasQr);
+      if (qrs.length <= 1) continue;
+      qrs.sort((x, y) => Number(y.channelId) - Number(x.channelId));
+      for (const extra of qrs.slice(1)) {
+        const r = await p.evaluate(async ({party, cid}) => {
+          const res = await fetch('/api/v2/open-platform/share/channels/disable', { method:'POST', credentials:'include',
+            headers:{'Accept':'application/json','Content-Type':'application/json','x-party-id':party},
+            body: JSON.stringify({ channelId: cid }) });
+          const t = await res.text();
+          let j=null; try{j=JSON.parse(t);}catch(e){}
+          return { status:res.status, code:j&&j.code, msg:j&&j.msg };
+        }, {party, cid: extra.channelId});
+        if (r.code === 0) disabledTotal++;
+        console.log(`  去重 disable 渠道 ${extra.channelId}（资产 ${a.assetId} 保留 ${qrs[0].channelId}）`);
+        await p.waitForTimeout(120);
+      }
+    }
     console.log(`== ${party}: 已上架 ${pubAssets.length}，已有二维码渠道 ${pubAssets.length-need.length}，待重建 ${need.length}`);
 
     // 1) 批量新建 link+wxacode
