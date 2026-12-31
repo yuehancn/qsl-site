@@ -103,14 +103,14 @@ th,td{padding:7px 9px}pre{font-size:12px}}
 算术口径：46×16=736 GB、23×32=736 GB、6×121.69=730.14 GiB（比 726.69 只余 3.45 GiB）；22 张 5090D = 700.48 GiB，差 26.21 GiB。
 缺口：真实吞吐（token/s）、真实显存峰值（含 KV 与激活）、多卡通信开销都没量。</code></pre>
 <div class="caveat"><strong>失效边界</strong><br>780.27 GB 是权重文件体积，不是运行显存需求；「几张 / 几台」是算术下限、不是实测值，没跑过推理；KV 缓存与激活值没算进去（78 层 hidden 6,144 的 KV 会再吃一截）；单卡可用显存取 vram_mb / 121.69 GiB 口径，实际系统占用会再少一点。</div>
-<div class="pager"><a href="/fix/apple-m6-unified-mem-22gib-1230/">← 16GB Mac mini 一路分到 22 GiB 都不报错，11.84 只是推荐工作集</a><a href="/fix/hf-download-parallel-bandwidth-20261027/" style="text-align:right">本地部署拉模型权重：8 线程只快 1.77 倍，卡的是链路不是线程 →</a></div>
+<div class="pager"><a href="/fix/apple-m6-unified-mem-22gib-1230/">← 16GB Mac mini 一路分到 22 GiB 都不报错，11.84 只是推荐工作集</a><a href="/fix/llamacpp-build-pick-13-to-1-0101/" style="text-align:right">llama.cpp 12-30 单日 13 个构建：稳定页只有 1 个 7 字节附件，该升的只有 1 个 →</a></div>
 <p style="margin-top:30px"><a href="/fix/">← 返回全部排错方案</a></p>
 
 </main>
 <footer><div class="wrap">
 <p>本站数字均为真机实测，逐条标注验证等级（<span class="lv lv-L1">L1</span> 多次复测取中位 /
 <span class="lv lv-L0">L0</span> 单次测量）。查不到的写「未采集」，不估算。</p>
-<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-30 · <a href="/about/">数据口径与方法</a></p>
+<p>数据源自丘山录硬件实测库 · 本页生成于 2026-12-31 · <a href="/about/">数据口径与方法</a></p>
 <p class="tel">合作与咨询：<a href="tel:05338891888">0533-8891888</a></p>
 <div class="qr-box">
 <div class="qr-item">
