@@ -4,6 +4,93 @@
   "data": {
    "items": [
     {
+     "assetId": "os_516ce43e5490c009",
+     "capabilityType": "skill",
+     "name": "qsl-freight-driver-deduction",
+     "displayName": {
+      "zh": "网络货运司机运费扣款与抽成核算",
+      "en": "Freight Driver Deduction & Platform Cut Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/c942cf70-9ffb-4c00-a007-c22acd0876b7.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 434029,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:42:35+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_bf477a6cc8a828a3",
+     "capabilityType": "skill",
+     "name": "qsl-vehicle-inspect-cycle",
+     "displayName": {
+      "zh": "机动车检验周期与逾期检验处罚测算",
+      "en": "Vehicle Inspection Cycle & Overdue Penalty Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/b14e29fd-1e23-4144-bbbf-493d2dff3686.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 433956,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:34:18+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_00bc972f74dbe6f5",
+     "capabilityType": "skill",
+     "name": "qsl-spam-complaint-clock",
+     "displayName": {
+      "zh": "骚扰电话与营销短信投诉处理时限测算",
+      "en": "Spam Call & Marketing SMS Complaint Clock"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/884a8231-1fb5-4ea9-bf60-f672bedaa739.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 433807,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 1900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:20:21+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_ce6623cf16a5eeab",
      "capabilityType": "skill",
      "name": "qsl-copyright-reapply-window",
@@ -3791,17 +3878,83 @@
      "needCredential": false
     }
    ],
-   "total": 133,
+   "total": 136,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "84d72323-3c8d-43e2-9de4-e00fbacb74a1"
+  "requestId": "440a8df6-58ea-48ef-a548-5f12e2855ac5"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_639d594ab50ec3ca",
+     "capabilityType": "expert",
+     "name": "qsl-vehicle-inspect-adjudicator",
+     "displayName": {
+      "zh": "机动车年检周期争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "机动车年检周期争议裁决",
+      "en": "Vehicle Inspection Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_bd507a3c-972.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 394587,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T10:02:58+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_b8abed7af2915481",
+     "capabilityType": "expert",
+     "name": "qsl-spam-complaint-adjudicator",
+     "displayName": {
+      "zh": "骚扰短信投诉时限裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "骚扰短信投诉时限裁决",
+      "en": "Spam Complaint Deadline Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_bc8aa88e-15d.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 394528,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:53:16+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_1a1c5984a97001fb",
      "capabilityType": "expert",
@@ -6334,11 +6487,11 @@
      "needCredential": false
     }
    ],
-   "total": 77,
+   "total": 79,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "df65acb7-8fd9-4075-aa48-8ebac70e400e"
+  "requestId": "9a55e865-b11c-4aa0-ba26-d19350c1abdd"
  }
 }

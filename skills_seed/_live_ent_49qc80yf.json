@@ -4,6 +4,93 @@
   "data": {
    "items": [
     {
+     "assetId": "os_0a56a3bc5735e67a",
+     "capabilityType": "skill",
+     "name": "qsl-metrology-verification-calc",
+     "displayName": {
+      "zh": "计量器具强制检定与逾期处罚测算",
+      "en": "Metrology Verification Overdue & Fine Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/e842db58-54f3-459d-91b5-e2cd6dc9e827.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 433776,
+      "version": "1.0.0",
+      "status": "approved",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "approved",
+     "updatedAt": "2027-01-01T09:50:26+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_fe1116bd83d52215",
+     "capabilityType": "skill",
+     "name": "qsl-job-adjustment-calc",
+     "displayName": {
+      "zh": "岗位调整合法性与补偿测算",
+      "en": "Reassignment Legality & Severance Calculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/5cbb2c71-ddf0-4b79-bae9-9f585fdf8b5b.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 433985,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:37:19+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "os_b6b6586b3c4a2e62",
+     "capabilityType": "skill",
+     "name": "qsl-gas-tier-bill-calc",
+     "displayName": {
+      "zh": "居民燃气阶梯气价与表具费用重算",
+      "en": "Residential Gas Tiered Billing & Meter-Fault Recalculator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/common/capability_cover/d3cac3b8-261e-48dc-9045-92468fd884d5/2f3f845c-75c8-465c-86e6-b750370281a8.jpg",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 433924,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:31:00+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
      "assetId": "os_f87bcc3611b4bbaf",
      "capabilityType": "skill",
      "name": "qsl-pet-boarding-fee-calc",
@@ -3282,17 +3369,83 @@
      "needCredential": false
     }
    ],
-   "total": 117,
+   "total": 120,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "5e0ecacf-215e-4a3b-9e7c-142e8e885575"
+  "requestId": "78b4ca94-76e9-4453-b89c-c47ab9a8a62b"
  },
  "expert": {
   "code": 0,
   "data": {
    "items": [
+    {
+     "assetId": "oe_d33707bb87904fa5",
+     "capabilityType": "expert",
+     "name": "qsl-gas-tier-bill-adjudicator",
+     "displayName": {
+      "zh": "居民燃气阶梯气价争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "居民燃气阶梯气价争议裁决",
+      "en": "Gas Tier Bill Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_fc827bc9-22e.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 394562,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:57:56+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
+    {
+     "assetId": "oe_5f7d85a8105f211f",
+     "capabilityType": "expert",
+     "name": "qsl-metrology-verification-adjudicator",
+     "displayName": {
+      "zh": "计量器具强制检定争议裁决",
+      "en": ""
+     },
+     "profession": {
+      "zh": "计量器具强制检定争议裁决",
+      "en": "Metrology Verification Dispute Adjudicator"
+     },
+     "coverUrl": "https://codebuddy-platform-1258344699.cos.accelerate.myqcloud.com/public/d3cac3b8-261e-48dc-9045-92468fd884d5/avatar/expert/eza_8bbe70a4-a87.png",
+     "visibleScope": "ALL",
+     "currentVersion": {
+      "versionId": 394480,
+      "version": "1.0.0",
+      "status": "not_started",
+      "payMode": 1,
+      "payDetail": [
+       {
+        "price": 2900,
+        "duration_days": 0
+       }
+      ],
+      "needEncrypt": true
+     },
+     "status": "under_review",
+     "updatedAt": "2027-01-01T09:47:36+08:00",
+     "submitCountToday": 0,
+     "nextSubmitAt": null,
+     "needCredential": false
+    },
     {
      "assetId": "oe_63486dc80cd192b3",
      "capabilityType": "expert",
@@ -5340,11 +5493,11 @@
      "needCredential": false
     }
    ],
-   "total": 62,
+   "total": 64,
    "page": 1,
    "pageSize": 100
   },
   "msg": "OK",
-  "requestId": "70c53ce2-e785-40b8-a6ec-52ecf9c41d72"
+  "requestId": "b0907ee5-3c43-4938-82cb-ba0ed8386ee6"
  }
 }

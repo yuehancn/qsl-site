@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T23:32:28.291Z",
+ "fetched_at": "2027-01-01T02:09:24.078Z",
  "parties": [
   {
    "id": "ent_iaqyrz89",
@@ -16,12 +16,12 @@
  ],
  "counts": {
   "ent_iaqyrz89": {
-   "skill": 133,
-   "expert": 77
+   "skill": 136,
+   "expert": 79
   },
   "ent_49qc80yf": {
-   "skill": 117,
-   "expert": 62
+   "skill": 120,
+   "expert": 64
   },
   "psn_ezgkqx68": {
    "skill": 21,

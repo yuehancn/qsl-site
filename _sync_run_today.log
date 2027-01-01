@@ -1,0 +1,105 @@
+SITE = \\192.168.11.178\我的文档-699065053\岳晗\WorkBuddy_migrated_20261123\qsl-site
+QRBASE = C:\Users\yuehancn\WorkBuddy\spaces\2026_12_29_14-25-32\三主体二维码
+时间 = 2027-01-01 10:09:06
+
+==================================================================
+[步骤] 1/8 拉三主体全量技能/专家（翻页）
+  $ node fetch_assets.js
+==================================================================
+  了凡云软件技术工作室 skill: total=136 got=136 published=133
+  了凡云软件技术工作室 expert: total=79 got=79 published=77
+  青岛了凡网络科技有限公司 skill: total=120 got=120 published=116
+  青岛了凡网络科技有限公司 expert: total=64 got=64 published=62
+  岳晗 · 个人开发者 skill: total=21 got=21 published=21
+  岳晗 · 个人开发者 expert: total=12 got=12 published=12
+OK fetched_at=2027-01-01T02:09:24.078Z
+  -> rc=0 耗时=18s
+已上架计数: {'ent_iaqyrz89': 210, 'ent_49qc80yf': 178, 'psn_ezgkqx68': 33} 合计 421
+
+==================================================================
+[步骤] 2/8 重建分享渠道（补缺 + 去重，一资产一码）
+  $ node rebuild_share_qr.js
+==================================================================
+== ent_iaqyrz89: 已上架 210，已有二维码渠道 210，待重建 0
+  新建 0 条 link+wxacode 渠道
+  已 disable 旧渠道，累计 0
+== ent_49qc80yf: 已上架 178，已有二维码渠道 178，待重建 0
+  新建 0 条 link+wxacode 渠道
+  已 disable 旧渠道，累计 0
+== psn_ezgkqx68: 已上架 33，已有二维码渠道 33，待重建 0
+  新建 0 条 link+wxacode 渠道
+  已 disable 旧渠道，累计 0
+导出 ent_iaqyrz89 398 条
+导出 ent_49qc80yf 401 条
+导出 psn_ezgkqx68 65 条
+
+OK 新建=0 disable=0 失败批=0 渠道总数=864
+  -> rc=0 耗时=18s
+
+==================================================================
+[步骤] 3/8 拉分享用法示例（share/resolve）
+  $ node fetch_usage.js
+==================================================================
+targets: 423 / 423
+  20/423 ok=20 fail=0
+  40/423 ok=40 fail=0
+  60/423 ok=60 fail=0
+  80/423 ok=80 fail=0
+  100/423 ok=100 fail=0
+  120/423 ok=120 fail=0
+  140/423 ok=140 fail=0
+  160/423 ok=160 fail=0
+  180/423 ok=180 fail=0
+  200/423 ok=200 fail=0
+  220/423 ok=220 fail=0
+  240/423 ok=240 fail=0
+  260/423 ok=260 fail=0
+  280/423 ok=280 fail=0
+  300/423 ok=300 fail=0
+  320/423 ok=320 fail=0
+  340/423 ok=340 fail=0
+  360/423 ok=360 fail=0
+  380/423 ok=380 fail=0
+  400/423 ok=400 fail=0
+  420/423 ok=420 fail=0
+OK 423 fail 0 -> \\192.168.11.178\我的文档-699065053\岳晗\WorkBuddy_migrated_20261123\qsl-site\skills_seed\_share_usage.json
+  -> rc=0 耗时=304s
+已同步 _caps_live.json / _share_live.json -> C:\Users\yuehancn\WorkBuddy\spaces\2026_12_29_14-25-32\三主体二维码\_tmp
+已写 _manifest.json（421 条）/_清单.txt
+
+==================================================================
+[步骤] 4/8 下载原码 + 生成展示卡（652×848）
+  $ C:\Users\yuehancn\.workbuddy\binaries\python\versions\3.13.12\python.exe C:\Users\yuehancn\WorkBuddy\spaces\2026_12_29_14-25-32\三主体二维码\_生成展示卡.py
+==================================================================
+原码下载/校验：需 421，ok 421
+生成展示卡 421 张 -> C:\Users\yuehancn\WorkBuddy\spaces\2026_12_29_14-25-32\三主体二维码\展示卡
+  -> rc=0 耗时=61s
+
+==================================================================
+[步骤] 5/8 重建站点（gen_site.py）
+  $ C:\Users\yuehancn\.workbuddy\binaries\python\versions\3.13.12\python.exe gen_site.py
+==================================================================
+[safe-delete][SAFE_DELETE_FAIL_CLOSED] {"target": "\\\\192.168.11.178\\我的文档-699065053\\岳晗\\WorkBuddy_migrated_20261123\\qsl-site\\docs", "reason": "trash-failed", "detail": "[safe-delete] 操作失败: trash helper timeout"}
+Traceback (most recent call last):
+  File "\\192.168.11.178\我的文档-699065053\岳晗\WorkBuddy_migrated_20261123\qsl-site\gen_site.py", line 1144, in <module>
+    main()
+    ~~~~^^
+  File "\\192.168.11.178\我的文档-699065053\岳晗\WorkBuddy_migrated_20261123\qsl-site\gen_site.py", line 1073, in main
+    shutil.rmtree(OUT)
+    ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\yuehancn\AppData\Local\Programs\WorkBuddy\versions\5.14.2\resources\app.asar.unpacked\cli\vendor\sandbox-center-runtime-kit\shim\sitecustomize.py", line 1719, in _safe_shutil_rmtree
+    trashed = _try_trash(abs_path, recursive=True, original_path=path)
+  File "C:\Users\yuehancn\AppData\Local\Programs\WorkBuddy\versions\5.14.2\resources\app.asar.unpacked\cli\vendor\sandbox-center-runtime-kit\shim\sitecustomize.py", line 1385, in _try_trash
+    if _try_trash_via_binary(abs_path):
+       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\yuehancn\AppData\Local\Programs\WorkBuddy\versions\5.14.2\resources\app.asar.unpacked\cli\vendor\sandbox-center-runtime-kit\shim\sitecustomize.py", line 1289, in _try_trash_via_binary
+    return _try_trash_via_worker(abs_path)
+  File "C:\Users\yuehancn\AppData\Local\Programs\WorkBuddy\versions\5.14.2\resources\app.asar.unpacked\cli\vendor\sandbox-center-runtime-kit\shim\sitecustomize.py", line 1229, in _try_trash_via_worker
+    _fail_unknown_trash(proc, reason)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\yuehancn\AppData\Local\Programs\WorkBuddy\versions\5.14.2\resources\app.asar.unpacked\cli\vendor\sandbox-center-runtime-kit\shim\sitecustomize.py", line 1190, in _fail_unknown_trash
+    raise OSError("[safe-delete] 操作失败: trash helper %s" % reason)
+OSError: [safe-delete] 操作失败: trash helper timeout
+  -> rc=1 耗时=9s
+
+❌ gen_site 失败 rc=1
